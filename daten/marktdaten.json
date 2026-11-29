@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29T06:08:30.094Z",
+  "stand": "2026-11-29T13:54:41.214Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
@@ -269,12 +269,11 @@
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 59484.52,
+      "wert": 59603.08,
       "tagProzent": 0,
-      "wocheProzent": -0.44,
+      "wocheProzent": -1.28,
       "renditeDelta": false,
       "verlauf": [
-        74584.65,
         75223.15,
         73720.12,
         73964.47,
@@ -294,8 +293,9 @@
         60378.2,
         60494.71,
         59866.37,
-        59484.52,
-        59484.52
+        59321.42,
+        59603.08,
+        59603.08
       ]
     },
     "FEDFUT": {

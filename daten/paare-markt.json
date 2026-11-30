@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29T13:54:41.828Z",
+  "stand": "2026-11-30T06:10:38.166Z",
   "ausBriefing": "2026-11-27",
   "overlayAktiv": true,
   "paare": [
@@ -49,13 +49,13 @@
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 0,
+      "baseScore": 1,
       "tiltCot": 3,
       "tiltZins": 0,
       "tiltGesamt": 3,
-      "score": 3,
+      "score": 4,
       "cotExtrem": null,
-      "treiber": "Festes Öl (+2,8%) und Risikofreude stützen den Loonie und gleichen die Dollar-Stärke aus – daher neutral, bewusst vom Dollar-Block gelöst.",
+      "treiber": "Öl kühlte wieder ab (~−1% Wo) und nimmt dem Loonie etwas Rückenwind; Risikofreude federt ab – weitgehend neutral vor den Kanada-Daten.",
       "istCross": false
     },
     {

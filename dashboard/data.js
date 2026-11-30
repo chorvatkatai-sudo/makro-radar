@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-11-29T13:54:42.269Z",
+ "erstellt": "2026-11-30T06:10:38.182Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -3400,8 +3400,8 @@ window.MAKRO_DATA = {
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": 2,
-    "grund": "Öl zog an (WTI +2,8%) und die zurückkehrende Risikofreude hilft Rohstoff-Währungen. Das gibt dem Loonie Rückenwind gegen den breit festen Dollar."
+    "score": 1,
+    "grund": "Risikofreude stützt den Loonie, aber Öl gab zuletzt wieder leicht nach (~−1% auf der Woche statt Rückenwind); kanadisches Wachstum Q3 heute als Test."
    },
    "AUD": {
     "stimmung": "bärisch",
@@ -3437,8 +3437,8 @@ window.MAKRO_DATA = {
    },
    {
     "paar": "USD/CAD",
-    "score": 0,
-    "treiber": "Festes Öl (+2,8%) und Risikofreude stützen den Loonie und gleichen die Dollar-Stärke aus – daher neutral, bewusst vom Dollar-Block gelöst."
+    "score": 1,
+    "treiber": "Öl kühlte wieder ab (~−1% Wo) und nimmt dem Loonie etwas Rückenwind; Risikofreude federt ab – weitgehend neutral vor den Kanada-Daten."
    },
    {
     "paar": "USD/CHF",
@@ -3561,23 +3561,24 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: EUR/USD und USD/CAD bewusst neutral (Euro-Squeeze + Zins bzw. Öl lösen sie vom Dollar-Block), AUD/USD als eigene Jobs-Story tief negativ – keine 7-fach identische Dollar-Wette."
   ],
   "tagesnews": {
-   "stand": "2026-11-29",
-   "wochentag": "Sonntag",
-   "tenor": "Letzter ruhiger Tag: Sonntag, die Märkte sind zu. Ab morgen läuft die Schlüsselwoche – Höhepunkt ist der US-Arbeitsmarktbericht am Freitag, der zeigt, ob dem Dollar die Puste ausgeht.",
+   "stand": "2026-11-30",
+   "wochentag": "Montag",
+   "tenor": "Start der Schlüsselwoche: Heute kommen China-Stimmung und Kanadas Wachstum, der große Test ist aber der US-Arbeitsmarktbericht am Freitag – er zeigt, ob der hohe Dollar ohne frischen Zins-Schub hält.",
    "heute": [
-    "📅 Sonntag: Devisen- und Aktienmärkte sind geschlossen – keine neuen Kurse, keine Zahlen. Morgen früh öffnen die Märkte wieder.",
-    "🔭 Montag 30.11. macht den Auftakt: Einkaufsmanager-Stimmung aus China (frühmorgens) + kanadisches Wirtschaftswachstum fürs dritte Quartal.",
-    "📊 Ausgangslage unverändert von Freitag: Dollar auf hohem Niveau, aber ohne frischen Schwung; die Dezember-Zinserhöhung der US-Notenbank gilt als so gut wie sicher (~95%)."
+    "🇨🇳 Frühmorgens meldete China die Einkaufsmanager-Stimmung der Industrie – ein Fühler für die Weltkonjunktur und besonders wichtig für den rohstofflastigen australischen Dollar.",
+    "🇨🇦 Um 14:30 (Wien) kommt Kanadas Wirtschaftswachstum fürs dritte Quartal (Vorquartal +3,3% aufs Jahr). Fällt es stark aus, ist das Rückenwind für den kanadischen Dollar.",
+    "💵 Zum Wochenstart hält sich der Dollar fest über 104 und die Börsen bleiben entspannt (Angst-Barometer weiter gefallen auf rund 24) – aber die kurzen US-Zinsen geben weiter leicht nach: Der Dollar steht auf dem hohen Niveau, nicht auf frischem Schwung.",
+    "₿ Bitcoin rutschte übers Wochenende unter die Marke von 60.000 Dollar."
    ],
    "gestern": [
-    "💵 Wochenfazit: Der Dollar hielt sein 19-Monats-Hoch (~103,7), kam aber TROTZ starker US-Zahlen nicht weiter – das Momentum ist erschöpft, die kurzen US-Zinsen fielen sogar.",
-    "🔥 Die Woche brachte ein US-Wachstum von +4,3% (viel stärker als gedacht) und eine heiße Kern-Inflation von 3,3% – die Dezember-Zinserhöhung ist damit praktisch besiegelt.",
-    "🥇 Gold erholte sich kräftig (+4,5%) und prallte vom 15-Monats-Tief ab, die Angst ließ nach (Angst-Barometer von 31 auf 27), und zum Black Friday kehrte die Risikofreude zurück.",
-    "🇦🇺 Klarster Verlierer der Woche war der australische Dollar: Jobmarkt-Schock (Arbeitslosigkeit auf 5-Jahres-Hoch 4,9%) und am stärksten gefallener Zins."
+    "💵 Wochenfazit: Der Dollar hielt sein 19-Monats-Hoch, kam aber trotz starker US-Zahlen (Wachstum +4,3%, Kern-Inflation 3,3%) nicht weiter voran – das Momentum ist erschöpft.",
+    "🔥 Die Dezember-Zinserhöhung der US-Notenbank gilt als praktisch sicher (rund 90–95% für einen kleinen Schritt); die Hoffnung auf einen größeren Schritt ist verpufft.",
+    "🥇 Gold hält seine kräftige Wochenerholung (+4,4%), nachdem es vom 15-Monats-Tief abgeprallt war; die Risikofreude kehrte zurück.",
+    "🛢️ Öl gab zuletzt wieder leicht nach (rund −1% auf der Woche) – das nimmt dem kanadischen Dollar etwas vom Rückenwind der Vorwoche."
    ],
    "ausblick": [
-    "🇨🇳 Montag 30.11.: Einkaufsmanager-Stimmung China (Nacht) + 🇨🇦 kanadisches Wirtschaftswachstum Q3 (Vorwert +3,3%).",
-    "🇩🇪 Dienstag 1.12.: Euro-Inflation (erwartet 4,0%) + US-Industrie-Stimmung (erwartet 55,2) – Euro-Großtag.",
+    "🇩🇪 Dienstag 1.12.: Euro-Inflation (erwartet 4,0%) + US-Industrie-Stimmung (erwartet 55,2) + US-Stellenangebote – Euro-Großtag.",
+    "🇦🇺 Mittwoch 2.12.: australisches Wirtschaftswachstum Q3 (erwartet +0,5%).",
     "🇺🇸 Donnerstag 3.12.: US-Dienstleistungs-Stimmung (erwartet 54,5).",
     "🎯 Freitag 4.12.: US-Arbeitsmarktbericht (erwartet +90.000 Stellen, Quote 4,1%) = DAS Ereignis der Woche + kanadischer Arbeitsmarkt."
    ]
@@ -4564,13 +4565,13 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 0,
+   "baseScore": 1,
    "tiltCot": 3,
    "tiltZins": 0,
    "tiltGesamt": 3,
-   "score": 3,
+   "score": 4,
    "cotExtrem": null,
-   "treiber": "Festes Öl (+2,8%) und Risikofreude stützen den Loonie und gleichen die Dollar-Stärke aus – daher neutral, bewusst vom Dollar-Block gelöst.",
+   "treiber": "Öl kühlte wieder ab (~−1% Wo) und nimmt dem Loonie etwas Rückenwind; Risikofreude federt ab – weitgehend neutral vor den Kanada-Daten.",
    "istCross": false
   },
   {
@@ -4641,7 +4642,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-11-29T13:54:41.834Z",
+  "stand": "2026-11-30T06:10:38.181Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 95,
   "gewertet": 43,

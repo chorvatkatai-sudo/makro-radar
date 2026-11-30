@@ -26110,6 +26110,16 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2026-11-30T04:32:00-05:00|GBP|Net Lending to Individuals m/m": {
+      "datum": "2026-11-30T04:32:00-05:00",
+      "land": "GBP",
+      "titel": "Net Lending to Individuals m/m",
+      "impact": "Low",
+      "prognose": "5.6B",
+      "vorher": "5.8B",
+      "actual": null,
+      "notiz": null
     }
   }
 }

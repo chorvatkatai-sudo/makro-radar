@@ -122,30 +122,30 @@
   {
     "date": "2026-12-07T10:00:00.000Z",
     "country": "EUR",
-    "title": "Employed Persons Final",
+    "title": "Employed Persons Flash",
     "impact": "Medium",
     "forecast": "",
-    "previous": "176535.7",
+    "previous": "176547.1",
     "actual": null,
     "quelle": "tradingview"
   },
   {
     "date": "2026-12-07T10:00:00.000Z",
     "country": "EUR",
-    "title": "Employment Change QoQ Final",
-    "impact": "Low",
+    "title": "Employment Change QoQ Prel",
+    "impact": "Medium",
     "forecast": "",
-    "previous": "0.1%",
+    "previous": "0%",
     "actual": null,
     "quelle": "tradingview"
   },
   {
     "date": "2026-12-07T10:00:00.000Z",
     "country": "EUR",
-    "title": "Employment Change YoY Final",
-    "impact": "Low",
+    "title": "Employment Change YoY Prel",
+    "impact": "Medium",
     "forecast": "",
-    "previous": "0.5%",
+    "previous": "0.4%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -175,7 +175,7 @@
     "title": "USDA Corn Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "704.96",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -185,7 +185,7 @@
     "title": "USDA Soybean Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1123.659",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -195,7 +195,7 @@
     "title": "USDA Wheat Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "129.218",
     "actual": null,
     "quelle": "tradingview"
   },

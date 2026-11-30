@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29T13:54:41.826Z",
+  "stand": "2026-11-30T16:28:30.129Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
@@ -8,75 +8,75 @@
   "eintraege": [
     {
       "quelle": "ForexLive",
-      "titel": "October US advance goods trade balance -149.5B vs -133.0B expected",
-      "link": "https://investinglive.com/news/october-us-advance-goods-trade-balance-149-5b-vs-133-0b-expected/",
-      "datum": "2026-11-27T13:31:07.000Z"
+      "titel": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
+      "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
+      "datum": "2026-11-30T15:40:25.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: Post-Thanksgiving optimism lifts stocks, gold",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-thanksgiving-optimism-lifts-stocks-gold/",
-      "datum": "2026-11-27T12:53:23.000Z"
+      "titel": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
+      "link": "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/",
+      "datum": "2026-11-30T13:30:09.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "Germany unemployment rises more than expected in November as labour market struggles persist",
-      "link": "https://investinglive.com/news/germany-unemployment-rises-more-than-expected-in-november-as-labour-market-struggles-persist/",
-      "datum": "2026-11-27T08:55:12.000Z"
+      "titel": "Germany November preliminary CPI +2.6% vs +2.7% y/y expected",
+      "link": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/",
+      "datum": "2026-11-30T13:00:08.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "Spanish inflation comes off the boil in November, offering some respite for the ECB",
-      "link": "https://investinglive.com/news/spanish-inflation-comes-off-the-boil-in-november-offering-some-respite-for-the-ecb/",
-      "datum": "2026-11-27T08:00:19.000Z"
+      "titel": "investingLive European session wrap: Dollar stands firm as markets eye the November close",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/",
+      "datum": "2026-11-30T12:46:21.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "France inflation undershoots estimates in November as energy and services price pressures ease",
-      "link": "https://investinglive.com/news/france-inflation-undershoots-estimates-in-november-as-energy-and-services-price-pressures-ease/",
-      "datum": "2026-11-27T07:45:33.000Z"
+      "titel": "Cyber Monday trading deals 2026: TradingView, Bookmap, Finviz and prop firms",
+      "link": "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/",
+      "datum": "2026-11-30T09:40:42.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "France Q3 GDP revised lower as economic woes deepen",
-      "link": "https://investinglive.com/news/france-q3-gdp-revised-lower-as-economic-woes-deepen/",
-      "datum": "2026-11-27T07:45:09.000Z"
+      "titel": "German state inflation readings hint at a softer November CPI print",
+      "link": "https://investinglive.com/news/german-state-inflation-readings-hint-at-a-softer-november-cpi-print/",
+      "datum": "2026-11-30T09:07:03.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
+      "link": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
+      "datum": "2026-11-30T08:00:20.000Z"
     },
     {
       "quelle": "ForexLive",
       "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-95/",
-      "datum": "2026-11-27T07:34:09.000Z"
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
+      "datum": "2026-11-30T07:31:19.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "US reportedly urged Venezuela, Iraq to consider quitting OPEC earlier this year",
-      "link": "https://investinglive.com/news/us-reportedly-urged-venezuela-iraq-to-consider-quitting-opec-earlier-this-year/",
-      "datum": "2026-11-27T07:18:53.000Z"
+      "titel": "Germany's inflation woes deepen as import prices jump 12.2% in October",
+      "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
+      "datum": "2026-11-30T07:00:26.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Kosdaq jumps 6.7% as risk appetite returns, gold rebounds",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kosdaq-jumps-6-7-as-risk-appetite-returns-gold-rebounds/",
-      "datum": "2026-11-27T04:45:15.000Z"
+      "titel": "German retail sales rebound in October but fall short of expectations",
+      "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
+      "datum": "2026-11-30T07:00:15.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "China's industrial profits jump 20.1% in October as electronics do the heavy lifting",
-      "link": "https://investinglive.com/news/china-s-industrial-profits-jump-20-1-in-october-as-electronics-do-the-heavy-lifting/",
-      "datum": "2026-11-27T02:51:29.000Z"
+      "titel": "China takes another small step towards monetary easing as yuan holds firm",
+      "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/",
+      "datum": "2026-11-30T06:12:32.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "China's industrial profits growth speeds up to 20.1% y/y in October",
-      "link": "https://investinglive.com/news/china-s-industrial-profits-growth-speeds-up-to-20-1-y-y-in-october/",
-      "datum": "2026-11-27T01:36:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Kiwi edges higher as official NZ election count confirms a hung parliament",
-      "link": "https://investinglive.com/news/kiwi-edges-higher-as-official-nz-election-count-confirms-a-hung-parliament/",
-      "datum": "2026-11-27T01:24:33.000Z"
+      "titel": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+      "link": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/",
+      "datum": "2026-11-30T02:59:38.000Z"
     },
     {
       "quelle": "Fed",

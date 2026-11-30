@@ -25326,7 +25326,7 @@
       "land": "JPY",
       "titel": "Capital Spending q/y",
       "impact": "Low",
-      "prognose": "4.3%",
+      "prognose": "4.2%",
       "vorher": "1.6%",
       "actual": null,
       "notiz": null
@@ -25336,7 +25336,7 @@
       "land": "GBP",
       "titel": "BRC Shop Price Index y/y",
       "impact": "Low",
-      "prognose": "2.4%",
+      "prognose": "2.3%",
       "vorher": "2.1%",
       "actual": null,
       "notiz": null
@@ -25346,7 +25346,7 @@
       "land": "AUD",
       "titel": "Building Approvals m/m",
       "impact": "Low",
-      "prognose": "-3.7%",
+      "prognose": "-3.8%",
       "vorher": "5.1%",
       "actual": null,
       "notiz": null
@@ -25356,7 +25356,7 @@
       "land": "AUD",
       "titel": "Current Account",
       "impact": "Low",
-      "prognose": "-25.2B",
+      "prognose": "-25.5B",
       "vorher": "-27.2B",
       "actual": null,
       "notiz": null
@@ -25376,7 +25376,7 @@
       "land": "CNY",
       "titel": "RatingDog Manufacturing PMI",
       "impact": "Low",
-      "prognose": "51.5",
+      "prognose": "51.4",
       "vorher": "52.0",
       "actual": null,
       "notiz": null
@@ -25406,7 +25406,7 @@
       "land": "CHF",
       "titel": "Retail Sales y/y",
       "impact": "Low",
-      "prognose": "1.3%",
+      "prognose": "1.8%",
       "vorher": "1.6%",
       "actual": null,
       "notiz": null
@@ -25436,7 +25436,7 @@
       "land": "CHF",
       "titel": "Manufacturing PMI",
       "impact": "Low",
-      "prognose": "56.4",
+      "prognose": "56.2",
       "vorher": "56.7",
       "actual": null,
       "notiz": null
@@ -25446,7 +25446,7 @@
       "land": "EUR",
       "titel": "Italian Manufacturing PMI",
       "impact": "Low",
-      "prognose": "49.9",
+      "prognose": "50.0",
       "vorher": "49.4",
       "actual": null,
       "notiz": null
@@ -25456,7 +25456,7 @@
       "land": "EUR",
       "titel": "French Final Manufacturing PMI",
       "impact": "Low",
-      "prognose": "48.0",
+      "prognose": "47.9",
       "vorher": "47.9",
       "actual": null,
       "notiz": null
@@ -25556,7 +25556,7 @@
       "land": "USD",
       "titel": "ISM Manufacturing PMI",
       "impact": "Medium",
-      "prognose": "55.2",
+      "prognose": "55.0",
       "vorher": "55.5",
       "actual": null,
       "notiz": null
@@ -25566,7 +25566,7 @@
       "land": "USD",
       "titel": "JOLTS Job Openings",
       "impact": "Medium",
-      "prognose": "7.49M",
+      "prognose": "7.44M",
       "vorher": "7.52M",
       "actual": null,
       "notiz": null
@@ -25576,7 +25576,7 @@
       "land": "USD",
       "titel": "Construction Spending m/m",
       "impact": "Low",
-      "prognose": "0.8%",
+      "prognose": "0.7%",
       "vorher": "-1.9%",
       "actual": null,
       "notiz": null
@@ -25596,7 +25596,7 @@
       "land": "USD",
       "titel": "ISM Manufacturing Prices",
       "impact": "Low",
-      "prognose": "71.1",
+      "prognose": "71.4",
       "vorher": "75.2",
       "actual": null,
       "notiz": null
@@ -25616,7 +25616,7 @@
       "land": "USD",
       "titel": "Omdia Total Vehicle Sales",
       "impact": "Low",
-      "prognose": "15.7M",
+      "prognose": "15.8M",
       "vorher": "15.5M",
       "actual": null,
       "notiz": null
@@ -25656,7 +25656,7 @@
       "land": "NZD",
       "titel": "Overseas Trade Index q/q",
       "impact": "Low",
-      "prognose": "3.5%",
+      "prognose": "3.1%",
       "vorher": "-9.0%",
       "actual": null,
       "notiz": null
@@ -25686,7 +25686,7 @@
       "land": "JPY",
       "titel": "Consumer Confidence",
       "impact": "Low",
-      "prognose": "34.7",
+      "prognose": "34.6",
       "vorher": "35.0",
       "actual": null,
       "notiz": null
@@ -25696,7 +25696,7 @@
       "land": "CHF",
       "titel": "CPI m/m",
       "impact": "High",
-      "prognose": "-0.3%",
+      "prognose": "-0.2%",
       "vorher": "0.2%",
       "actual": null,
       "notiz": null
@@ -25716,7 +25716,7 @@
       "land": "EUR",
       "titel": "Spanish Unemployment Change",
       "impact": "Low",
-      "prognose": "-4.8K",
+      "prognose": "14.2K",
       "vorher": "43.1K",
       "actual": null,
       "notiz": null
@@ -25796,7 +25796,7 @@
       "land": "AUD",
       "titel": "Goods Trade Balance",
       "impact": "Low",
-      "prognose": "1.52B",
+      "prognose": "1.55B",
       "vorher": "2.83B",
       "actual": null,
       "notiz": null
@@ -25806,7 +25806,7 @@
       "land": "CNY",
       "titel": "RatingDog Services PMI",
       "impact": "Low",
-      "prognose": "50.5",
+      "prognose": "50.7",
       "vorher": "50.8",
       "actual": null,
       "notiz": null
@@ -25826,7 +25826,7 @@
       "land": "EUR",
       "titel": "Spanish Services PMI",
       "impact": "Low",
-      "prognose": "56.0",
+      "prognose": "56.1",
       "vorher": "57.2",
       "actual": null,
       "notiz": null
@@ -25836,7 +25836,7 @@
       "land": "EUR",
       "titel": "Italian Services PMI",
       "impact": "Low",
-      "prognose": "51.6",
+      "prognose": "51.8",
       "vorher": "52.0",
       "actual": null,
       "notiz": null
@@ -25896,7 +25896,7 @@
       "land": "EUR",
       "titel": "PPI m/m",
       "impact": "Low",
-      "prognose": "1.4%",
+      "prognose": "1.5%",
       "vorher": "2.5%",
       "actual": null,
       "notiz": null
@@ -26118,6 +26118,26 @@
       "impact": "Low",
       "prognose": "5.6B",
       "vorher": "5.8B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-11-29T06:15:00-05:00|EUR|Spanish Parliamentary Election": {
+      "datum": "2026-11-29T06:15:00-05:00",
+      "land": "EUR",
+      "titel": "Spanish Parliamentary Election",
+      "impact": "Medium",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-04T09:30:00-05:00|EUR|German Buba President Nagel Speaks": {
+      "datum": "2026-12-04T09:30:00-05:00",
+      "land": "EUR",
+      "titel": "German Buba President Nagel Speaks",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
       "actual": null,
       "notiz": null
     }

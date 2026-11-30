@@ -1,11 +1,17 @@
 {
-  "stand": "2026-11-30T16:28:30.129Z",
+  "stand": "2026-11-30T20:04:48.001Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump and Netanyahu have been talking about Iran",
+      "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
+      "datum": "2026-11-30T18:35:56.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
@@ -71,12 +77,6 @@
       "titel": "China takes another small step towards monetary easing as yuan holds firm",
       "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/",
       "datum": "2026-11-30T06:12:32.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
-      "link": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/",
-      "datum": "2026-11-30T02:59:38.000Z"
     },
     {
       "quelle": "Fed",

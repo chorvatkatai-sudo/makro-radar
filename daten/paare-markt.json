@@ -1,17 +1,17 @@
 {
-  "stand": "2026-11-30T20:04:48.003Z",
+  "stand": "2026-12-01T06:10:44.935Z",
   "ausBriefing": "2026-11-27",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": 0,
+      "baseScore": -1,
       "tiltCot": -2,
       "tiltZins": -2,
       "tiltGesamt": -4,
-      "score": -4,
+      "score": -5,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar auf dem Hoch gegen die Rekord-Short-Wette auf den Euro und den kaum gefallenen Euro-Zins – beides hebt sich diese Woche fast auf, daher neutral.",
+      "treiber": "Fester Dollar auf neuem Hoch gegen die Rekord-Short-Wette auf den Euro – heute entscheidet die Euro-Inflation (erwartet 4,0%). Bewusst nur leicht negativ vor diesem binären Termin.",
       "istCross": false
     },
     {
@@ -49,13 +49,13 @@
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 1,
+      "baseScore": 0,
       "tiltCot": 3,
       "tiltZins": 0,
       "tiltGesamt": 3,
-      "score": 4,
+      "score": 3,
       "cotExtrem": null,
-      "treiber": "Öl kühlte wieder ab (~−1% Wo) und nimmt dem Loonie etwas Rückenwind; Risikofreude federt ab – weitgehend neutral vor den Kanada-Daten.",
+      "treiber": "Fester Dollar gegen einen Loonie mit frischem Zins-Rückenwind (kanadische Zinsen stiegen am stärksten) und etwas festerem Öl – hebt sich weitgehend auf.",
       "istCross": false
     },
     {

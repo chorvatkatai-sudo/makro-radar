@@ -708,7 +708,7 @@
     "country": "CAD",
     "date": "2026-12-03T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "1.1%",
+    "forecast": "-0.3%",
     "previous": "1.0%"
   },
   {
@@ -716,7 +716,7 @@
     "country": "USD",
     "date": "2026-12-03T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "188K",
+    "forecast": "190K",
     "previous": "189K"
   },
   {
@@ -724,7 +724,7 @@
     "country": "USD",
     "date": "2026-12-03T09:45:00-05:00",
     "impact": "Low",
-    "forecast": "54.7",
+    "forecast": "54.8",
     "previous": "54.7"
   },
   {
@@ -756,7 +756,7 @@
     "country": "EUR",
     "date": "2026-12-04T02:45:00-05:00",
     "impact": "Low",
-    "forecast": "0.3%",
+    "forecast": "0.2%",
     "previous": "-0.5%"
   },
   {
@@ -764,7 +764,7 @@
     "country": "GBP",
     "date": "2026-12-04T04:30:00-05:00",
     "impact": "Low",
-    "forecast": "44.3",
+    "forecast": "44.2",
     "previous": "43.6"
   },
   {
@@ -780,7 +780,7 @@
     "country": "EUR",
     "date": "2026-12-04T05:00:00-05:00",
     "impact": "Low",
-    "forecast": "0.4%",
+    "forecast": "0.3%",
     "previous": "-0.7%"
   },
   {
@@ -788,7 +788,7 @@
     "country": "CAD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "20.3K",
+    "forecast": "19.2K",
     "previous": "-4.7K"
   },
   {
@@ -812,7 +812,7 @@
     "country": "USD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "92K",
+    "forecast": "94K",
     "previous": "165K"
   },
   {
@@ -844,7 +844,7 @@
     "country": "USD",
     "date": "2026-12-04T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "53.1",
+    "forecast": "53.4",
     "previous": "51.0"
   },
   {

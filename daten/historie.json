@@ -25926,7 +25926,7 @@
       "land": "CAD",
       "titel": "Labor Productivity q/q",
       "impact": "Low",
-      "prognose": "1.1%",
+      "prognose": "-0.3%",
       "vorher": "1.0%",
       "actual": null,
       "notiz": null
@@ -25936,7 +25936,7 @@
       "land": "USD",
       "titel": "Unemployment Claims",
       "impact": "Low",
-      "prognose": "188K",
+      "prognose": "190K",
       "vorher": "189K",
       "actual": null,
       "notiz": null
@@ -25946,7 +25946,7 @@
       "land": "USD",
       "titel": "Final Services PMI",
       "impact": "Low",
-      "prognose": "54.7",
+      "prognose": "54.8",
       "vorher": "54.7",
       "actual": null,
       "notiz": null
@@ -25986,7 +25986,7 @@
       "land": "EUR",
       "titel": "French Industrial Production m/m",
       "impact": "Low",
-      "prognose": "0.3%",
+      "prognose": "0.2%",
       "vorher": "-0.5%",
       "actual": null,
       "notiz": null
@@ -25996,7 +25996,7 @@
       "land": "GBP",
       "titel": "Construction PMI",
       "impact": "Low",
-      "prognose": "44.3",
+      "prognose": "44.2",
       "vorher": "43.6",
       "actual": null,
       "notiz": null
@@ -26016,7 +26016,7 @@
       "land": "EUR",
       "titel": "Retail Sales m/m",
       "impact": "Low",
-      "prognose": "0.4%",
+      "prognose": "0.3%",
       "vorher": "-0.7%",
       "actual": null,
       "notiz": null
@@ -26026,7 +26026,7 @@
       "land": "CAD",
       "titel": "Employment Change",
       "impact": "High",
-      "prognose": "20.3K",
+      "prognose": "19.2K",
       "vorher": "-4.7K",
       "actual": null,
       "notiz": null
@@ -26056,7 +26056,7 @@
       "land": "USD",
       "titel": "Non-Farm Employment Change",
       "impact": "High",
-      "prognose": "92K",
+      "prognose": "94K",
       "vorher": "165K",
       "actual": null,
       "notiz": null
@@ -26086,7 +26086,7 @@
       "land": "USD",
       "titel": "Prelim UoM Consumer Sentiment",
       "impact": "Medium",
-      "prognose": "53.1",
+      "prognose": "53.4",
       "vorher": "51.0",
       "actual": null,
       "notiz": null

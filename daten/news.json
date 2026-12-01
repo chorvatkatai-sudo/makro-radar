@@ -1,11 +1,35 @@
 {
-  "stand": "2026-11-30T20:04:48.001Z",
+  "stand": "2026-12-01T06:11:15.704Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
+      "datum": "2026-12-01T04:49:03.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan manufacturing activity picks up in November as export orders surge",
+      "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
+      "datum": "2026-12-01T00:43:20.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down",
+      "link": "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/",
+      "datum": "2026-11-30T23:44:42.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
+      "datum": "2026-11-30T21:41:29.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Trump and Netanyahu have been talking about Iran",
@@ -53,30 +77,6 @@
       "titel": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
       "link": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
       "datum": "2026-11-30T08:00:20.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
-      "datum": "2026-11-30T07:31:19.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Germany's inflation woes deepen as import prices jump 12.2% in October",
-      "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
-      "datum": "2026-11-30T07:00:26.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "German retail sales rebound in October but fall short of expectations",
-      "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
-      "datum": "2026-11-30T07:00:15.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "China takes another small step towards monetary easing as yuan holds firm",
-      "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/",
-      "datum": "2026-11-30T06:12:32.000Z"
     },
     {
       "quelle": "Fed",

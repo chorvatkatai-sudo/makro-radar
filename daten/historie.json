@@ -25776,7 +25776,7 @@
       "land": "USD",
       "titel": "Crude Oil Inventories",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "1.0M",
       "vorher": "1.1M",
       "actual": null,
       "notiz": null
@@ -25936,7 +25936,7 @@
       "land": "USD",
       "titel": "Unemployment Claims",
       "impact": "Low",
-      "prognose": "190K",
+      "prognose": "192K",
       "vorher": "189K",
       "actual": null,
       "notiz": null
@@ -25946,7 +25946,7 @@
       "land": "USD",
       "titel": "Final Services PMI",
       "impact": "Low",
-      "prognose": "54.8",
+      "prognose": "54.7",
       "vorher": "54.7",
       "actual": null,
       "notiz": null
@@ -25976,7 +25976,7 @@
       "land": "USD",
       "titel": "Natural Gas Storage",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-21B",
       "vorher": "-24B",
       "actual": null,
       "notiz": null
@@ -26056,7 +26056,7 @@
       "land": "USD",
       "titel": "Non-Farm Employment Change",
       "impact": "High",
-      "prognose": "94K",
+      "prognose": "92K",
       "vorher": "165K",
       "actual": null,
       "notiz": null
@@ -26138,6 +26138,26 @@
       "impact": "Low",
       "prognose": "",
       "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-01T09:13:00-05:00|NZD|GDT Price Index": {
+      "datum": "2026-12-01T09:13:00-05:00",
+      "land": "NZD",
+      "titel": "GDT Price Index",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "0.0%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-01T10:02:00-05:00|USD|RCM/TIPP Economic Optimism": {
+      "datum": "2026-12-01T10:02:00-05:00",
+      "land": "USD",
+      "titel": "RCM/TIPP Economic Optimism",
+      "impact": "Low",
+      "prognose": "49.3",
+      "vorher": "48.5",
       "actual": null,
       "notiz": null
     }

@@ -725,7 +725,7 @@
     "title": "Redbook YoY",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "13%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -775,7 +775,7 @@
     "title": "API Cushing Number",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.775",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -785,7 +785,7 @@
     "title": "API Crude Oil Stock Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "-1.191",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -795,7 +795,7 @@
     "title": "API Distillate Stocks",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -805,7 +805,7 @@
     "title": "API Gasoline Stocks",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2.908",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -815,7 +815,7 @@
     "title": "API Heating Oil",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.109",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -825,7 +825,7 @@
     "title": "API Crude Imports",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.842",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -835,7 +835,7 @@
     "title": "API Product Imports",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.062",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -845,7 +845,7 @@
     "title": "API Crude Runs",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.129",
     "actual": null,
     "quelle": "tradingview"
   },

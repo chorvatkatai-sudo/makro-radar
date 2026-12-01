@@ -1,11 +1,71 @@
 {
-  "stand": "2026-12-01T06:11:15.704Z",
+  "stand": "2026-12-01T23:23:07.287Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/",
+      "datum": "2026-12-01T21:56:40.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "datum": "2026-12-01T21:00:00.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Democrats elect Chuck Schumer as Senate majority leader",
+      "link": "https://investinglive.com/news/democrats-elect-chuck-schumer-as-senate-majority-leader/",
+      "datum": "2026-12-01T15:56:40.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
+      "link": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
+      "datum": "2026-12-01T15:01:06.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations.",
+      "link": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/",
+      "datum": "2026-12-01T15:00:39.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "November USA final S&P Global PMI 53.8 vs 54.5 prelim",
+      "link": "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/",
+      "datum": "2026-12-01T14:47:09.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "November Canada S&P Global PMI 50.1 vs 49.6 prior",
+      "link": "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/",
+      "datum": "2026-12-01T14:33:05.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
+      "datum": "2026-12-01T12:27:56.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
+      "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
+      "datum": "2026-12-01T10:00:14.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-97/",
+      "datum": "2026-12-01T07:22:09.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December",
@@ -25,69 +85,15 @@
       "datum": "2026-11-30T23:44:42.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
-      "datum": "2026-11-30T21:41:29.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump and Netanyahu have been talking about Iran",
-      "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
-      "datum": "2026-11-30T18:35:56.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
-      "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
-      "datum": "2026-11-30T15:40:25.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
-      "link": "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/",
-      "datum": "2026-11-30T13:30:09.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Germany November preliminary CPI +2.6% vs +2.7% y/y expected",
-      "link": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/",
-      "datum": "2026-11-30T13:00:08.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: Dollar stands firm as markets eye the November close",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/",
-      "datum": "2026-11-30T12:46:21.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Cyber Monday trading deals 2026: TradingView, Bookmap, Finviz and prop firms",
-      "link": "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/",
-      "datum": "2026-11-30T09:40:42.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "German state inflation readings hint at a softer November CPI print",
-      "link": "https://investinglive.com/news/german-state-inflation-readings-hint-at-a-softer-november-cpi-print/",
-      "datum": "2026-11-30T09:07:03.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
-      "link": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
-      "datum": "2026-11-30T08:00:20.000Z"
+      "quelle": "Fed",
+      "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "datum": "2026-11-25T20:00:00.000Z"
     },
     {
       "quelle": "Fed",
       "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "datum": "2026-11-25T20:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "datum": "2026-11-25T20:00:00.000Z"
     },
     {
@@ -107,12 +113,6 @@
       "titel": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
       "datum": "2026-11-20T15:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "datum": "2026-11-19T16:00:00.000Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-01T23:23:07.868Z",
+ "erstellt": "2026-12-02T06:12:53.280Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -3394,80 +3394,80 @@ window.MAKRO_DATA = {
   "waehrungen": {
    "USD": {
     "stimmung": "neutral",
-    "score": 4,
-    "grund": "Kletterte zum Monatswechsel auf ein neues Hoch (Index über 104) UND die kurzen US-Zinsen drehten wieder nach oben – die Dezember-Erhöhung ist so gut wie sicher (~95%). Damit bekam der „Momentum-erschöpft“-Eindruck der Vorwoche einen frühen Dämpfer. Klein positiv, weil heute mit Euro-Inflation und US-Industrie zwei harte Tests anstehen."
+    "score": 7,
+    "grund": "Bruch auf ein neues 19-Monats-Hoch (Index gut 104,7) UND die kurzen US-Zinsen drehten diese Woche am stärksten nach oben (+0,20) – die Dezember-Erhöhung ist so gut wie sicher (~95%). Der „Momentum-erschöpft“-Eindruck der Vorwoche ist damit widerlegt: Der Dollar steht jetzt wieder auf frischem Zinsvorteil. Gedeckelt, weil 19-Monats-Hoch + kein belegter Vorsprung."
    },
    "EUR": {
     "stimmung": "neutral",
-    "score": 2,
-    "grund": "Die Spekulanten sind so stark gegen den Euro gewettet wie fast nie (Rekord-Short z−2,55) – dreht die Stimmung, geht es schnell nach oben (Squeeze). Zudem fiel der Euro-Zins am wenigsten und die Risikofreude hilft. Die schwache Euro-Konjunktur deckelt."
+    "score": 1,
+    "grund": "Zwiespältig: Rekord-Short-Wette (z−2,27, Squeeze-Gefahr nach oben) und ein spürbar gestiegener Euro-Zins stützen; dagegen der erstarkende Dollar und die schwache Euro-Konjunktur. Unterm Strich fast neutral."
    },
    "GBP": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Zwiespältig: Die Dienstleistungs-Stimmung kühlte auf ein 5-Monats-Tief (52,0), aber die Industrie-Produktion erreichte ein 27-Monats-Hoch (KI/Verteidigung). Bank of England bleibt bei 4,00% widerstandsfähig, aber der britische Zins fiel – unterm Strich neutral."
+    "grund": "Nur mäßig steigender britischer Zins, Bank of England bei 4,00%, gemischte Konjunktur (schwache Dienstleistungen vs. starke Industrie-Produktion) – unterm Strich neutral."
    },
    "JPY": {
-    "stimmung": "neutral",
-    "score": -2,
-    "grund": "Die zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und drückt den Yen; zudem sind die Spekulanten überfüllt long (z+1,68 = Rückschlag-Risiko). Aber nahe 160 droht Japan mit Eingriffen am Devisenmarkt – das begrenzt den Absturz nach unten."
+    "stimmung": "bärisch",
+    "score": -4,
+    "grund": "Als einzige Währung stieg der Yen-Zins diese Woche NICHT (−0,00) – zusammen mit der zurückgekehrten Risikofreude (Carry) der klarste Zins-Verlierer. Zudem überfüllt long (z+1,93 = Rückschlag-Risiko). Nach unten begrenzt, weil Japan nahe 160 mit Eingriffen droht."
    },
    "CHF": {
     "stimmung": "neutral",
-    "score": -1,
-    "grund": "Die zurückkehrende Risikofreude nimmt dem Franken den Hafen-Bedarf. Dagegen steht: Der Schweizer Zins war diese Woche der EINZIGE, der STIEG – das stützt. Beides hebt sich fast auf, deshalb nur minimal negativ."
+    "score": -2,
+    "grund": "Die sehr ruhigen Börsen nehmen dem Franken den Hafen-Bedarf. Dagegen: Der Schweizer Zins steigt weiter und heute kommt die Schweizer Inflation. Leicht negativ."
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": 2,
-    "grund": "Nach den Wachstumsdaten vom Montag zogen die kanadischen kurzen Zinsen am stärksten von allen an (+0,11) und das Öl ist wieder etwas fester – leichter Rückenwind für den Loonie."
+    "score": 4,
+    "grund": "Doppelter Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am ALLERstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Eigene Stärke-Geschichte, die den Loonie vom Dollar-Block löst."
    },
    "AUD": {
     "stimmung": "bärisch",
-    "score": -4,
-    "grund": "Klarster Verlierer: Arbeitslosigkeit 4,9% (5-Jahres-Hoch, dritter Monat steigend, −43.500 Jobs), und der Aussie-Zins fiel am STÄRKSTEN. Gebremst wird der Fall nur durch die extreme Rekord-Short-Wette (z−3,19 = größte je gemessen = Squeeze-Gefahr, falls es dreht)."
+    "score": -5,
+    "grund": "Klarster Verlierer: Arbeitslosigkeit 4,9% (5-Jahres-Hoch, dritter Monat steigend), heute die Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Gebremst nur durch die extreme Rekord-Short-Wette (z−3,18 = größte je gemessen = Squeeze-Gefahr, falls es dreht)."
    },
    "NZD": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Spannung: extremer Short-Squeeze-Pulver (z−2,23) und der Kiwi-Zins fiel weniger als der US-Zins (leicht anti-Dollar). Dagegen: Risiko-Währung in noch nervösem Markt. Unterm Strich neutral."
+    "grund": "Spannung: extremer Short-Squeeze-Pulver (z−2,2) und der Kiwi-Zins stieg am wenigsten (leicht anti-Dollar). Dagegen: Risiko-Währung, deren Rückenwind durch den festen Dollar begrenzt wird. Unterm Strich neutral."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
-    "score": -1,
-    "treiber": "Fester Dollar auf neuem Hoch gegen die Rekord-Short-Wette auf den Euro – heute entscheidet die Euro-Inflation (erwartet 4,0%). Bewusst nur leicht negativ vor diesem binären Termin."
+    "score": -3,
+    "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein."
    },
    {
     "paar": "GBP/USD",
-    "score": -2,
-    "treiber": "Britische Dienstleistungs-Stimmung kühlte und der britische Zins fiel – leichter Vorteil für den Dollar, der sein Hoch hält."
+    "score": -3,
+    "treiber": "Fester Dollar mit frischem Zins-Rückenwind gegen ein Pfund mit nur mäßig steigendem Zins und gemischter Konjunktur."
    },
    {
     "paar": "USD/JPY",
-    "score": 2,
-    "treiber": "Zurückkehrende Risikofreude plus überfüllte Yen-Long-Wetten sprechen für ein höheres Paar – bewusst klein gehalten, weil Japan nahe 160 mit Eingriffen droht."
+    "score": 4,
+    "treiber": "Zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und der Zins-Abstand zum Yen öffnete sich maximal – als Einziger stieg der Yen-Zins NICHT. Bewusst gedeckelt: nahe 160 droht Japan mit Eingriffen, und überfüllte Yen-Wetten bergen Rückschlag-Risiko."
    },
    {
     "paar": "AUD/USD",
-    "score": -5,
-    "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%) und am stärksten gefallener Aussie-Zins – das löst den Aussie klar vom Dollar-Block nach unten. Extrem-Short bremst den Fall aber."
+    "score": -6,
+    "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), heute Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur."
    },
    {
     "paar": "USD/CAD",
     "score": 0,
-    "treiber": "Fester Dollar gegen einen Loonie mit frischem Zins-Rückenwind (kanadische Zinsen stiegen am stärksten) und etwas festerem Öl – hebt sich weitgehend auf."
+    "treiber": "Fester Dollar trifft auf einen Loonie mit eigenem Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Beides hebt sich weitgehend auf."
    },
    {
     "paar": "USD/CHF",
     "score": 3,
-    "treiber": "Dollar auf dem Hoch + nachlassender Hafen-Bedarf beim Franken sprechen fürs Paar; der steigende Schweizer Zins dämpft es aber (transparent im Overlay)."
+    "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen ruhig) sprechen fürs Paar; der weiter steigende Schweizer Zins und die heutige Schweizer Inflation dämpfen es."
    },
    {
     "paar": "NZD/USD",
     "score": -2,
-    "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze und der anti-Dollar-Zins federn den Rückgang ab."
+    "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze und der am wenigsten gestiegene Kiwi-Zins (leicht anti-Dollar) federn den Rückgang ab."
    }
   ],
   "wochenausblick": {
@@ -3580,23 +3580,23 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: EUR/USD und USD/CAD bewusst neutral (Euro-Squeeze + Zins bzw. Öl lösen sie vom Dollar-Block), AUD/USD als eigene Jobs-Story tief negativ – keine 7-fach identische Dollar-Wette."
   ],
   "tagesnews": {
-   "stand": "2026-12-01",
-   "wochentag": "Dienstag",
-   "tenor": "Großer Datentag: Euro-Inflation (Vormittag) und US-Industrie-Stimmung (Nachmittag) stehen an. Der Dollar kletterte überraschend auf ein neues Hoch – die kurzen US-Zinsen drehten wieder nach oben.",
+   "stand": "2026-12-02",
+   "wochentag": "Mittwoch",
+   "tenor": "Der Dollar brach auf ein neues 19-Monats-Hoch aus, weil die kurzen US-Zinsen wieder kräftig nach oben drehten – der eigentliche Härtetest der Woche ist aber der US-Jobbericht am Freitag.",
    "heute": [
-    "🇪🇺 Um 11:00 (Wien) kommt die Euro-Inflation für November (erwartet rund 4,0%) – der wichtigste Termin für den Euro heute.",
-    "🇺🇸 Um 16:00 (Wien) folgt die US-Industrie-Stimmung (erwartet ~55,2) plus die offenen Stellen am US-Arbeitsmarkt (JOLTS) – erste Vorboten vor dem großen Jobbericht am Freitag.",
-    "💵 Der Dollar ist zum Monatswechsel auf ein neues Hoch über 104 gestiegen; anders als in der Vorwoche drehten die kurzen US-Zinsen dabei wieder nach oben – der Eindruck „Momentum erschöpft“ vom Freitag bekam einen frühen Dämpfer.",
-    "🥇 Gold hält sich bei rund 3.660 Dollar, das Angst-Barometer fiel weiter auf etwa 22 (ruhige Börsen)."
+    "🇦🇺 Über Nacht kam Australiens Wirtschaftswachstum für das dritte Quartal (erwartet +0,5%) – der wichtigste Termin für den australischen Dollar, der ohnehin schon unter Druck steht (Jobmarkt-Schock, Arbeitslosigkeit 4,9%).",
+    "🇨🇭 Heute meldet die Schweiz ihre Inflation (erwartet −0,2% zum Vormonat) – ein kleineres Franken-Ereignis; die Schweizer Zinsen waren zuletzt die einzigen, die stiegen.",
+    "💵 Der Dollar hält sein neues Hoch (Dollar-Index gut 104,7): Was sich seit Freitag gedreht hat, sind die kurzen US-Zinsen – sie zogen diese Woche am stärksten an (+0,20) und geben dem Dollar frischen Rückenwind statt des zuvor befürchteten „Momentum erschöpft“.",
+    "📅 Ruhigerer Tag vor dem Doppel: morgen US-Dienstleistungs-Stimmung, Freitag der große US-Arbeitsmarktbericht (erwartet +90.000 Stellen)."
    ],
    "gestern": [
-    "🇨🇳 Am Montagmorgen kam Chinas Industrie-Stimmung – ein Fühler für die Weltkonjunktur und besonders wichtig für den rohstofflastigen australischen Dollar.",
-    "🇨🇦 Ebenfalls Montag meldete Kanada sein Wirtschaftswachstum fürs dritte Quartal; danach zogen die kanadischen kurzen Zinsen am stärksten von allen an – leichter Rückenwind für den kanadischen Dollar.",
-    "💵 Der Dollar baute sein 19-Monats-Hoch weiter aus (Dollar-Index auf gut 104) – gestützt von wieder steigenden kurzen US-Zinsen.",
-    "₿ Bitcoin blieb unter der Marke von 60.000 Dollar (rund 58.000)."
+    "🇺🇸 Dienstagnachmittag kamen die US-Industrie-Stimmung und die offenen Stellen (JOLTS) – das Markturteil war eindeutig: Der Dollar sprang, die kurzen US-Zinsen drehten kräftig nach oben und die Dezember-Zinserhöhung gilt als so gut wie sicher (~95%). Das liest sich wie feste US-Daten.",
+    "🇪🇺 Am Vormittag die Euro-Inflation für November (erwartet rund 4,0%) – sie konnte dem Euro gegen den erstarkenden Dollar nicht helfen.",
+    "💵 Der Dollar-Index stieg auf 104,7 (+0,9% auf Wochensicht = neues 19-Monats-Hoch); das Angst-Barometer fiel weiter auf etwa 19 (sehr ruhige Börsen, Risikofreude voll zurück).",
+    "🥇 Gold gab auf rund 3.630 Dollar nach, die lange US-Zinsmarke kletterte auf gut 5,05% – beides passt zum festen Dollar.",
+    "🛢️ Öl zog spürbar an (US-Sorte +4,9% auf der Woche) – das stützt den kanadischen Dollar, dessen kurze Zinsen diese Woche sogar am allerstärksten anzogen (+0,21)."
    ],
    "ausblick": [
-    "🇦🇺 Mittwoch 2.12.: australisches Wirtschaftswachstum Q3 (erwartet +0,5%).",
     "🇺🇸 Donnerstag 3.12.: US-Dienstleistungs-Stimmung (erwartet 54,5).",
     "🎯 Freitag 4.12.: US-Arbeitsmarktbericht (erwartet +90.000 Stellen, Quote 4,1%) = DAS Ereignis der Woche + kanadischer Arbeitsmarkt + US-Verbraucherstimmung."
    ]
@@ -4519,46 +4519,46 @@ window.MAKRO_DATA = {
  "paareMarkt": [
   {
    "paar": "EUR/USD",
-   "baseScore": -1,
+   "baseScore": -3,
    "tiltCot": -1,
    "tiltZins": -4,
    "tiltGesamt": -5,
-   "score": -6,
+   "score": -8,
    "cotExtrem": "extrem",
-   "treiber": "Fester Dollar auf neuem Hoch gegen die Rekord-Short-Wette auf den Euro – heute entscheidet die Euro-Inflation (erwartet 4,0%). Bewusst nur leicht negativ vor diesem binären Termin.",
+   "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein.",
    "istCross": false
   },
   {
    "paar": "GBP/USD",
-   "baseScore": -2,
+   "baseScore": -3,
    "tiltCot": -3,
    "tiltZins": -5,
    "tiltGesamt": -8,
-   "score": -10,
+   "score": -11,
    "cotExtrem": null,
-   "treiber": "Britische Dienstleistungs-Stimmung kühlte und der britische Zins fiel – leichter Vorteil für den Dollar, der sein Hoch hält.",
+   "treiber": "Fester Dollar mit frischem Zins-Rückenwind gegen ein Pfund mit nur mäßig steigendem Zins und gemischter Konjunktur.",
    "istCross": false
   },
   {
    "paar": "USD/JPY",
-   "baseScore": 2,
+   "baseScore": 4,
    "tiltCot": -5,
    "tiltZins": 8,
    "tiltGesamt": 3,
-   "score": 5,
+   "score": 7,
    "cotExtrem": "erhoeht",
-   "treiber": "Zurückkehrende Risikofreude plus überfüllte Yen-Long-Wetten sprechen für ein höheres Paar – bewusst klein gehalten, weil Japan nahe 160 mit Eingriffen droht.",
+   "treiber": "Zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und der Zins-Abstand zum Yen öffnete sich maximal – als Einziger stieg der Yen-Zins NICHT. Bewusst gedeckelt: nahe 160 droht Japan mit Eingriffen, und überfüllte Yen-Wetten bergen Rückschlag-Risiko.",
    "istCross": false
   },
   {
    "paar": "AUD/USD",
-   "baseScore": -5,
+   "baseScore": -6,
    "tiltCot": -2,
    "tiltZins": -5,
    "tiltGesamt": -7,
-   "score": -12,
+   "score": -13,
    "cotExtrem": "extrem",
-   "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%) und am stärksten gefallener Aussie-Zins – das löst den Aussie klar vom Dollar-Block nach unten. Extrem-Short bremst den Fall aber.",
+   "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), heute Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
    "istCross": false
   },
   {
@@ -4569,7 +4569,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 2,
    "score": 2,
    "cotExtrem": null,
-   "treiber": "Fester Dollar gegen einen Loonie mit frischem Zins-Rückenwind (kanadische Zinsen stiegen am stärksten) und etwas festerem Öl – hebt sich weitgehend auf.",
+   "treiber": "Fester Dollar trifft auf einen Loonie mit eigenem Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Beides hebt sich weitgehend auf.",
    "istCross": false
   },
   {
@@ -4580,7 +4580,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 4,
    "score": 7,
    "cotExtrem": null,
-   "treiber": "Dollar auf dem Hoch + nachlassender Hafen-Bedarf beim Franken sprechen fürs Paar; der steigende Schweizer Zins dämpft es aber (transparent im Overlay).",
+   "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen ruhig) sprechen fürs Paar; der weiter steigende Schweizer Zins und die heutige Schweizer Inflation dämpfen es.",
    "istCross": false
   },
   {
@@ -4591,7 +4591,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -8,
    "score": -10,
    "cotExtrem": "extrem",
-   "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze und der anti-Dollar-Zins federn den Rückgang ab.",
+   "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze und der am wenigsten gestiegene Kiwi-Zins (leicht anti-Dollar) federn den Rückgang ab.",
    "istCross": false
   },
   {
@@ -4607,11 +4607,11 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/JPY",
-   "baseScore": 2,
+   "baseScore": 3,
    "tiltCot": -2,
    "tiltZins": 4,
    "tiltGesamt": 2,
-   "score": 4,
+   "score": 5,
    "cotExtrem": "extrem",
    "treiber": "",
    "istCross": true
@@ -4640,7 +4640,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-01T23:23:07.300Z",
+  "stand": "2026-12-02T06:12:53.279Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 95,
   "gewertet": 43,

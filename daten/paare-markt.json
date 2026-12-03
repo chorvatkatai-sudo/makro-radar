@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03T06:12:05.114Z",
+  "stand": "2026-12-03T06:15:17.327Z",
   "ausBriefing": "2026-11-27",
   "overlayAktiv": true,
   "paare": [
@@ -7,9 +7,9 @@
       "paar": "EUR/USD",
       "baseScore": -3,
       "tiltCot": -1,
-      "tiltZins": -5,
-      "tiltGesamt": -6,
-      "score": -9,
+      "tiltZins": -4,
+      "tiltGesamt": -5,
+      "score": -8,
       "cotExtrem": "extrem",
       "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein.",
       "istCross": false
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": 4,
       "tiltCot": -5,
-      "tiltZins": 6,
-      "tiltGesamt": 1,
-      "score": 5,
+      "tiltZins": 5,
+      "tiltGesamt": 0,
+      "score": 4,
       "cotExtrem": "erhoeht",
       "treiber": "Zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und der Zins-Abstand zum Yen öffnete sich maximal – als Einziger stieg der Yen-Zins NICHT. Bewusst gedeckelt: nahe 160 droht Japan mit Eingriffen, und überfüllte Yen-Wetten bergen Rückschlag-Risiko.",
       "istCross": false
@@ -51,9 +51,9 @@
       "paar": "USD/CAD",
       "baseScore": 0,
       "tiltCot": 2,
-      "tiltZins": -1,
-      "tiltGesamt": 1,
-      "score": 1,
+      "tiltZins": -2,
+      "tiltGesamt": 0,
+      "score": 0,
       "cotExtrem": null,
       "treiber": "Fester Dollar trifft auf einen Loonie mit eigenem Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Beides hebt sich weitgehend auf.",
       "istCross": false
@@ -95,9 +95,9 @@
       "paar": "EUR/JPY",
       "baseScore": 3,
       "tiltCot": -2,
-      "tiltZins": 1,
-      "tiltGesamt": -1,
-      "score": 2,
+      "tiltZins": 0,
+      "tiltGesamt": -2,
+      "score": 1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true

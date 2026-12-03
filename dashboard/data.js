@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-03T06:12:05.128Z",
+ "erstellt": "2026-12-03T06:15:17.830Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -1512,7 +1512,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Exports YoY",
    "impact": "High",
-   "forecast": "",
+   "forecast": "31%",
    "previous": "35.2%",
    "actual": null,
    "quelle": "tradingview"
@@ -1522,7 +1522,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Imports YoY",
    "impact": "High",
-   "forecast": "",
+   "forecast": "40.8%",
    "previous": "41.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -1532,7 +1532,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Balance of Trade",
    "impact": "High",
-   "forecast": "",
+   "forecast": "129 $",
    "previous": "105.28 $",
    "actual": null,
    "quelle": "tradingview"
@@ -1872,7 +1872,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Inflation Rate YoY",
    "impact": "High",
-   "forecast": "",
+   "forecast": "0.6%",
    "previous": "0.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -1882,7 +1882,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Inflation Rate MoM",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "-0.2%",
    "previous": "0%",
    "actual": null,
    "quelle": "tradingview"
@@ -1892,7 +1892,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "PPI YoY",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "5.2%",
    "previous": "5.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -2402,7 +2402,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "M2 Money Supply YoY",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "7.1%",
    "previous": "7.1%",
    "actual": null,
    "quelle": "tradingview"
@@ -2412,7 +2412,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "New Yuan Loans",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "100 CNY",
    "previous": "-100 CNY",
    "actual": null,
    "quelle": "tradingview"
@@ -2422,7 +2422,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Loan Growth YoY",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "4.6%",
    "previous": "4.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -2432,7 +2432,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "title": "Total Social Financing",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "1820 CNY",
    "previous": "1150 CNY",
    "actual": null,
    "quelle": "tradingview"
@@ -4065,7 +4065,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-03T04:31:11.420Z",
+  "stand": "2026-12-03T06:15:16.969Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -4137,9 +4137,9 @@ window.MAKRO_DATA = {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 86.99,
+    "wert": 86.49,
     "tagProzent": 0,
-    "wocheProzent": 4.71,
+    "wocheProzent": 4.1,
     "renditeDelta": false,
     "verlauf": [
      88.12,
@@ -4162,17 +4162,17 @@ window.MAKRO_DATA = {
      82.4,
      86.41,
      86.99,
-     86.99,
-     86.99
+     86.49,
+     86.49
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 92.52,
+    "wert": 91.87,
     "tagProzent": 0,
-    "wocheProzent": -3.06,
+    "wocheProzent": -3.74,
     "renditeDelta": false,
     "verlauf": [
      94.62,
@@ -4195,17 +4195,17 @@ window.MAKRO_DATA = {
      95.66,
      94.79,
      95.33,
-     92.52,
-     92.52
+     91.87,
+     91.87
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3689.7,
+    "wert": 3674.2,
     "tagProzent": 0,
-    "wocheProzent": 1.38,
+    "wocheProzent": 0.95,
     "renditeDelta": false,
     "verlauf": [
      4073,
@@ -4228,8 +4228,8 @@ window.MAKRO_DATA = {
      3665.8,
      3627.7,
      3679.5,
-     3689.7,
-     3689.7
+     3674.2,
+     3674.2
     ]
    },
    "US02Y": {
@@ -4315,9 +4315,9 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 59104.44,
+    "wert": 56363.3,
     "tagProzent": 0,
-    "wocheProzent": -0.37,
+    "wocheProzent": -4.99,
     "renditeDelta": false,
     "verlauf": [
      71342.97,
@@ -4340,17 +4340,17 @@ window.MAKRO_DATA = {
      59959.48,
      59535.66,
      59621.58,
-     59104.44,
-     59104.44
+     56363.3,
+     56363.3
     ]
    },
    "FEDFUT": {
     "name": "Fed-Erwartung (FF-Futures)",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.18,
-    "tagProzent": 0,
-    "wocheProzent": 0.3,
+    "wert": 4.17,
+    "tagProzent": 0.1,
+    "wocheProzent": 0.29,
     "renditeDelta": true,
     "verlauf": [
      3.88,
@@ -4371,10 +4371,10 @@ window.MAKRO_DATA = {
      3.88,
      3.88,
      3.88,
+     3.88,
      4.08,
      4.07,
-     4.18,
-     4.18
+     4.17
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
@@ -4473,8 +4473,8 @@ window.MAKRO_DATA = {
    "stand": "2026-12-03",
    "werte": {
     "USD": {
-     "wert": 4.873,
-     "wocheDelta": 0.194
+     "wert": 4.862,
+     "wocheDelta": 0.183
     },
     "EUR": {
      "wert": 3.138,
@@ -4485,12 +4485,12 @@ window.MAKRO_DATA = {
      "wocheDelta": 0.059
     },
     "JPY": {
-     "wert": 1.857,
-     "wocheDelta": 0.039
+     "wert": 1.866,
+     "wocheDelta": 0.048
     },
     "AUD": {
-     "wert": 4.782,
-     "wocheDelta": 0.086
+     "wert": 4.771,
+     "wocheDelta": 0.075
     },
     "CAD": {
      "wert": 3.433,
@@ -4519,9 +4519,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/USD",
    "baseScore": -3,
    "tiltCot": -1,
-   "tiltZins": -5,
-   "tiltGesamt": -6,
-   "score": -9,
+   "tiltZins": -4,
+   "tiltGesamt": -5,
+   "score": -8,
    "cotExtrem": "extrem",
    "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein.",
    "istCross": false
@@ -4541,9 +4541,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 4,
    "tiltCot": -5,
-   "tiltZins": 6,
-   "tiltGesamt": 1,
-   "score": 5,
+   "tiltZins": 5,
+   "tiltGesamt": 0,
+   "score": 4,
    "cotExtrem": "erhoeht",
    "treiber": "Zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und der Zins-Abstand zum Yen öffnete sich maximal – als Einziger stieg der Yen-Zins NICHT. Bewusst gedeckelt: nahe 160 droht Japan mit Eingriffen, und überfüllte Yen-Wetten bergen Rückschlag-Risiko.",
    "istCross": false
@@ -4563,9 +4563,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 0,
    "tiltCot": 2,
-   "tiltZins": -1,
-   "tiltGesamt": 1,
-   "score": 1,
+   "tiltZins": -2,
+   "tiltGesamt": 0,
+   "score": 0,
    "cotExtrem": null,
    "treiber": "Fester Dollar trifft auf einen Loonie mit eigenem Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Beides hebt sich weitgehend auf.",
    "istCross": false
@@ -4607,9 +4607,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 3,
    "tiltCot": -2,
-   "tiltZins": 1,
-   "tiltGesamt": -1,
-   "score": 2,
+   "tiltZins": 0,
+   "tiltGesamt": -2,
+   "score": 1,
    "cotExtrem": "extrem",
    "treiber": "",
    "istCross": true
@@ -4638,7 +4638,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-03T06:12:05.128Z",
+  "stand": "2026-12-03T06:15:17.337Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 95,
   "gewertet": 43,
@@ -4754,7 +4754,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-03T04:31:12.099Z",
+  "stand": "2026-12-03T06:15:17.829Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4993,13 +4993,19 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-03T04:31:11.801Z",
+  "stand": "2026-12-03T06:15:17.324Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
+    "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
+    "datum": "2026-12-03T05:28:51.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "Just one more hurdle before markets face the US jobs report",
@@ -5065,12 +5071,6 @@ window.MAKRO_DATA = {
     "titel": "Japan may be ready to turn the page on deflation, government adviser suggests",
     "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
     "datum": "2026-12-02T05:02:04.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
-    "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
-    "datum": "2026-12-02T01:24:43.000Z"
    },
    {
     "quelle": "Fed",

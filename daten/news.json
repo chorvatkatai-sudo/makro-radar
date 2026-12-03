@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-03T04:31:11.801Z",
+  "stand": "2026-12-03T06:15:17.324Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
+      "datum": "2026-12-03T05:28:51.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Just one more hurdle before markets face the US jobs report",
@@ -71,12 +77,6 @@
       "titel": "Japan may be ready to turn the page on deflation, government adviser suggests",
       "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
       "datum": "2026-12-02T05:02:04.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
-      "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
-      "datum": "2026-12-02T01:24:43.000Z"
     },
     {
       "quelle": "Fed",

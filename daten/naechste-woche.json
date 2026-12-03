@@ -544,7 +544,7 @@
     "country": "CNY",
     "title": "Exports YoY",
     "impact": "High",
-    "forecast": "",
+    "forecast": "31%",
     "previous": "35.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -554,7 +554,7 @@
     "country": "CNY",
     "title": "Imports YoY",
     "impact": "High",
-    "forecast": "",
+    "forecast": "40.8%",
     "previous": "41.6%",
     "actual": null,
     "quelle": "tradingview"
@@ -564,7 +564,7 @@
     "country": "CNY",
     "title": "Balance of Trade",
     "impact": "High",
-    "forecast": "",
+    "forecast": "129 $",
     "previous": "105.28 $",
     "actual": null,
     "quelle": "tradingview"
@@ -904,7 +904,7 @@
     "country": "CNY",
     "title": "Inflation Rate YoY",
     "impact": "High",
-    "forecast": "",
+    "forecast": "0.6%",
     "previous": "0.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -914,7 +914,7 @@
     "country": "CNY",
     "title": "Inflation Rate MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "-0.2%",
     "previous": "0%",
     "actual": null,
     "quelle": "tradingview"
@@ -924,7 +924,7 @@
     "country": "CNY",
     "title": "PPI YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "5.2%",
     "previous": "5.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -1434,7 +1434,7 @@
     "country": "CNY",
     "title": "M2 Money Supply YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "7.1%",
     "previous": "7.1%",
     "actual": null,
     "quelle": "tradingview"
@@ -1444,7 +1444,7 @@
     "country": "CNY",
     "title": "New Yuan Loans",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "100 CNY",
     "previous": "-100 CNY",
     "actual": null,
     "quelle": "tradingview"
@@ -1454,7 +1454,7 @@
     "country": "CNY",
     "title": "Loan Growth YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "4.6%",
     "previous": "4.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -1464,7 +1464,7 @@
     "country": "CNY",
     "title": "Total Social Financing",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "1820 CNY",
     "previous": "1150 CNY",
     "actual": null,
     "quelle": "tradingview"

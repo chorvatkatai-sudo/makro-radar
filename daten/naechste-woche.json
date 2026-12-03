@@ -935,7 +935,7 @@
     "title": "MBA 5/1 ARM Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.29%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -945,7 +945,7 @@
     "title": "MBA 5/1 ARM Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.71%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -955,7 +955,7 @@
     "title": "MBA 15-Year Mortgage Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.65%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -965,7 +965,7 @@
     "title": "MBA 15-Year Mortgage Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.9%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -975,7 +975,7 @@
     "title": "MBA 15-Year Mortgage Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.99%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -985,7 +985,7 @@
     "title": "MBA Mortgage Applications",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-3.6%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -995,7 +995,7 @@
     "title": "MBA 30-Year Mortgage Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "7.28%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1005,7 +1005,7 @@
     "title": "MBA Mortgage Market Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "204.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1015,7 +1015,7 @@
     "title": "MBA Purchase Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "155",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1025,7 +1025,7 @@
     "title": "MBA Mortgage Refinance Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "468.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1035,7 +1035,7 @@
     "title": "MBA 5/1 ARM Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "1.14%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1095,7 +1095,7 @@
     "title": "EIA Ethanol Production",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "1142",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1105,7 +1105,7 @@
     "title": "EIA Ethanol Stocks",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "25057",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1115,7 +1115,7 @@
     "title": "EIA Cushing Crude Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.59",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1125,7 +1125,7 @@
     "title": "EIA Crude Oil Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.999",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1135,7 +1135,7 @@
     "title": "EIA Refinery Crude Runs Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.059",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1145,7 +1145,7 @@
     "title": "EIA Distillate Fuel Production Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.308",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1155,7 +1155,7 @@
     "title": "EIA Gasoline Production Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.034",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1165,7 +1165,7 @@
     "title": "EIA Crude Oil Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "3.288",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1175,7 +1175,7 @@
     "title": "EIA Distillate Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1.193",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1185,7 +1185,7 @@
     "title": "EIA Gasoline Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "1.138",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1195,7 +1195,7 @@
     "title": "EIA Heating Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.212",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1205,7 +1205,7 @@
     "title": "United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.011",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1215,7 +1215,7 @@
     "title": "EIA Product Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.091",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1225,7 +1225,7 @@
     "title": "EIA Refinery Utilization Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1235,7 +1235,7 @@
     "title": "EIA Crude Oil Exports Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.453",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1264,7 +1264,7 @@
     "country": "USD",
     "title": "Interest Rate",
     "impact": "High",
-    "forecast": "",
+    "forecast": "4.25%",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1385,7 +1385,7 @@
     "title": "Foreign Bond Investment",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-37.1 ¥",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1395,7 +1395,7 @@
     "title": "Bond Investment by Foreigners",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "128.6 ¥",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1405,7 +1405,7 @@
     "title": "Foreign Stock Investment",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "305.5 ¥",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1415,7 +1415,7 @@
     "title": "Stock Investment by Foreigners",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-468.4 ¥",
     "actual": null,
     "quelle": "tradingview"
   },

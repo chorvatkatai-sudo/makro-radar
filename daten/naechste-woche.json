@@ -1994,7 +1994,7 @@
     "country": "USD",
     "title": "WASDE World Wheat Ending Stocks",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "281.35",
     "previous": "280.82",
     "actual": null,
     "quelle": "tradingview"
@@ -2004,7 +2004,7 @@
     "country": "USD",
     "title": "WASDE World Corn Ending Stocks",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "282.3",
     "previous": "281.94",
     "actual": null,
     "quelle": "tradingview"
@@ -2014,7 +2014,7 @@
     "country": "USD",
     "title": "WASDE World Soybean Ending Stocks",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "123.7",
     "previous": "123.5",
     "actual": null,
     "quelle": "tradingview"

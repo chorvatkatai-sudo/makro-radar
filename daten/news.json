@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-04T21:18:35.642Z",
+  "stand": "2026-12-04T23:42:47.480Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "datum": "2026-12-04T21:30:00.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
@@ -86,14 +92,14 @@
     },
     {
       "quelle": "Fed",
-      "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "datum": "2026-11-25T20:00:00.000Z"
     },
     {
       "quelle": "Fed",
-      "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "datum": "2026-11-25T20:00:00.000Z"
     },
     {
@@ -107,12 +113,6 @@
       "titel": "Federal Reserve announces College Fed Challenge winners",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
       "datum": "2026-11-20T21:15:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "datum": "2026-11-20T15:00:00.000Z"
     }
   ]
 }

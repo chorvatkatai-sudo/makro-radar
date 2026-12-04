@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-04T21:18:36.560Z",
+ "erstellt": "2026-12-04T23:42:47.847Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -2953,7 +2953,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "title": "WASDE World Wheat Ending Stocks",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "281.35",
    "previous": "280.82",
    "actual": null,
    "quelle": "tradingview"
@@ -2963,7 +2963,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "title": "WASDE World Corn Ending Stocks",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "282.3",
    "previous": "281.94",
    "actual": null,
    "quelle": "tradingview"
@@ -2973,7 +2973,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "title": "WASDE World Soybean Ending Stocks",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "123.7",
    "previous": "123.5",
    "actual": null,
    "quelle": "tradingview"
@@ -4049,15 +4049,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-04T21:18:35.314Z",
+  "stand": "2026-12-04T23:42:47.149Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 104.92,
+    "wert": 104.94,
     "tagProzent": 0,
-    "wocheProzent": 0.51,
+    "wocheProzent": 0.53,
     "renditeDelta": false,
     "verlauf": [
      101.55,
@@ -4080,17 +4080,17 @@ window.MAKRO_DATA = {
      104.72,
      104.84,
      105.04,
-     104.92,
-     104.92
+     104.94,
+     104.94
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 21.75,
+    "wert": 21.67,
     "tagProzent": 0,
-    "wocheProzent": -0.96,
+    "wocheProzent": -1.32,
     "renditeDelta": false,
     "verlauf": [
      25.64,
@@ -4113,17 +4113,17 @@ window.MAKRO_DATA = {
      19.26,
      18.38,
      18.46,
-     21.75,
-     21.75
+     21.67,
+     21.67
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 83.1,
+    "wert": 83.07,
     "tagProzent": 0,
-    "wocheProzent": 0.85,
+    "wocheProzent": 0.81,
     "renditeDelta": false,
     "verlauf": [
      90.52,
@@ -4146,17 +4146,17 @@ window.MAKRO_DATA = {
      86.41,
      86.99,
      84.36,
-     83.1,
-     83.1
+     83.07,
+     83.07
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 91.54,
+    "wert": 91.44,
     "tagProzent": 0,
-    "wocheProzent": -4.31,
+    "wocheProzent": -4.41,
     "renditeDelta": false,
     "verlauf": [
      98.29,
@@ -4179,17 +4179,17 @@ window.MAKRO_DATA = {
      94.79,
      95.33,
      92.94,
-     91.54,
-     91.54
+     91.44,
+     91.44
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3807.4,
+    "wert": 3820.1,
     "tagProzent": 0,
-    "wocheProzent": 3.86,
+    "wocheProzent": 4.21,
     "renditeDelta": false,
     "verlauf": [
      4113.5,
@@ -4212,8 +4212,8 @@ window.MAKRO_DATA = {
      3627.7,
      3679.5,
      3770.9,
-     3807.4,
-     3807.4
+     3820.1,
+     3820.1
     ]
    },
    "US02Y": {
@@ -4299,9 +4299,9 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48364.05,
+    "wert": 45581.01,
     "tagProzent": 0,
-    "wocheProzent": -18.76,
+    "wocheProzent": -23.44,
     "renditeDelta": false,
     "verlauf": [
      64128.05,
@@ -4324,8 +4324,8 @@ window.MAKRO_DATA = {
      59621.58,
      58867.99,
      52760.89,
-     48364.05,
-     48364.05
+     45581.01,
+     45581.01
     ]
    },
    "FEDFUT": {
@@ -4457,8 +4457,8 @@ window.MAKRO_DATA = {
    "stand": "2026-12-04",
    "werte": {
     "USD": {
-     "wert": 4.804,
-     "wocheDelta": 0.146
+     "wert": 4.806,
+     "wocheDelta": 0.148
     },
     "EUR": {
      "wert": 3.072,
@@ -4477,8 +4477,8 @@ window.MAKRO_DATA = {
      "wocheDelta": 0.057
     },
     "CAD": {
-     "wert": 3.37,
-     "wocheDelta": 0.175
+     "wert": 3.365,
+     "wocheDelta": 0.17
     },
     "CHF": {
      "wert": 0.397,
@@ -4622,7 +4622,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-04T21:18:35.652Z",
+  "stand": "2026-12-04T23:42:47.489Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
   "gewertet": 44,
@@ -4738,7 +4738,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-04T21:18:36.557Z",
+  "stand": "2026-12-04T23:42:47.845Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4977,13 +4977,19 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-04T21:18:35.642Z",
+  "stand": "2026-12-04T23:42:47.480Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "Fed",
+    "titel": "Federal Reserve Board announces approval of application by First Bancorp",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "datum": "2026-12-04T21:30:00.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
@@ -5064,14 +5070,14 @@ window.MAKRO_DATA = {
    },
    {
     "quelle": "Fed",
-    "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "datum": "2026-11-25T20:00:00.000Z"
    },
    {
     "quelle": "Fed",
-    "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+    "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "datum": "2026-11-25T20:00:00.000Z"
    },
    {
@@ -5085,12 +5091,6 @@ window.MAKRO_DATA = {
     "titel": "Federal Reserve announces College Fed Challenge winners",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
     "datum": "2026-11-20T21:15:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-    "datum": "2026-11-20T15:00:00.000Z"
    }
   ]
  },

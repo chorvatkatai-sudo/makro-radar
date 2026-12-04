@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-04T05:41:25.716Z",
+ "erstellt": "2026-12-04T06:12:25.991Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -3385,13 +3385,13 @@ window.MAKRO_DATA = {
   "waehrungen": {
    "USD": {
     "stimmung": "neutral",
-    "score": 7,
-    "grund": "Bruch auf ein neues 19-Monats-Hoch (Index gut 104,7) UND die kurzen US-Zinsen drehten diese Woche am stärksten nach oben (+0,20) – die Dezember-Erhöhung ist so gut wie sicher (~95%). Der „Momentum-erschöpft“-Eindruck der Vorwoche ist damit widerlegt: Der Dollar steht jetzt wieder auf frischem Zinsvorteil. Gedeckelt, weil 19-Monats-Hoch + kein belegter Vorsprung."
+    "score": 9,
+    "grund": "Der Ausbruch auf das neue 19-Monats-Hoch (Index gut 105) ist diese Woche durch starke US-Konjunkturdaten UNTERMAUERT worden: beide Stimmungs-Barometer der Wirtschaft klar über Erwartung (Industrie 55,4, Dienstleistungen 55,8) und sehr wenige neue Arbeitslose (181.000). Dazu frischer Zins-Rückenwind (kurze US-Zinsen stiegen am zweitstärksten) und die Dezember-Erhöhung gilt als sicher (~95%). ABER: Heute Nachmittag der Arbeitsmarktbericht als echter Test – deshalb gedeckelt, kein belegter Vorsprung."
    },
    "EUR": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Zwiespältig: Rekord-Short-Wette (z−2,27, Squeeze-Gefahr nach oben) und ein spürbar gestiegener Euro-Zins stützen; dagegen der erstarkende Dollar und die schwache Euro-Konjunktur. Unterm Strich fast neutral."
+    "score": -2,
+    "grund": "Die Euro-Inflation kühlte überraschend auf 3,7% ab (unter den erwarteten ~4,0%, vor allem billigere Energie) – das nimmt der Europäischen Zentralbank den Druck und dämpft den Euro leicht. Gegengewicht: die Rekord-Short-Wette (Squeeze-Gefahr nach oben) und ein spürbar gestiegener Euro-Zins. Unterm Strich leicht negativ."
    },
    "GBP": {
     "stimmung": "neutral",
@@ -3406,7 +3406,7 @@ window.MAKRO_DATA = {
    "CHF": {
     "stimmung": "neutral",
     "score": -2,
-    "grund": "Die sehr ruhigen Börsen nehmen dem Franken den Hafen-Bedarf. Dagegen: Der Schweizer Zins steigt weiter und heute kommt die Schweizer Inflation. Leicht negativ."
+    "grund": "Die sehr ruhigen Börsen (Angst-Barometer auf gut 18, voll Risikofreude) nehmen dem Franken den Hafen-Bedarf. Dagegen: Der Schweizer Zins steigt weiter. Leicht negativ."
    },
    "CAD": {
     "stimmung": "neutral",
@@ -3416,7 +3416,7 @@ window.MAKRO_DATA = {
    "AUD": {
     "stimmung": "bärisch",
     "score": -5,
-    "grund": "Klarster Verlierer: Arbeitslosigkeit 4,9% (5-Jahres-Hoch, dritter Monat steigend), heute die Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Gebremst nur durch die extreme Rekord-Short-Wette (z−3,18 = größte je gemessen = Squeeze-Gefahr, falls es dreht)."
+    "grund": "Klarster Verlierer: Arbeitslosigkeit 4,9% (5-Jahres-Hoch, dritter Monat steigend); die Wachstumszahlen diese Woche brachten keine Erleichterung, und der Aussie-Zins stieg weniger als der US-Zins. Gebremst nur durch die extreme Rekord-Short-Wette (z−3,18 = größte je gemessen = Squeeze-Gefahr, falls es dreht)."
    },
    "NZD": {
     "stimmung": "neutral",
@@ -3427,8 +3427,8 @@ window.MAKRO_DATA = {
   "paare": [
    {
     "paar": "EUR/USD",
-    "score": -3,
-    "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein."
+    "score": -4,
+    "treiber": "Fester Dollar auf neuem Hoch (durch starke US-Daten untermauert) trifft auf eine überraschend abgekühlte Euro-Inflation (3,7%) – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr nach oben). Track-Record dieses Paars schwach, daher klein; heute Nachmittag kann der US-Arbeitsmarktbericht alles drehen."
    },
    {
     "paar": "GBP/USD",
@@ -3443,7 +3443,7 @@ window.MAKRO_DATA = {
    {
     "paar": "AUD/USD",
     "score": -6,
-    "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), heute Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur."
+    "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), Wachstumszahlen ohne Erleichterung, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur."
    },
    {
     "paar": "USD/CAD",
@@ -3453,7 +3453,7 @@ window.MAKRO_DATA = {
    {
     "paar": "USD/CHF",
     "score": 3,
-    "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen ruhig) sprechen fürs Paar; der weiter steigende Schweizer Zins und die heutige Schweizer Inflation dämpfen es."
+    "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen voll risikofreudig) sprechen fürs Paar; der weiter steigende Schweizer Zins dämpft es."
    },
    {
     "paar": "NZD/USD",
@@ -3571,23 +3571,24 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: EUR/USD und USD/CAD bewusst neutral (Euro-Squeeze + Zins bzw. Öl lösen sie vom Dollar-Block), AUD/USD als eigene Jobs-Story tief negativ – keine 7-fach identische Dollar-Wette."
   ],
   "tagesnews": {
-   "stand": "2026-12-03",
-   "wochentag": "Donnerstag",
-   "tenor": "Der Dollar hält sein neues 19-Monats-Hoch und die Börsen sind so ruhig wie lange nicht – heute kommt die US-Dienstleistungs-Stimmung als letzter Test vor dem großen US-Arbeitsmarktbericht morgen.",
+   "stand": "2026-12-04",
+   "wochentag": "Freitag",
+   "tenor": "Der Dollar ist diese Woche klar ausgebrochen – getragen von starken US-Konjunkturdaten und frischem Zins-Rückenwind; heute entscheidet der große US-Arbeitsmarktbericht, ob der Ausbruch hält.",
    "heute": [
-    "🇺🇸 Heute Nachmittag (16:00 Wien) die US-Dienstleistungs-Stimmung (erwartet 54,6) – der Dienstleistungssektor ist der weitaus größere Teil der US-Wirtschaft, deshalb der wichtigste Einzelwert vor morgen; dazu die wöchentlichen US-Arbeitslosen-Erstanträge (erwartet 192.000).",
-    "💵 Der Dollar hält sein neues Hoch (Dollar-Index gut 105): Antrieb bleibt der frische Zins-Rückenwind – die kurzen US-Zinsen zogen diese Woche am zweitstärksten an, und die Dezember-Zinserhöhung der US-Notenbank gilt als so gut wie sicher (rund 95%).",
-    "📅 Ruhiger Tag vor dem Höhepunkt: Morgen (Freitag) der große US-Arbeitsmarktbericht (erwartet +92.000 Stellen, Arbeitslosenquote 4,1%) – er entscheidet, ob der Dollar-Ausbruch trägt oder wieder abbröckelt."
+    "🇺🇸 Heute 14:30 Wien der große US-Arbeitsmarktbericht (erwartet +92.000 neue Stellen, Arbeitslosenquote 4,1%) = DAS Ereignis der Woche. Er ist noch NICHT draußen (ich laufe am frühen Morgen). Er entscheidet, ob der Dollar-Ausbruch trägt oder – wie schon mehrmals nach einem schwachen Jobbericht – wieder abbröckelt.",
+    "🇨🇦 Zeitgleich (14:30) der kanadische Arbeitsmarktbericht und um 16:00 die US-Verbraucherstimmung (Uni Michigan) – beide als Beiwerk zum US-Jobbericht.",
+    "💵 Ausgangslage vor dem Bericht: Dollar auf dem Ausbruchs-Hoch (Index gut 105), Börsen voll risikofreudig (Angst-Barometer nur 18), Dezember-Zinserhöhung der US-Notenbank so gut wie sicher (~95%). Viel Dollar-Stärke ist also schon eingepreist – ein schwacher Jobbericht hätte Rückschlag-Potenzial."
    ],
    "gestern": [
-    "🇦🇺 Australiens Wirtschaftswachstum für das dritte Quartal (erwartet +0,5%) brachte dem Aussie keine Erleichterung – er bleibt der klare Schwächling der Woche (Jobmarkt-Schock, Arbeitslosigkeit 4,9%). Gleichzeitig ist die Wette der großen Spekulanten gegen ihn so groß wie nie zuvor gemessen: Dreht der Trend, kann es schnell nach oben gehen.",
-    "🇺🇸 Die privaten US-Jobzahlen (sogenannte ADP-Zahlen, erwartet +80.000) kamen als Vorbote für den großen Bericht am Freitag; der Dollar blieb fest.",
-    "🇨🇭 Die Schweizer Inflation (erwartet −0,2% zum Vormonat) war ein kleineres Franken-Ereignis; die sehr ruhigen Börsen nehmen dem Franken ohnehin den Bedarf als sicherer Hafen.",
-    "💵 Der Dollar-Index kletterte auf gut 105 (+1% auf Wochensicht = neues 19-Monats-Hoch); das Angst-Barometer der Börsen fiel auf etwa 18 – rund ein Drittel weniger Nervosität als vor einer Woche, die Risikofreude ist voll zurück.",
-    "🛢️ Öl blieb fest (US-Sorte +4,7% auf der Woche) – das stützt den kanadischen Dollar, dessen kurze Zinsen diese Woche sogar am allerstärksten anzogen (+0,22). Er ist deshalb der Einzige, der sich dem starken Dollar klar entzieht."
+    "🇺🇸 Die US-Dienstleistungs-Stimmung sprang auf 55,8 (klar über den erwarteten ~54,5, höchste Auftragslage seit Jahren) und es gab nur 181.000 neue Arbeitslose (weniger als erwartet) – beides zeigt eine robuste US-Wirtschaft und stützt den festen Dollar vor dem heutigen Jobbericht.",
+    "🇺🇸 Schon am Dienstag war die US-Industrie-Stimmung über Erwartung (55,4, nahe 4-Jahres-Hoch). Damit lieferte die ganze Woche starke US-Daten – der Treibstoff für den Dollar-Ausbruch.",
+    "🇪🇺 Die Euro-Inflation kühlte überraschend auf 3,7% ab (erwartet waren ~4,0%, vor allem billigere Energie) – das nimmt der Europäischen Zentralbank Druck und dämpfte den Euro.",
+    "💵 Der Dollar-Index kletterte auf gut 105 (+0,7% auf Wochensicht = frischer Ausbruch über das bisherige 19-Monats-Hoch). Gleichzeitig stürzte Bitcoin rund 16% ab auf etwa 52.000 Dollar – der starke Dollar und die sichere Zinserhöhung ziehen Geld aus Krypto ab. Gold blieb flach.",
+    "🛢️ Öl blieb fest (US-Sorte rund 84 Dollar) und die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,27) – der kanadische Dollar ist deshalb der Einzige, der sich dem starken Dollar klar entzieht."
    ],
    "ausblick": [
-    "🎯 Freitag 4.12.: US-Arbeitsmarktbericht (erwartet +92.000 Stellen, Arbeitslosenquote 4,1%) = DAS Ereignis der Woche + kanadischer Arbeitsmarkt + US-Verbraucherstimmung."
+    "🎯 Heute 14:30 Wien: US-Arbeitsmarktbericht = der Test für den Dollar-Ausbruch.",
+    "📅 Nächste Woche: Mittwoch 9.12. der Zinsentscheid der US-Notenbank – die Erhöhung (~95%) ist eingepreist, entscheidend wird der Ausblick auf 2027."
    ]
   }
  },
@@ -4508,13 +4509,13 @@ window.MAKRO_DATA = {
  "paareMarkt": [
   {
    "paar": "EUR/USD",
-   "baseScore": -3,
+   "baseScore": -4,
    "tiltCot": -1,
    "tiltZins": -4,
    "tiltGesamt": -5,
-   "score": -8,
+   "score": -9,
    "cotExtrem": "extrem",
-   "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein.",
+   "treiber": "Fester Dollar auf neuem Hoch (durch starke US-Daten untermauert) trifft auf eine überraschend abgekühlte Euro-Inflation (3,7%) – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr nach oben). Track-Record dieses Paars schwach, daher klein; heute Nachmittag kann der US-Arbeitsmarktbericht alles drehen.",
    "istCross": false
   },
   {
@@ -4547,7 +4548,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -6,
    "score": -12,
    "cotExtrem": "extrem",
-   "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), heute Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
+   "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), Wachstumszahlen ohne Erleichterung, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
    "istCross": false
   },
   {
@@ -4569,7 +4570,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 6,
    "score": 9,
    "cotExtrem": null,
-   "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen ruhig) sprechen fürs Paar; der weiter steigende Schweizer Zins und die heutige Schweizer Inflation dämpfen es.",
+   "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen voll risikofreudig) sprechen fürs Paar; der weiter steigende Schweizer Zins dämpft es.",
    "istCross": false
   },
   {
@@ -4585,22 +4586,22 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/GBP",
-   "baseScore": 1,
+   "baseScore": -1,
    "tiltCot": 0,
    "tiltZins": 0,
    "tiltGesamt": 0,
-   "score": 1,
+   "score": -1,
    "cotExtrem": "extrem",
    "treiber": "",
    "istCross": true
   },
   {
    "paar": "EUR/JPY",
-   "baseScore": 3,
+   "baseScore": 1,
    "tiltCot": -2,
    "tiltZins": 1,
    "tiltGesamt": -1,
-   "score": 2,
+   "score": 0,
    "cotExtrem": "extrem",
    "treiber": "",
    "istCross": true
@@ -4618,18 +4619,18 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/CHF",
-   "baseScore": 2,
+   "baseScore": 0,
    "tiltCot": -1,
    "tiltZins": 0,
    "tiltGesamt": -1,
-   "score": 1,
+   "score": -1,
    "cotExtrem": "extrem",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-04T05:41:24.910Z",
+  "stand": "2026-12-04T06:12:25.991Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 95,
   "gewertet": 43,

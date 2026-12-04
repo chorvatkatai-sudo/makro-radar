@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-04T05:41:24.899Z",
+  "stand": "2026-12-04T06:12:25.977Z",
   "ausBriefing": "2026-11-27",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": -3,
+      "baseScore": -4,
       "tiltCot": -1,
       "tiltZins": -4,
       "tiltGesamt": -5,
-      "score": -8,
+      "score": -9,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar auf neuem Hoch plus kurze US-Zinsen, die am stärksten anzogen – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr) und den etwas gestiegenen Euro-Zins. Track-Record dieses Paars schwach, daher klein.",
+      "treiber": "Fester Dollar auf neuem Hoch (durch starke US-Daten untermauert) trifft auf eine überraschend abgekühlte Euro-Inflation (3,7%) – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr nach oben). Track-Record dieses Paars schwach, daher klein; heute Nachmittag kann der US-Arbeitsmarktbericht alles drehen.",
       "istCross": false
     },
     {
@@ -44,7 +44,7 @@
       "tiltGesamt": -6,
       "score": -12,
       "cotExtrem": "extrem",
-      "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), heute Wachstumszahlen, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
+      "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), Wachstumszahlen ohne Erleichterung, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 6,
       "score": 9,
       "cotExtrem": null,
-      "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen ruhig) sprechen fürs Paar; der weiter steigende Schweizer Zins und die heutige Schweizer Inflation dämpfen es.",
+      "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen voll risikofreudig) sprechen fürs Paar; der weiter steigende Schweizer Zins dämpft es.",
       "istCross": false
     },
     {
@@ -82,22 +82,22 @@
     },
     {
       "paar": "EUR/GBP",
-      "baseScore": 1,
+      "baseScore": -1,
       "tiltCot": 0,
       "tiltZins": 0,
       "tiltGesamt": 0,
-      "score": 1,
+      "score": -1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": 3,
+      "baseScore": 1,
       "tiltCot": -2,
       "tiltZins": 1,
       "tiltGesamt": -1,
-      "score": 2,
+      "score": 0,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 2,
+      "baseScore": 0,
       "tiltCot": -1,
       "tiltZins": 0,
       "tiltGesamt": -1,
-      "score": 1,
+      "score": -1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true

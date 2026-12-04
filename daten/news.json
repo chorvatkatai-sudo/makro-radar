@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-04T14:19:23.064Z",
+  "stand": "2026-12-04T21:18:35.642Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
@@ -8,15 +8,21 @@
   "eintraege": [
     {
       "quelle": "ForexLive",
-      "titel": "Canada Employment change for November 23.9K vs 20K estimate",
-      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
-      "datum": "2026-12-04T13:32:16.000Z"
+      "titel": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
+      "datum": "2026-12-04T20:56:35.000Z"
     },
     {
       "quelle": "ForexLive",
-      "titel": "Canada November employment change 23.9K vs 20.0K estimate. Stronger than expected.",
-      "link": "https://investinglive.com/news/canada-november-employment-change-23-9k-vs-20-0k-estimate-stronger-than-expected/",
-      "datum": "2026-12-04T13:30:18.000Z"
+      "titel": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+      "link": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
+      "datum": "2026-12-04T15:00:25.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada Employment change for November 23.9K vs 20K estimate",
+      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
+      "datum": "2026-12-04T13:32:16.000Z"
     },
     {
       "quelle": "ForexLive",
@@ -71,12 +77,6 @@
       "titel": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
       "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
       "datum": "2026-12-03T22:07:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”",
-      "link": "https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/",
-      "datum": "2026-12-03T20:48:07.000Z"
     },
     {
       "quelle": "Fed",

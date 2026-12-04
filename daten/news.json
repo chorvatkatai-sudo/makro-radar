@@ -1,11 +1,59 @@
 {
-  "stand": "2026-12-04T05:41:24.896Z",
+  "stand": "2026-12-04T14:19:23.064Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada Employment change for November 23.9K vs 20K estimate",
+      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
+      "datum": "2026-12-04T13:32:16.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada November employment change 23.9K vs 20.0K estimate. Stronger than expected.",
+      "link": "https://investinglive.com/news/canada-november-employment-change-23-9k-vs-20-0k-estimate-stronger-than-expected/",
+      "datum": "2026-12-04T13:30:18.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US November non-farm payrolls -6K vs +90K expected",
+      "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
+      "datum": "2026-12-04T13:30:13.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Locked and loaded for the November edition of non-farm payrolls",
+      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
+      "datum": "2026-12-04T13:12:11.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
+      "datum": "2026-12-04T12:29:10.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What is the distribution of forecasts for the US NFP?",
+      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
+      "datum": "2026-12-04T11:31:09.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-100/",
+      "datum": "2026-12-04T07:16:40.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific session wrap: Dip buyers lose their grip ahead of US non-farm payrolls",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/",
+      "datum": "2026-12-04T05:14:28.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
@@ -29,54 +77,6 @@
       "titel": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”",
       "link": "https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/",
       "datum": "2026-12-03T20:48:07.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Rubio told NATO Russia isn’t serious about Ukraine peace talks, WSJ reports",
-      "link": "https://investinglive.com/news/rubio-told-nato-russia-isn-t-serious-about-ukraine-peace-talks-wsj-reports/",
-      "datum": "2026-12-03T18:02:54.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US factory orders for the month of October rise by a greater 1.0% versus 0.4% estimate",
-      "link": "https://investinglive.com/news/us-factory-orders-for-the-month-of-october-rise-by-a-greater-1-0-versus-0-4-estimate/",
-      "datum": "2026-12-03T15:00:23.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "ISM US November services PMI 55.8 vs 54.5 expected",
-      "link": "https://investinglive.com/news/ism-us-november-services-pmi-55-8-vs-54-5-expected/",
-      "datum": "2026-12-03T15:00:11.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US weekly initial jobless claims 181K vs 195K expected",
-      "link": "https://investinglive.com/news/us-weekly-initial-jobless-claims-k-vs-195k-expected/",
-      "datum": "2026-12-03T13:31:25.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European news wrap: Bitcoin tumbles -11.3% as quantum computing fears grow",
-      "link": "https://investinglive.com/news/investinglive-european-news-wrap-bitcoin-tumbles-11-3-as-quantum-computing-fears-grow/",
-      "datum": "2026-12-03T12:31:15.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Eurozone October PPI +1.7% vs +1.5% m/m expected",
-      "link": "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
-      "datum": "2026-12-03T10:00:19.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-99/",
-      "datum": "2026-12-03T07:08:13.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
-      "datum": "2026-12-03T05:28:51.000Z"
     },
     {
       "quelle": "Fed",

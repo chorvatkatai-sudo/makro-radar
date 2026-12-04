@@ -1,0 +1,215 @@
+{
+  "datum": "2026-12-04",
+  "typ": "freitag",
+  "titel": "Zwei Gesichter: Dollar-Ausbruch auf 21-Monats-Hoch – dann reißt der US-Jobbericht (−6.000!) eine Kerbe hinein; nächste Woche Notenbank-Woche mit Fed (Mi) + US-Inflation (Do)",
+  "lage": [
+    "Diese Woche hatte zwei Gesichter. Von Montag bis Donnerstag brach der Dollar nach oben aus – auf ein 21-Monats-Hoch (Dollar-Index gut 105).",
+    "Treibstoff waren starke US-Konjunkturdaten: Beide Stimmungs-Barometer der Wirtschaft schlugen die Erwartung (Industrie 55,4, Dienstleistungen 55,8 = höchste Auftragslage seit Ende 2021), und es gab sehr wenige neue Arbeitslose (181.000). Dazu gilt die Dezember-Zinserhöhung der US-Notenbank als quasi sicher (~95%).",
+    "Dann kam heute Nachmittag der große Arbeitsmarktbericht – und enttäuschte heftig: Statt +90.000 neuer Stellen gingen 6.000 verloren, und die beiden Vormonate wurden um zusammen rund 78.000 nach unten revidiert. Der Dollar gab daraufhin sein Hoch etwas ab (vom Index-Hoch 105,17 auf rund 104,70), die US-Zinsen bröckelten.",
+    "Der Haken: Die Arbeitslosenquote FIEL trotzdem auf 4,0% – aber nur, weil weniger Menschen überhaupt Arbeit suchten (nicht weil mehr eingestellt wurde). Unter der boomenden Konjunktur-Oberfläche kühlt der Arbeitsmarkt also ab = Wirtschaft mit zwei Geschwindigkeiten.",
+    "Die Euro-Inflation kühlte überraschend auf 3,7% ab (erwartet waren ~3,9%, vor allem billigere Energie) – das nahm dem Euro etwas Druck vor der EZB-Sitzung am 17.12.",
+    "Drumherum: Das Angst-Barometer VIX fiel kräftig (−22% auf 18,5 = volle Risikofreude), Bitcoin stürzte rund 14% ab (unter 52.000 Dollar, der starke Dollar zieht Geld aus Krypto), Gold blieb flach (~3.684$), Öl fest (US-Sorte ~84$).",
+    "Kern-Nuance: Der Dollar-Ausbruch steht auf Konjunktur + sicherer Erhöhung, NICHT auf einem gesunden Jobmarkt. Die Erhöhung kommt nächste Woche ohnehin – aber der Jobbericht-Schock setzt eine Kerbe vor den Zinsentscheid am Mittwoch. (Wichtig: Der Markt-Kompass oben wurde am frühen Morgen VOR dem Jobbericht erfasst – der ausgewiesene Zins-Rückenwind +0,19 beim US-2-Jahres-Zins ist der Vormittagsstand; der Jobbericht hat davon am Nachmittag einen Teil wieder zurückgedreht.)"
+  ],
+  "waehrungen": {
+    "USD": {
+      "stimmung": "neutral",
+      "score": 3,
+      "grund": "Der Ausbruch auf ein 21-Monats-Hoch (Index gut 105) hielt dank starker Konjunktur (beide Stimmungs-Barometer über Erwartung) und der quasi sicheren Dezember-Erhöhung. ABER der heutige Jobbericht (−6.000 statt +90.000) riss eine Kerbe hinein: Der Dollar gab sein Hoch etwas ab, die Zinsen bröckelten – deshalb nur klein positiv, kein belegter Vorsprung."
+    },
+    "EUR": {
+      "stimmung": "neutral",
+      "score": 1,
+      "grund": "Die überraschend abgekühlte Inflation (3,7% statt ~3,9%) nimmt der EZB etwas Druck und dämpft den Euro – dagegen steht die größte je gemessene Spekulanten-Short-Wette (Squeeze-Gefahr nach oben) und ein leicht steigender Euro-Zins. Beides hält sich etwa die Waage."
+    },
+    "GBP": {
+      "stimmung": "neutral",
+      "score": 0,
+      "grund": "Keine eigene Geschichte diese Woche; die Bank von England hält bei 4,00%, die Positionierung ist unauffällig, der Pfund-Zins stieg nur mittelmäßig = neutral."
+    },
+    "JPY": {
+      "stimmung": "bärisch",
+      "score": -3,
+      "grund": "Die zurückgekehrte Risikofreude belebt das Zins-Geschäft (Carry) zulasten des Yen, und die Großspekulanten bauen ihre überfüllte Wette AUF den Yen weiter aus. Nach unten gedeckelt durch das Interventionsrisiko nahe 160 und das Rückschlag-Risiko dieser überfüllten Wette."
+    },
+    "CHF": {
+      "stimmung": "neutral",
+      "score": -2,
+      "grund": "Die Risikofreude (VIX −22%) nimmt dem Franken den Hafen-Bedarf; der Franken-Zins stieg nur leicht = moderat schwächer."
+    },
+    "CAD": {
+      "stimmung": "neutral",
+      "score": 3,
+      "grund": "Der kanadische kurze Zins zog diese Woche am allerstärksten an (+0,27), der Jobbericht schlug die Erwartung (+23.900, Quote fiel auf 6,4%), und der Loonie ist die einzige Währung, die sich dem starken Dollar klar entzieht = klarste eigene Geschichte."
+    },
+    "AUD": {
+      "stimmung": "neutral",
+      "score": 1,
+      "grund": "Die Risikofreude stützt den Aussie, und die größte je gemessene Short-Wette (Squeeze-Pulverfass) bremst weiteren Fall – aber ohne eigenen Auslöser und vor der Notenbank-Sitzung am Dienstag (Halten erwartet) nur klein positiv."
+    },
+    "NZD": {
+      "stimmung": "neutral",
+      "score": 1,
+      "grund": "Extreme Short-Wette (Squeeze-Gefahr) plus Risikofreude stützen den Kiwi leicht; kein eigener Auslöser."
+    }
+  },
+  "paare": [
+    {
+      "paar": "EUR/USD",
+      "score": -1,
+      "treiber": "Fester Dollar (Ausbruch hielt) trifft auf abgekühlte Euro-Inflation (3,7%) – dagegen bremst die Rekord-Short-Wette auf den Euro (Squeeze nach oben). Klein gehalten; der Jobbericht-Schock heute dämpft die Dollar-Seite."
+    },
+    {
+      "paar": "GBP/USD",
+      "score": -2,
+      "treiber": "Fester Dollar mit (vormittags) frischem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte."
+    },
+    {
+      "paar": "USD/JPY",
+      "score": 2,
+      "treiber": "Risikofreude belebt das Carry-Geschäft zulasten des Yen – bewusst klein wegen des Interventionsrisikos nahe 160 und der überfüllten Yen-Long-Wette (Rückschlag-Risiko)."
+    },
+    {
+      "paar": "AUD/USD",
+      "score": -1,
+      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) und die Risikofreude federn den Fall aber ab; klein gehalten."
+    },
+    {
+      "paar": "USD/CAD",
+      "score": 0,
+      "treiber": "Bewusst neutral: Der feste Dollar trifft auf einen Loonie mit eigenem, starkem Zins-Rückenwind und einem Jobbericht-Beat – das löst das Paar vom Dollar-Block."
+    },
+    {
+      "paar": "USD/CHF",
+      "score": 3,
+      "treiber": "Dollar auf hohem Niveau plus nachlassender Hafen-Bedarf für den Franken (Risikofreude)."
+    },
+    {
+      "paar": "NZD/USD",
+      "score": -2,
+      "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze bremst den Fall."
+    }
+  ],
+  "wochenausblick": {
+    "text": [
+      "Nächste Woche ist eine Notenbank-Woche mit dem großen Höhepunkt am Mittwoch: dem US-Zinsentscheid.",
+      "Dienstag entscheidet Australiens Notenbank (Halten bei 4,85% erwartet), dazu kommt Chinas Außenhandel.",
+      "Mittwoch gleich drei Termine: Kanadas Notenbank (15:45), die US-Notenbank Fed (20:00 = DAS Ereignis) und Chinas Inflation.",
+      "Die Fed-Erhöhung auf 4,00–4,25% ist zu ~95% eingepreist – entscheidend ist der AUSBLICK auf 2027. Nach dem schwachen Jobbericht ist das Risiko, dass der Ton vorsichtiger (taubenhafter) ausfällt.",
+      "Donnerstag die US-Inflation November – diesmal NACH dem Zinsentscheid, daher mit abgeschwächter Marktwirkung.",
+      "Freitag das britische Wirtschaftswachstum (Monat)."
+    ],
+    "termine": [
+      {
+        "tag": "Dienstag 8.12., 04:30 Wien",
+        "land": "AUD",
+        "titel": "RBA-Zinsentscheid",
+        "warum": "Halten bei 4,85% erwartet (höchster Leitzins aller großen Währungen). Ton/Ausblick bewegt den Aussie mehr als der Beschluss."
+      },
+      {
+        "tag": "Dienstag 8.12., 04:00 Wien",
+        "land": "CNY",
+        "titel": "China-Außenhandel (Exporte/Importe)",
+        "warum": "Signal für die Weltkonjunktur – wichtig für die Rohstoff-Währungen Aussie, Kiwi und Loonie."
+      },
+      {
+        "tag": "Mittwoch 9.12., 02:30 Wien",
+        "land": "CNY",
+        "titel": "China-Inflation",
+        "warum": "Konsens 0,6% (Vormonat 0,7%); zeigt die anhaltende Nachfrageschwäche in China."
+      },
+      {
+        "tag": "Mittwoch 9.12., 15:45 Wien",
+        "land": "CAD",
+        "titel": "BoC-Zinsentscheid",
+        "warum": "Nach dem Jobbericht-Beat eher Halten bei 2,50%; wichtig für den Loonie."
+      },
+      {
+        "tag": "Mittwoch 9.12., 20:00 Wien",
+        "land": "USD",
+        "titel": "Fed-Zinsentscheid = DAS Ereignis",
+        "warum": "Erhöhung auf 4,00–4,25% (~95%) eingepreist; der Ausblick auf 2027 bewegt den Dollar – nach dem schwachen Jobbericht Risiko eines vorsichtigeren Tons."
+      },
+      {
+        "tag": "Donnerstag 10.12., 14:30 Wien",
+        "land": "USD",
+        "titel": "US-Inflation November",
+        "warum": "Kern im Monat +0,2% erwartet, Schlagzeile 3,9% aufs Jahr; diesmal NACH der Fed, daher gedämpfte Wirkung."
+      },
+      {
+        "tag": "Freitag 11.12., 08:00 Wien",
+        "land": "GBP",
+        "titel": "Britisches Wirtschaftswachstum (Monat)",
+        "warum": "Vormonat +0,2%; Konjunktur-Test fürs Pfund."
+      }
+    ]
+  },
+  "prognosen": [
+    {
+      "event": "US-Zinsentscheid (Fed)",
+      "termin": "Mittwoch 9.12., 20:00 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Erhöhung um 0,25 Pp auf 4,00–4,25% (~95% eingepreist). Entscheidend ist der Ausblick/Zins-Pfad für 2027.",
+      "meineEinschaetzung": "Ich erwarte die eingepreiste Erhöhung. Spannender ist der Ton: Nach dem schwachen Jobbericht (−6.000) und dem abkühlenden Arbeitsmarkt könnte die Fed vorsichtiger klingen als zuletzt – das wäre dollar-dämpfend. Kein belegter Vorsprung; ich bleibe beim erwarteten Beschluss.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Falkiger Ton (weitere Erhöhungen signalisiert) → Dollar legt zu, der Jobbericht-Schock wird abgehakt.",
+      "wennNiedriger": "Taubenhafter Ton / Erhöhung als vorerst letzte markiert → Dollar gibt nach, Gold und Risiko-Währungen profitieren."
+    },
+    {
+      "event": "US-Inflation November (Kern, im Monat)",
+      "termin": "Donnerstag 10.12., 14:30 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Kern-Inflation +0,2% im Monat (Vormonat +0,3%); Schlagzeile 3,9% aufs Jahr (energiegetrieben).",
+      "meineEinschaetzung": "Ich neige zu wie_erwartet (+0,2%): Der Konsens bildet die Abkühlung vom heißen +0,3% bereits ab, und mehrere Signale stützen sie – die Löhne stiegen nur +0,2%, und der Preis-Index der Dienstleistungs-Umfrage fiel erstmals seit 5 Monaten unter 70. Gegenrisiko: zähe Dienstleistungs-Inflation könnte wieder +0,3% bringen. Die Inflations-Richtung ist Woche für Woche praktisch ein Münzwurf.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Kern +0,3% → bestätigt die Falken-Fed, dollar-stützend (aber Wirkung gedämpft, da nach dem Zinsentscheid).",
+      "wennNiedriger": "Kern +0,1% → nährt die Abkühlungs-Erzählung, dollar-dämpfend."
+    },
+    {
+      "event": "Australien-Zinsentscheid (RBA)",
+      "termin": "Dienstag 8.12., 04:30 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Halten bei 4,85% (höchster Leitzins aller großen Währungen).",
+      "meineEinschaetzung": "Ich erwarte ein Halten wie der Markt – nach der zögerlichen Erhöhung Anfang November und dem Jobmarkt-Schock in Australien ist eine Pause naheliegend. Der Ton/Ausblick bewegt den Aussie mehr als der Beschluss.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Überraschende Erhöhung oder sehr falkiger Ton → Aussie springt.",
+      "wennNiedriger": "Sehr vorsichtiger/taubenhafter Ton → Aussie gibt nach."
+    },
+    {
+      "event": "Kanada-Zinsentscheid (BoC)",
+      "termin": "Mittwoch 9.12., 15:45 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Halten bei 2,50% (nach der überraschenden Erhöhung Ende Oktober).",
+      "meineEinschaetzung": "Ich erwarte ein Halten. Der Jobbericht heute schlug die Erwartung (+23.900, Quote fiel auf 6,4%) = kein Druck zu senken; gleichzeitig mahnte die Bank Vorsicht bei weiteren Schritten = kein Druck zu erhöhen. Der starke kanadische Kurzzins stützt den Loonie ohnehin.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Überraschende Erhöhung → Loonie legt deutlich zu.",
+      "wennNiedriger": "Taubenhafter Ton / Senkungs-Andeutung → Loonie gibt nach."
+    }
+  ],
+  "lehren": [
+    "Prognose-Bilanz Vorwoche (29.11.–4.12.): 2 von 4 getroffen. US-Jobbericht `niedriger` GETROFFEN ✓ (sogar −6.000 statt Konsens +90.000 = klarer Treffer). US-Industrie-Stimmung `hoeher` GETROFFEN ✓ (55,4 über Konsens 55,2). Euro-Inflation `wie_erwartet` DANEBEN ✗ (kam 3,7% statt erwarteter ~4,0% – Energie-Basiseffekt zog sie runter). US-Dienstleistungs-Stimmung `wie_erwartet` DANEBEN ✗ (kam 55,8 statt Konsens 54,5).",
+    "LEHRE: Beide `wie_erwartet`-Calls landeten daneben – einer zu hoch angesetzt (Euro-CPI kam kühler), einer zu tief (ISM-Dienstleistungen kam heißer). Konkret bei der ISM-Dienstleistung hätte ich `hoeher` tippen sollen: Die ganze Woche lieferte starke Aktivitätsdaten (ISM-Industrie über Konsens, nur 181.000 neue Arbeitslose) – das war ein benennbarer Grund, der gegen ein reines Konsens-Tippen sprach. `wie_erwartet` nur bei echtem Punktwert.",
+    "CHARAKTER-LEHRE der Woche: Eine Woche mit zwei Gesichtern. Der Dollar brach erst auf ein 21-Monats-Hoch aus (starke Konjunktur + sichere Erhöhung), dann riss der Jobbericht (−6.000) eine Kerbe hinein. Der Ausbruch steht auf Aktivität + Erhöhung, nicht auf einem gesunden Jobmarkt (die Quote fiel nur, weil weniger Leute Arbeit suchten) = Wirtschaft mit zwei Geschwindigkeiten.",
+    "DATENFRISCHE-HINWEIS: Der Markt-Kompass (US-2-Jahres-Zins +0,19 auf Wochensicht) wurde am frühen Morgen VOR dem Jobbericht erfasst; der Jobbericht drehte am Nachmittag einen Teil dieses Zins-Rückenwinds zurück. Die Zins-Korrektur im Paar-Scoring überzeichnet daher die Dollar-Stärke zum Wochenschluss leicht – transparent im Dashboard aufgeschlüsselt.",
+    "Weiterhin KEIN belegter Vorsprung: Wochen-Dollar-Wette 10/21 = 48%, Zufallsband [6,15] → nicht von einem Münzwurf zu unterscheiden. Scores klein halten, |Score| über 25 nur mit sehr konkretem Grund.",
+    "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
+  ],
+  "tagesnews": {
+    "stand": "2026-12-04",
+    "wochentag": "Freitag",
+    "tenor": "Der große US-Jobbericht enttäuschte heute deutlich (6.000 Stellen weg statt +90.000 erwartet) – der Dollar gab sein Ausbruchs-Hoch etwas ab, bleibt aber auf hohem Niveau vor der Fed am Mittwoch.",
+    "heute": [
+      "🇺🇸 Der US-Arbeitsmarktbericht (14:30 Wien) kam als SCHOCK nach unten: Statt +90.000 neuer Stellen gingen 6.000 verloren, und die Vormonate wurden um zusammen rund 78.000 nach unten revidiert. Die Löhne stiegen nur +0,2%.",
+      "🇺🇸 Haken: Die Arbeitslosenquote FIEL trotzdem auf 4,0% – aber nur, weil weniger Menschen Arbeit suchten (Erwerbsquote 61,8%), nicht weil mehr eingestellt wurde. Der Arbeitsmarkt kühlt unter der boomenden Konjunktur-Oberfläche ab.",
+      "💵 Reaktion: Der Dollar-Index gab von seinem Ausbruchs-Hoch 105,17 auf rund 104,70 nach, die US-Zinsen bröckelten. ABER die Dezember-Erhöhung (~95%) bleibt eingepreist – der Markt sieht den Dollar-Aufwärtstrend angeknackst, nicht gebrochen.",
+      "🇨🇦 Kanadas Jobbericht schlug zeitgleich die Erwartung (+23.900 statt ~20.000, Quote fiel auf 6,4%) – erster Zuwachs seit Juli. Der Loonie ist diese Woche die einzige Währung, die sich dem starken Dollar klar entzieht."
+    ],
+    "gestern": [
+      "🇺🇸 Die US-Dienstleistungs-Stimmung sprang auf 55,8 (klar über den erwarteten 54,5, höchste Auftragslage seit Ende 2021) und es gab nur 181.000 neue Arbeitslose – beides zeigte eine robuste Wirtschaft und trieb den Dollar-Ausbruch.",
+      "🇺🇸 Schon am Dienstag war die US-Industrie-Stimmung über Erwartung (55,4, nahe 4-Jahres-Hoch). Die ganze Woche lieferte starke US-Aktivitätsdaten – der Treibstoff für den Ausbruch.",
+      "🇪🇺 Die Euro-Inflation kühlte überraschend auf 3,7% ab (erwartet ~3,9%, vor allem billigere Energie) – das nahm der Europäischen Zentralbank etwas Druck und dämpfte den Euro.",
+      "💵 Der Dollar-Index kletterte in der Wochenmitte auf gut 105 (frischer Ausbruch über das bisherige 19-Monats-Hoch). Gleichzeitig stürzte Bitcoin rund 14% ab auf etwa 52.000 Dollar – der starke Dollar und die sichere Zinserhöhung zogen Geld aus Krypto. Gold blieb flach.",
+      "🛢️ Öl blieb fest (US-Sorte rund 84 Dollar) und die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,27) – deshalb hält sich der kanadische Dollar als Einziger gegen den starken US-Dollar."
+    ],
+    "ausblick": [
+      "🎯 Nächste Woche: Mittwoch 9.12. um 20:00 Wien der US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend wird der Ausblick auf 2027.",
+      "📅 Donnerstag 10.12. die US-Inflation November (diesmal NACH der Fed, daher gedämpfte Wirkung)."
+    ]
+  }
+}

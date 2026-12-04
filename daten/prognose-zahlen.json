@@ -1,38 +1,38 @@
 {
-  "stand": "2026-12-04T06:12:25.991Z",
+  "stand": "2026-12-04T14:14:24.231Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
-  "gefunden": 95,
-  "gewertet": 43,
-  "nichtWertbar": 52,
-  "treffer": 19,
-  "quote": 44,
+  "gefunden": 99,
+  "gewertet": 44,
+  "nichtWertbar": 55,
+  "treffer": 20,
+  "quote": 45,
   "zinsentscheide": {
     "treffer": 11,
     "gesamt": 11,
     "quote": 100
   },
   "datenPrognosen": {
-    "treffer": 8,
-    "gesamt": 32,
-    "quote": 25,
-    "pWert": 0.007
+    "treffer": 9,
+    "gesamt": 33,
+    "quote": 27,
+    "pWert": 0.014
   },
   "richtungBeiAbweichung": {
-    "treffer": 7,
-    "gesamt": 25,
-    "quote": 28,
-    "pWert": 0.043
+    "treffer": 8,
+    "gesamt": 26,
+    "quote": 31,
+    "pWert": 0.076
   },
   "richtungsCalls": {
-    "treffer": 7,
-    "gesamt": 17,
-    "quote": 41,
-    "pWert": 0.629
+    "treffer": 8,
+    "gesamt": 18,
+    "quote": 44,
+    "pWert": 0.815
   },
   "exakt": {
-    "treffer": 6,
-    "gesamt": 22,
-    "quote": 27
+    "treffer": 7,
+    "gesamt": 23,
+    "quote": 30
   },
   "textdeutung": {
     "treffer": 13,
@@ -40,15 +40,6 @@
     "quote": 62
   },
   "letzte": [
-    {
-      "event": "US-Kern-PCE (September) — m/m",
-      "datum": "2026-10-29",
-      "richtung": "hoeher",
-      "tatsaechlich": "wie_erwartet",
-      "konsens": "0.3%",
-      "ist": "0.3%",
-      "treffer": false
-    },
     {
       "event": "EZB-Zinsentscheid (Oktober)",
       "datum": "2026-10-29",
@@ -110,6 +101,15 @@
       "tatsaechlich": "wie_erwartet",
       "konsens": "0.3%",
       "ist": "0.3%",
+      "treffer": true
+    },
+    {
+      "event": "US-Jobbericht (NFP) November",
+      "datum": "2026-12-04",
+      "richtung": "niedriger",
+      "tatsaechlich": "niedriger",
+      "konsens": "92K",
+      "ist": "-6K",
       "treffer": true
     }
   ]

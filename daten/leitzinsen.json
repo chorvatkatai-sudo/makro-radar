@@ -1,14 +1,14 @@
 {
   "hinweis": "Leitzinsen der G10-Zentralbanken. Wird in Claude-Sessions/Briefings gepflegt. satz = Zahl in % (für Differenz-Berechnung), anzeige = Text, richtung = rauf|runter|halten (Erwartung nächste Sitzung).",
-  "stand": "2026-11-20",
+  "stand": "2026-12-04",
   "zinsen": [
     {
       "code": "AUD",
       "bank": "RBA",
       "satz": 4.85,
       "anzeige": "4,85%",
-      "naechste": "Feb 2027",
-      "erwartung": "Stand 6.11.: Die Notenbank erhöhte am 3.11. wie erwartet auf 4,85% (fünfte Erhöhung 2026, 18-Jahres-Hoch) — aber die knappe 6:3-Abstimmung und der vorsichtige Ton galten als 'zögerliche Erhöhung', der Aussie FIEL danach. Höchster Leitzins aller großen Währungen. Die meisten Banken erwarten jetzt eine Pause, einige sehen im Februar noch einen Schritt.",
+      "naechste": "Di 8.12.2026, 04:30 Wien",
+      "erwartung": "Stand 4.12.: Halten bei 4,85% erwartet (höchster Leitzins aller großen Währungen). Nach der zögerlichen Erhöhung Anfang November (knappe 6:3) und dem Jobmarkt-Schock ist eine Pause naheliegend. Der Ton/Ausblick bewegt den Aussie mehr als der Beschluss.",
       "richtung": "halten"
     },
     {
@@ -25,8 +25,8 @@
       "bank": "Fed",
       "satz": 3.875,
       "anzeige": "3,75–4,00%",
-      "naechste": "9.12.2026 (Erhöhung ~95% für 0,25 Pp eingepreist; die 50bp-Hoffnung verblasste diese Woche auf ~4%)",
-      "erwartung": "Erhöhung um 0,25 Pp fast sicher nach heißer Kern-PCE (3,3%) + BIP-Blowout (+4,3%)",
+      "naechste": "Mi 9.12.2026, 20:00 Wien (Erhöhung auf 4,00–4,25% ~95% eingepreist)",
+      "erwartung": "Stand 4.12.: Erhöhung um 0,25 Pp am 9.12. gilt als quasi sicher (~95%). Treiber: starke Konjunktur (ISM Industrie 55,4 / Dienstleistungen 55,8) + Dollar-Ausbruch auf 21-Monats-Hoch. ABER der Jobbericht am 4.12. enttäuschte (−6.000 Stellen, Vormonate −78k revidiert; Quote fiel nur technisch auf 4,0%) → Risiko eines vorsichtigeren Ausblicks für 2027. Entscheidend ist der Ton, nicht der Beschluss.",
       "richtung": "rauf"
     },
     {
@@ -44,7 +44,7 @@
       "satz": 2.5,
       "anzeige": "2,50%",
       "naechste": "17.12.2026",
-      "erwartung": "Stand 30.10.: Am Do 29.10. die Zinsen GEHALTEN (Einlagensatz 2,50%, Hauptrefinanzierungssatz 2,65%). Überraschung war eine Personalie: Chefin Lagarde kündigte ihren vorzeitigen Rückzug an (Februar 2027) = Führungs-Unsicherheit. Sie sagte, man habe eine Erhöhung diskutiert und verworfen — die Tür für Dezember bleibt offen. Fundamentaler Anker: heiße Inflation (3,8% y/y) verbietet Senkungen. Gegendruck: schwache Einkaufsmanager-Zahlen (Frankreich schrumpft, 48,4) und Frankreichs Haushaltskrise (Anleihe-Risikoaufschlag hoch). Dazu die größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr. Euro-Inflation Oktober am Mi 4.11.",
+      "erwartung": "Stand 4.12.: Zinsen bei 2,50% (Einlagensatz) / nächste Sitzung 17.12. Die Euro-Inflation kühlte im November überraschend auf 3,7% ab (erwartet ~3,9%, vor allem Energie-Basiseffekt, Kern 2,4%) – das nimmt der EZB etwas Druck, die Tür zu einer Senkung bleibt aber vorerst zu (Inflation weiter deutlich über Ziel). Lagarde: Inflationsrisiken weiter nach oben geneigt. Größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr.",
       "richtung": "halten"
     },
     {
@@ -52,8 +52,8 @@
       "bank": "BOC",
       "satz": 2.5,
       "anzeige": "2,50%",
-      "naechste": "9.12.2026",
-      "erwartung": "Stand 30.10.: Am Mi 28.10. ÜBERRASCHEND um 0,25 auf 2,50% ERHÖHT — erste Erhöhung seit Juli 2023, obwohl der Markt mehrheitlich ein Halten erwartete. Begründung: teures Öl (WTI ~104$) treibt die Schlagzeilen-Inflation Richtung 3,5% zum Jahresende. ABER: Die Marktreaktion blieb verhalten (Loonie kaum bewegt), die Bank mahnte ausdrücklich Vorsicht bei weiteren Schritten, und die Kern-Inflations-Maße der Bank liegen zuletzt UNTER dem Ziel (1,8–1,9%). Arbeitsmarkt am Fr 6.11. (Quote zuletzt 6,5%) = Test, ob er die straffere Politik verträgt.",
+      "naechste": "Mi 9.12.2026, 15:45 Wien",
+      "erwartung": "Stand 4.12.: Halten bei 2,50% erwartet. Der Jobbericht am 4.12. schlug die Erwartung (+23.900, Quote fiel von 6,7% auf 6,4%, erster Zuwachs seit Juli) = kein Druck zu senken; zugleich mahnte die Bank nach der überraschenden Oktober-Erhöhung Vorsicht = kein Druck zu erhöhen. Der kanadische Kurzzins stieg diese Woche am stärksten aller Währungen (+0,27).",
       "richtung": "halten"
     },
     {

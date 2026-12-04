@@ -1,50 +1,50 @@
 {
-  "stand": "2026-12-04T06:12:25.977Z",
-  "ausBriefing": "2026-11-27",
+  "stand": "2026-12-04T14:14:24.205Z",
+  "ausBriefing": "2026-12-04",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": -4,
+      "baseScore": -1,
       "tiltCot": -1,
       "tiltZins": -4,
       "tiltGesamt": -5,
-      "score": -9,
+      "score": -6,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar auf neuem Hoch (durch starke US-Daten untermauert) trifft auf eine überraschend abgekühlte Euro-Inflation (3,7%) – das überwiegt die Rekord-Short-Wette auf den Euro (Squeeze-Gefahr nach oben). Track-Record dieses Paars schwach, daher klein; heute Nachmittag kann der US-Arbeitsmarktbericht alles drehen.",
+      "treiber": "Fester Dollar (Ausbruch hielt) trifft auf abgekühlte Euro-Inflation (3,7%) – dagegen bremst die Rekord-Short-Wette auf den Euro (Squeeze nach oben). Klein gehalten; der Jobbericht-Schock heute dämpft die Dollar-Seite.",
       "istCross": false
     },
     {
       "paar": "GBP/USD",
-      "baseScore": -3,
+      "baseScore": -2,
       "tiltCot": -3,
       "tiltZins": -4,
       "tiltGesamt": -7,
-      "score": -10,
+      "score": -9,
       "cotExtrem": null,
-      "treiber": "Fester Dollar mit frischem Zins-Rückenwind gegen ein Pfund mit nur mäßig steigendem Zins und gemischter Konjunktur.",
+      "treiber": "Fester Dollar mit (vormittags) frischem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte.",
       "istCross": false
     },
     {
       "paar": "USD/JPY",
-      "baseScore": 4,
+      "baseScore": 2,
       "tiltCot": -5,
       "tiltZins": 5,
       "tiltGesamt": 0,
-      "score": 4,
+      "score": 2,
       "cotExtrem": "erhoeht",
-      "treiber": "Zurückkehrende Risikofreude belebt Zins-Geschäfte (Carry) und der Zins-Abstand zum Yen öffnete sich maximal – als Einziger stieg der Yen-Zins NICHT. Bewusst gedeckelt: nahe 160 droht Japan mit Eingriffen, und überfüllte Yen-Wetten bergen Rückschlag-Risiko.",
+      "treiber": "Risikofreude belebt das Carry-Geschäft zulasten des Yen – bewusst klein wegen des Interventionsrisikos nahe 160 und der überfüllten Yen-Long-Wette (Rückschlag-Risiko).",
       "istCross": false
     },
     {
       "paar": "AUD/USD",
-      "baseScore": -6,
+      "baseScore": -1,
       "tiltCot": -2,
       "tiltZins": -4,
       "tiltGesamt": -6,
-      "score": -12,
+      "score": -7,
       "cotExtrem": "extrem",
-      "treiber": "Eigene Schwäche-Geschichte: Jobmarkt-Schock (Arbeitslosigkeit 4,9%), Wachstumszahlen ohne Erleichterung, und der Aussie-Zins stieg weniger als der US-Zins. Das löst den Aussie klar vom Dollar-Block nach unten; die extreme Rekord-Short-Wette bremst den Fall nur.",
+      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) und die Risikofreude federn den Fall aber ab; klein gehalten.",
       "istCross": false
     },
     {
@@ -55,7 +55,7 @@
       "tiltGesamt": -1,
       "score": -1,
       "cotExtrem": null,
-      "treiber": "Fester Dollar trifft auf einen Loonie mit eigenem Rückenwind: Die kanadischen kurzen Zinsen zogen diese Woche am allerstärksten an (+0,21) und das Öl ist deutlich fester (+4,9%). Beides hebt sich weitgehend auf.",
+      "treiber": "Bewusst neutral: Der feste Dollar trifft auf einen Loonie mit eigenem, starkem Zins-Rückenwind und einem Jobbericht-Beat – das löst das Paar vom Dollar-Block.",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 6,
       "score": 9,
       "cotExtrem": null,
-      "treiber": "Dollar auf dem Hoch plus nachlassender Hafen-Bedarf beim Franken (Börsen voll risikofreudig) sprechen fürs Paar; der weiter steigende Schweizer Zins dämpft es.",
+      "treiber": "Dollar auf hohem Niveau plus nachlassender Hafen-Bedarf für den Franken (Risikofreude).",
       "istCross": false
     },
     {
@@ -77,49 +77,49 @@
       "tiltGesamt": -6,
       "score": -8,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze und der am wenigsten gestiegene Kiwi-Zins (leicht anti-Dollar) federn den Rückgang ab.",
+      "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze bremst den Fall.",
       "istCross": false
     },
     {
       "paar": "EUR/GBP",
-      "baseScore": -1,
+      "baseScore": 1,
       "tiltCot": 0,
       "tiltZins": 0,
       "tiltGesamt": 0,
-      "score": -1,
+      "score": 1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": 1,
+      "baseScore": 2,
       "tiltCot": -2,
       "tiltZins": 1,
       "tiltGesamt": -1,
-      "score": 0,
+      "score": 1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "AUD/NZD",
-      "baseScore": -2,
+      "baseScore": 0,
       "tiltCot": 0,
       "tiltZins": 0,
       "tiltGesamt": 0,
-      "score": -2,
+      "score": 0,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 0,
+      "baseScore": 2,
       "tiltCot": -1,
       "tiltZins": 0,
       "tiltGesamt": -1,
-      "score": -1,
+      "score": 1,
       "cotExtrem": "extrem",
       "treiber": "",
       "istCross": true

@@ -25508,7 +25508,7 @@
       "impact": "Medium",
       "prognose": "2.6%",
       "vorher": "2.5%",
-      "actual": null,
+      "actual": "2.4%",
       "notiz": null
     },
     "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y": {
@@ -25518,7 +25518,7 @@
       "impact": "Medium",
       "prognose": "3.8%",
       "vorher": "4.0%",
-      "actual": null,
+      "actual": "3.7%",
       "notiz": null
     },
     "2026-12-01T07:50:00-05:00|GBP|MPC Member Breeden Speaks": {
@@ -25558,7 +25558,7 @@
       "impact": "Medium",
       "prognose": "55.0",
       "vorher": "55.5",
-      "actual": null,
+      "actual": "55.4",
       "notiz": null
     },
     "2026-12-01T10:00:00-05:00|USD|JOLTS Job Openings": {
@@ -25958,7 +25958,7 @@
       "impact": "Medium",
       "prognose": "54.6",
       "vorher": "54.5",
-      "actual": null,
+      "actual": "55.8",
       "notiz": null
     },
     "2026-12-03T10:00:00-05:00|USD|Factory Orders m/m": {
@@ -26028,7 +26028,7 @@
       "impact": "High",
       "prognose": "19.2K",
       "vorher": "-4.7K",
-      "actual": null,
+      "actual": "23.9K",
       "notiz": null
     },
     "2026-12-04T08:30:00-05:00|CAD|Unemployment Rate": {
@@ -26038,7 +26038,7 @@
       "impact": "High",
       "prognose": "6.7%",
       "vorher": "6.7%",
-      "actual": null,
+      "actual": "6.4%",
       "notiz": null
     },
     "2026-12-04T08:30:00-05:00|USD|Average Hourly Earnings m/m": {
@@ -26048,7 +26048,7 @@
       "impact": "High",
       "prognose": "0.3%",
       "vorher": "0.4%",
-      "actual": null,
+      "actual": "0.2%",
       "notiz": null
     },
     "2026-12-04T08:30:00-05:00|USD|Non-Farm Employment Change": {
@@ -26058,7 +26058,7 @@
       "impact": "High",
       "prognose": "92K",
       "vorher": "165K",
-      "actual": null,
+      "actual": "-6K",
       "notiz": null
     },
     "2026-12-04T08:30:00-05:00|USD|Unemployment Rate": {
@@ -26068,7 +26068,7 @@
       "impact": "High",
       "prognose": "4.1%",
       "vorher": "4.1%",
-      "actual": null,
+      "actual": "4.0%",
       "notiz": null
     },
     "2026-12-04T10:00:00-05:00|CAD|Ivey PMI": {

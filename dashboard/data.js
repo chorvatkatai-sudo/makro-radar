@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-05T06:09:31.160Z",
+ "erstellt": "2026-12-05T13:57:30.182Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -4048,7 +4048,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-05T06:09:29.637Z",
+  "stand": "2026-12-05T13:57:29.293Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -4298,12 +4298,11 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 44575.62,
+    "wert": 42308.02,
     "tagProzent": 0,
-    "wocheProzent": -25.13,
+    "wocheProzent": -29.04,
     "renditeDelta": false,
     "verlauf": [
-     64128.05,
      65305.06,
      64855.84,
      64893.95,
@@ -4323,8 +4322,9 @@ window.MAKRO_DATA = {
      59621.58,
      58867.99,
      52760.89,
-     44575.62,
-     44575.62
+     45358.29,
+     42308.02,
+     42308.02
     ]
    },
    "FEDFUT": {
@@ -4621,7 +4621,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-05T06:09:30.794Z",
+  "stand": "2026-12-05T13:57:29.657Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
   "gewertet": 44,
@@ -4737,7 +4737,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-05T06:09:31.159Z",
+  "stand": "2026-12-05T13:57:30.181Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4976,7 +4976,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-05T06:09:30.022Z",
+  "stand": "2026-12-05T13:57:29.647Z",
   "quellen": [
    "ForexLive",
    "FXStreet",

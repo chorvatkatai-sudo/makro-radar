@@ -2034,7 +2034,7 @@
     "country": "USD",
     "title": "WASDE Corn Ending Stocks (New Crop)",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "1.783",
     "previous": "1.758",
     "actual": null,
     "quelle": "tradingview"
@@ -2094,7 +2094,7 @@
     "country": "USD",
     "title": "WASDE Soybean Ending Stocks (New Crop)",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "300",
     "previous": "300",
     "actual": null,
     "quelle": "tradingview"
@@ -2114,7 +2114,7 @@
     "country": "USD",
     "title": "WASDE Wheat Ending Stocks (New Crop)",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "0.743",
     "previous": "0.743",
     "actual": null,
     "quelle": "tradingview"

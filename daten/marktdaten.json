@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-05T13:57:29.293Z",
+  "stand": "2026-12-06T06:09:01.893Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
@@ -10,7 +10,6 @@
       "wocheProzent": 0.53,
       "renditeDelta": false,
       "verlauf": [
-        101.55,
         102.3,
         101.65,
         102.23,
@@ -76,7 +75,6 @@
       "wocheProzent": 0.91,
       "renditeDelta": false,
       "verlauf": [
-        90.52,
         90.83,
         86.85,
         86.04,
@@ -109,7 +107,6 @@
       "wocheProzent": -4.21,
       "renditeDelta": false,
       "verlauf": [
-        98.29,
         98.32,
         92.57,
         91.49,
@@ -142,7 +139,6 @@
       "wocheProzent": 3.21,
       "renditeDelta": false,
       "verlauf": [
-        4113.5,
         4074.9,
         4114.5,
         4030.2,
@@ -249,9 +245,9 @@
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 42308.02,
+      "wert": 44032.05,
       "tagProzent": 0,
-      "wocheProzent": -29.04,
+      "wocheProzent": -26.15,
       "renditeDelta": false,
       "verlauf": [
         65305.06,
@@ -274,8 +270,8 @@
         58867.99,
         52760.89,
         45358.29,
-        42308.02,
-        42308.02
+        44032.05,
+        44032.05
       ]
     },
     "FEDFUT": {
@@ -283,7 +279,7 @@
       "einheit": "%",
       "typ": "rendite",
       "wert": 4.31,
-      "tagProzent": 0.24,
+      "tagProzent": 0,
       "wocheProzent": 0.43,
       "renditeDelta": true,
       "verlauf": [
@@ -303,11 +299,10 @@
         3.88,
         3.88,
         3.88,
-        3.88,
         4.08,
         4.07,
         4.07,
-        4.07,
+        4.31,
         4.31
       ],
       "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
@@ -404,39 +399,39 @@
     }
   },
   "zinsen2j": {
-    "stand": "2026-12-05",
+    "stand": "2026-12-06",
     "werte": {
       "USD": {
         "wert": 4.806,
-        "wocheDelta": 0.185
+        "wocheDelta": 0.156
       },
       "EUR": {
         "wert": 3.072,
-        "wocheDelta": 0.011
+        "wocheDelta": -0.007
       },
       "GBP": {
         "wert": 4.898,
-        "wocheDelta": 0.096
+        "wocheDelta": 0.04
       },
       "JPY": {
         "wert": 1.854,
-        "wocheDelta": 0.126
+        "wocheDelta": 0.103
       },
       "AUD": {
         "wert": 4.735,
-        "wocheDelta": 0.089
+        "wocheDelta": 0.054
       },
       "CAD": {
         "wert": 3.365,
-        "wocheDelta": 0.124
+        "wocheDelta": 0.106
       },
       "CHF": {
         "wert": 0.397,
-        "wocheDelta": 0.057
+        "wocheDelta": 0.029
       },
       "NZD": {
         "wert": 3.925,
-        "wocheDelta": 0.1
+        "wocheDelta": 0.105
       }
     },
     "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"

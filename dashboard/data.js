@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-05T13:57:30.182Z",
+ "erstellt": "2026-12-06T06:08:07.882Z",
  "wochenStart": "2026-11-29",
  "events": [
   {
@@ -3562,19 +3562,18 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
   ],
   "tagesnews": {
-   "stand": "2026-12-05",
-   "wochentag": "Samstag",
-   "tenor": "Die Börsen ruhen am Wochenende. Nach dem schwachen US-Jobbericht gab der Dollar sein Rekordhoch etwas ab – nächste Woche entscheiden gleich drei Notenbanken, allen voran die US-Notenbank am Mittwoch.",
+   "stand": "2026-12-06",
+   "wochentag": "Sonntag",
+   "tenor": "Ruhiger Sonntag vor der Notenbank-Woche: Ab Dienstag entscheiden drei Zentralbanken, Höhepunkt ist die US-Notenbank am Mittwoch – ihr Ausblick für 2027 dürfte den Dollar bewegen.",
    "heute": [
-    "📅 Wochenende – die Devisenmärkte sind geschlossen, keine neuen Zahlen. Unten der Rückblick auf eine Woche mit zwei Gesichtern und der Ausblick auf die große Notenbank-Woche.",
-    "💵 Wochenschluss-Bild: Zum Freitagabend fiel die Reaktion auf den Jobschock deutlicher aus als noch am Vormittag – Gold legte kräftig zu (rund 3.820 Dollar, sicherer Hafen), die Nervosität an den Börsen stieg (Angst-Barometer um 22), und Bitcoin rutschte weiter ab (rund 45.600 Dollar). Der Dollar-Index hielt sich knapp unter 105.",
-    "🗓️ Nächste Woche ist NOTENBANK-WOCHE: Dienstag die australische Notenbank (Halten erwartet), Mittwoch gleich doppelt – Kanadas Notenbank (Halten) UND die US-Notenbank Fed (Erhöhung auf 4,00–4,25% zu rund 95% eingepreist). Donnerstag folgt die US-Inflation, diesmal ERST nach der Fed.",
-    "🎯 Worauf es ankommt: Die Zinserhöhung der Fed ist so gut wie sicher – entscheidend ist der Ausblick für 2027. Nach dem schwachen Jobbericht könnte der Ton vorsichtiger (taubenhafter) ausfallen, das wäre dollar-dämpfend."
+    "📅 Wochenende – die Devisenmärkte sind geschlossen, keine neuen Zahlen. Ab Montag läuft der Handel wieder an, der eigentliche Höhepunkt kommt aber erst ab Dienstag.",
+    "🗓️ Große NOTENBANK-WOCHE voraus: Dienstag die australische Notenbank (Halten erwartet) + Chinas Außenhandel, Mittwoch gleich doppelt – Kanadas Notenbank (Halten) UND die US-Notenbank Fed (Erhöhung auf 4,00–4,25% zu rund 95% eingepreist). Donnerstag folgt die US-Inflation, diesmal ERST nach der Fed.",
+    "🎯 Worauf es ankommt: Die Zinserhöhung der Fed ist so gut wie sicher – entscheidend ist der Ausblick für 2027. Nach dem schwachen Jobbericht vom Freitag könnte der Ton vorsichtiger (taubenhafter) ausfallen, das wäre dollar-dämpfend."
    ],
    "gestern": [
-    "🇺🇸 Zwei Gesichter in einer Woche: Montag bis Donnerstag brach der Dollar auf ein 21-Monats-Hoch aus (Index gut 105), getragen von starken US-Daten – beide Stimmungsbarometer der Wirtschaft (Industrie 55,4, Dienstleistungen 55,8) schlugen die Erwartung, dazu wenige neue Arbeitslose.",
-    "🇺🇸 Dann der Freitags-Schock: Der große US-Jobbericht zeigte 6.000 verlorene Stellen statt +90.000 erwartet, die Vormonate wurden um rund 78.000 nach unten revidiert. Die Arbeitslosenquote fiel zwar auf 4,0%, aber nur weil weniger Menschen Arbeit suchten – der Arbeitsmarkt kühlt unter der boomenden Oberfläche ab.",
-    "🇪🇺 Die Euro-Inflation kühlte überraschend auf 3,7% ab (erwartet ~3,9%, billigere Energie) – das nahm der Europäischen Zentralbank etwas Druck. 🇨🇦 Kanadas Jobbericht schlug dagegen die Erwartung (+23.900) – der Loonie ist die einzige Währung, die sich dem starken Dollar klar entzieht.",
+    "🇺🇸 Woche mit zwei Gesichtern: Montag bis Donnerstag brach der Dollar auf ein 21-Monats-Hoch aus (Index gut 105), getragen von starken US-Konjunkturdaten (beide Stimmungsbarometer über Erwartung). Dann der Freitags-Schock: Der große US-Jobbericht zeigte 6.000 verlorene Stellen statt +90.000 erwartet, die Vormonate wurden kräftig nach unten revidiert.",
+    "💵 Zum Wochenschluss gab der Dollar sein Hoch etwas ab (Index knapp unter 105), Gold legte als sicherer Hafen zu (rund 3.820 Dollar), Bitcoin rutschte weiter ab (rund 45.600 Dollar), und die Nervosität an den Börsen stieg.",
+    "🇪🇺 Die Euro-Inflation kühlte überraschend auf 3,7% ab – das nahm der Europäischen Zentralbank etwas Druck. 🇨🇦 Kanadas Jobbericht schlug dagegen die Erwartung – der Loonie ist die einzige Währung, die sich dem starken Dollar klar entzieht.",
     "💡 Kern: Der Dollar-Ausbruch steht auf starker Konjunktur und der sicheren Dezember-Erhöhung – NICHT auf einem gesunden Arbeitsmarkt. Deshalb ist der Aufwärtstrend angeknackst, aber nicht gebrochen."
    ],
    "ausblick": [
@@ -4621,7 +4620,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-05T13:57:29.657Z",
+  "stand": "2026-12-06T06:08:07.881Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
   "gewertet": 44,

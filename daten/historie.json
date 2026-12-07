@@ -26306,7 +26306,7 @@
       "land": "USD",
       "titel": "Consumer Credit m/m",
       "impact": "Low",
-      "prognose": "14.2B",
+      "prognose": "12.6B",
       "vorher": "27.8B",
       "actual": null,
       "notiz": null
@@ -26336,7 +26336,7 @@
       "land": "JPY",
       "titel": "Household Spending y/y",
       "impact": "Low",
-      "prognose": "-2.3%",
+      "prognose": "-2.1%",
       "vorher": "-6.8%",
       "actual": null,
       "notiz": null
@@ -26356,7 +26356,7 @@
       "land": "JPY",
       "titel": "Current Account",
       "impact": "Low",
-      "prognose": "2.31T",
+      "prognose": "2.32T",
       "vorher": "1.82T",
       "actual": null,
       "notiz": null
@@ -26406,7 +26406,7 @@
       "land": "CNY",
       "titel": "Trade Balance",
       "impact": "Low",
-      "prognose": "745B",
+      "prognose": "810B",
       "vorher": "713B",
       "actual": null,
       "notiz": null
@@ -26416,7 +26416,7 @@
       "land": "CNY",
       "titel": "USD-Denominated Trade Balance",
       "impact": "Low",
-      "prognose": "118.5B",
+      "prognose": "120.4B",
       "vorher": "105.3B",
       "actual": null,
       "notiz": null
@@ -26466,7 +26466,7 @@
       "land": "JPY",
       "titel": "Economy Watchers Sentiment",
       "impact": "Low",
-      "prognose": "45.8",
+      "prognose": "45.7",
       "vorher": "46.1",
       "actual": null,
       "notiz": null
@@ -26496,7 +26496,7 @@
       "land": "EUR",
       "titel": "French Trade Balance",
       "impact": "Low",
-      "prognose": "-6.9B",
+      "prognose": "-6.4B",
       "vorher": "-7.3B",
       "actual": null,
       "notiz": null
@@ -26516,7 +26516,7 @@
       "land": "USD",
       "titel": "NFIB Small Business Index",
       "impact": "Low",
-      "prognose": "98.3",
+      "prognose": "98.0",
       "vorher": "97.8",
       "actual": null,
       "notiz": null
@@ -26556,7 +26556,7 @@
       "land": "USD",
       "titel": "Revised Nonfarm Productivity q/q",
       "impact": "Low",
-      "prognose": "4.3%",
+      "prognose": "4.5%",
       "vorher": "3.6%",
       "actual": null,
       "notiz": null
@@ -26576,7 +26576,7 @@
       "land": "USD",
       "titel": "Trade Balance",
       "impact": "Low",
-      "prognose": "-119.4B",
+      "prognose": "-119.3B",
       "vorher": "-105.0B",
       "actual": null,
       "notiz": null
@@ -26726,7 +26726,7 @@
       "land": "USD",
       "titel": "Existing Home Sales",
       "impact": "Low",
-      "prognose": "3.67B",
+      "prognose": "3.65B",
       "vorher": "3.75M",
       "actual": null,
       "notiz": null
@@ -26736,7 +26736,7 @@
       "land": "USD",
       "titel": "Final Wholesale Inventories m/m",
       "impact": "Low",
-      "prognose": "0.9%",
+      "prognose": "0.8%",
       "vorher": "0.9%",
       "actual": null,
       "notiz": null
@@ -26836,7 +26836,7 @@
       "land": "JPY",
       "titel": "PPI y/y",
       "impact": "Low",
-      "prognose": "7.2%",
+      "prognose": "7.1%",
       "vorher": "7.1%",
       "actual": null,
       "notiz": null
@@ -26846,7 +26846,7 @@
       "land": "GBP",
       "titel": "RICS House Price Balance",
       "impact": "Low",
-      "prognose": "-38%",
+      "prognose": "-37%",
       "vorher": "-36%",
       "actual": null,
       "notiz": null
@@ -26966,7 +26966,7 @@
       "land": "USD",
       "titel": "Unemployment Claims",
       "impact": "Low",
-      "prognose": "193K",
+      "prognose": "192K",
       "vorher": "181K",
       "actual": null,
       "notiz": null
@@ -26996,7 +26996,7 @@
       "land": "USD",
       "titel": "Federal Budget Balance",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-264.7B",
       "vorher": "-404.1B",
       "actual": null,
       "notiz": null
@@ -27026,7 +27026,7 @@
       "land": "GBP",
       "titel": "Construction Output m/m",
       "impact": "Low",
-      "prognose": "-0.4%",
+      "prognose": "-0.3%",
       "vorher": "0.8%",
       "actual": null,
       "notiz": null
@@ -27056,7 +27056,7 @@
       "land": "GBP",
       "titel": "Industrial Production m/m",
       "impact": "Low",
-      "prognose": "0.0%",
+      "prognose": "-0.1%",
       "vorher": "0.3%",
       "actual": null,
       "notiz": null
@@ -27066,7 +27066,7 @@
       "land": "GBP",
       "titel": "Manufacturing Production m/m",
       "impact": "Low",
-      "prognose": "0.1%",
+      "prognose": "0.0%",
       "vorher": "0.7%",
       "actual": null,
       "notiz": null
@@ -27086,7 +27086,7 @@
       "land": "EUR",
       "titel": "Italian Industrial Production m/m",
       "impact": "Low",
-      "prognose": "-0.3%",
+      "prognose": "-0.2%",
       "vorher": "1.2%",
       "actual": null,
       "notiz": null
@@ -27218,6 +27218,26 @@
       "impact": "Low",
       "prognose": "0.2%",
       "vorher": "-0.6%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-09T05:00:00-05:00|GBP|MPC Member Breeden Speaks": {
+      "datum": "2026-12-09T05:00:00-05:00",
+      "land": "GBP",
+      "titel": "MPC Member Breeden Speaks",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-10T19:03:00-05:00|AUD|Mid-Year Economic and Fiscal Outlook": {
+      "datum": "2026-12-10T19:03:00-05:00",
+      "land": "AUD",
+      "titel": "Mid-Year Economic and Fiscal Outlook",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
       "actual": null,
       "notiz": null
     }

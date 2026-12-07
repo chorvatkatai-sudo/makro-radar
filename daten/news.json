@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-07T16:34:28.719Z",
+  "stand": "2026-12-07T20:39:12.276Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
+      "link": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
+      "datum": "2026-12-07T16:03:22.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
@@ -77,12 +83,6 @@
       "titel": "US November non-farm payrolls -6K vs +90K expected",
       "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
       "datum": "2026-12-04T13:30:13.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Locked and loaded for the November edition of non-farm payrolls",
-      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
-      "datum": "2026-12-04T13:12:11.000Z"
     },
     {
       "quelle": "Fed",

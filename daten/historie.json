@@ -27210,6 +27210,16 @@
       "vorher": "4.1%",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-07T02:04:00-05:00|GBP|Lloyds HPI m/m": {
+      "datum": "2026-12-07T02:04:00-05:00",
+      "land": "GBP",
+      "titel": "Lloyds HPI m/m",
+      "impact": "Low",
+      "prognose": "0.2%",
+      "vorher": "-0.6%",
+      "actual": null,
+      "notiz": null
     }
   }
 }

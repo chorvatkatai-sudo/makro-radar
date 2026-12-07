@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-07T06:11:19.408Z",
+  "stand": "2026-12-07T16:34:28.719Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
+      "link": "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort/",
+      "datum": "2026-12-07T12:33:49.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
+      "link": "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/",
+      "datum": "2026-12-07T10:16:50.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-101/",
+      "datum": "2026-12-07T07:34:12.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "German factory orders come crashing back down to earth in October",
+      "link": "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/",
+      "datum": "2026-12-07T07:00:10.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK house prices snap four-month losing streak in November but outlook remains subdued",
+      "link": "https://investinglive.com/news/uk-house-prices-snap-four-month-losing-streak-in-november-but-outlook-remains-subdued/",
+      "datum": "2026-12-07T06:59:51.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
@@ -53,36 +83,6 @@
       "titel": "Locked and loaded for the November edition of non-farm payrolls",
       "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
       "datum": "2026-12-04T13:12:11.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
-      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
-      "datum": "2026-12-04T12:29:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What is the distribution of forecasts for the US NFP?",
-      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
-      "datum": "2026-12-04T11:31:09.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-100/",
-      "datum": "2026-12-04T07:16:40.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific session wrap: Dip buyers lose their grip ahead of US non-farm payrolls",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/",
-      "datum": "2026-12-04T05:14:28.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-      "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
-      "datum": "2026-12-04T02:58:12.000Z"
     },
     {
       "quelle": "Fed",

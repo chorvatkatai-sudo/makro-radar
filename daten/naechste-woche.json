@@ -315,7 +315,7 @@
     "title": "USDA Corn Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1089.341",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -325,7 +325,7 @@
     "title": "USDA Soybean Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1420.216",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -335,7 +335,7 @@
     "title": "USDA Wheat Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "199.407",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -504,7 +504,7 @@
     "country": "CNY",
     "title": "Fixed Asset Investment (YTD) YoY",
     "impact": "Medium",
-    "forecast": "-8.2%",
+    "forecast": "-8.3%",
     "previous": "-8.1%",
     "actual": null,
     "quelle": "tradingview"
@@ -754,7 +754,7 @@
     "country": "USD",
     "title": "PPI MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "-0.1%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -774,7 +774,7 @@
     "country": "USD",
     "title": "Core PPI MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0.2%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -1184,7 +1184,7 @@
     "country": "GBP",
     "title": "Inflation Rate YoY",
     "impact": "High",
-    "forecast": "",
+    "forecast": "3.9%",
     "previous": "3.6%",
     "actual": null,
     "quelle": "tradingview"

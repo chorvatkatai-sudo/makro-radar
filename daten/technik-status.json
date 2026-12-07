@@ -1,11 +1,11 @@
 {
-  "stand": "2026-12-06T06:09:03.335Z",
+  "stand": "2026-12-07T06:06:52.732Z",
   "hinweis": "Ausfälle von Datenquellen mit Beginn-Zeitstempel. Der Telegram-Überblick meldet nur, was länger als 24 h anhält.",
   "probleme": [
     {
-      "code": "fred-key",
-      "text": "FRED lehnt unseren Schlüssel ab — neuer Schlüssel nötig",
-      "seit": "2026-12-06T06:09:03.335Z"
+      "code": "fred-aus",
+      "text": "FRED antwortet nicht wie erwartet — US-Zahlen laufen über TradingView",
+      "seit": "2026-12-07T06:06:52.732Z"
     }
   ]
 }

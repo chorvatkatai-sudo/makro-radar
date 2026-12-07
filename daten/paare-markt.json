@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-06T06:09:03.334Z",
+  "stand": "2026-12-07T06:10:13.242Z",
   "ausBriefing": "2026-12-04",
   "overlayAktiv": true,
   "paare": [
@@ -33,7 +33,7 @@
       "tiltGesamt": -2,
       "score": 0,
       "cotExtrem": null,
-      "treiber": "Risikofreude belebt das Carry-Geschäft zulasten des Yen – bewusst klein wegen des Interventionsrisikos nahe 160 und der überfüllten Yen-Long-Wette (Rückschlag-Risiko).",
+      "treiber": "Dollar-Stärke gegen den schwachen Yen, bewusst klein: Interventionsrisiko nahe 160 deckelt nach oben, und die überfüllte Yen-Long-Wette wird bereits abgebaut (abnehmendes Rückschlag-Risiko).",
       "istCross": false
     },
     {
@@ -44,7 +44,7 @@
       "tiltGesamt": -6,
       "score": -7,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) und die Risikofreude federn den Fall aber ab; klein gehalten.",
+      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) federt den Fall ab, die nervösere Börsenstimmung ist ein leichter Gegenwind für die Risiko-Währung; klein gehalten.",
       "istCross": false
     },
     {
@@ -60,13 +60,13 @@
     },
     {
       "paar": "USD/CHF",
-      "baseScore": 3,
+      "baseScore": 2,
       "tiltCot": 1,
       "tiltZins": 5,
       "tiltGesamt": 6,
-      "score": 9,
+      "score": 8,
       "cotExtrem": null,
-      "treiber": "Dollar auf hohem Niveau plus nachlassender Hafen-Bedarf für den Franken (Risikofreude).",
+      "treiber": "Fester Dollar gegen den Franken – aber die zurückkehrende Nervosität gibt dem Franken wieder etwas Hafen-Nachfrage, deshalb von +3 auf +2 getrimmt. Weiterhin das sauberste Dollar-Long, aber kein belegter Vorsprung.",
       "istCross": false
     },
     {
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 2,
+      "baseScore": 1,
       "tiltCot": -1,
       "tiltZins": -1,
       "tiltGesamt": -2,
-      "score": 0,
+      "score": -1,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

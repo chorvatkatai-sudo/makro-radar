@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-06T06:09:03.732Z",
+ "erstellt": "2026-12-07T06:10:13.259Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -4123,13 +4123,13 @@ window.MAKRO_DATA = {
    },
    "JPY": {
     "stimmung": "bärisch",
-    "score": -3,
-    "grund": "Die zurückgekehrte Risikofreude belebt das Zins-Geschäft (Carry) zulasten des Yen, und die Großspekulanten bauen ihre überfüllte Wette AUF den Yen weiter aus. Nach unten gedeckelt durch das Interventionsrisiko nahe 160 und das Rückschlag-Risiko dieser überfüllten Wette."
+    "score": -2,
+    "grund": "Der Yen bleibt fundamental schwach nahe 160 (Carry), die aufkommende Nervosität an den Börsen nimmt dem Carry-Geschäft aber etwas Schwung, und die überfüllte Yen-Long-Wette der Großspekulanten wird bereits abgebaut (geringeres Rückschlag-Risiko) → nur noch moderat schwächer; Interventionsrisiko deckelt zusätzlich."
    },
    "CHF": {
     "stimmung": "neutral",
-    "score": -2,
-    "grund": "Die Risikofreude (VIX −22%) nimmt dem Franken den Hafen-Bedarf; der Franken-Zins stieg nur leicht = moderat schwächer."
+    "score": -1,
+    "grund": "Mit der zurückkehrenden Nervosität an den Börsen (Angst-Kennzahl gestiegen) bekommt der Franken wieder etwas Hafen-Nachfrage – nahezu neutral, nicht mehr klar schwach wie in der vollen Risikofreude der Vorwoche."
    },
    "CAD": {
     "stimmung": "neutral",
@@ -4138,13 +4138,13 @@ window.MAKRO_DATA = {
    },
    "AUD": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Die Risikofreude stützt den Aussie, und die größte je gemessene Short-Wette (Squeeze-Pulverfass) bremst weiteren Fall – aber ohne eigenen Auslöser und vor der Notenbank-Sitzung am Dienstag (Halten erwartet) nur klein positiv."
+    "score": 0,
+    "grund": "Der Risiko-Rückenwind der Vorwoche fällt mit der nervöseren Börsenstimmung weg; die extreme Rekord-Short-Wette (Squeeze-Gefahr nach oben) hält dagegen, ein RBA-Halten am Dienstag ist ein Nicht-Ereignis → neutral."
    },
    "NZD": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Extreme Short-Wette (Squeeze-Gefahr) plus Risikofreude stützen den Kiwi leicht; kein eigener Auslöser."
+    "score": 0,
+    "grund": "Wie beim Aussie fällt der Risiko-Rückenwind weg; die extreme Short-Wette (Squeeze) stützt gegen → neutral."
    }
   },
   "paare": [
@@ -4161,12 +4161,12 @@ window.MAKRO_DATA = {
    {
     "paar": "USD/JPY",
     "score": 2,
-    "treiber": "Risikofreude belebt das Carry-Geschäft zulasten des Yen – bewusst klein wegen des Interventionsrisikos nahe 160 und der überfüllten Yen-Long-Wette (Rückschlag-Risiko)."
+    "treiber": "Dollar-Stärke gegen den schwachen Yen, bewusst klein: Interventionsrisiko nahe 160 deckelt nach oben, und die überfüllte Yen-Long-Wette wird bereits abgebaut (abnehmendes Rückschlag-Risiko)."
    },
    {
     "paar": "AUD/USD",
     "score": -1,
-    "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) und die Risikofreude federn den Fall aber ab; klein gehalten."
+    "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) federt den Fall ab, die nervösere Börsenstimmung ist ein leichter Gegenwind für die Risiko-Währung; klein gehalten."
    },
    {
     "paar": "USD/CAD",
@@ -4175,8 +4175,8 @@ window.MAKRO_DATA = {
    },
    {
     "paar": "USD/CHF",
-    "score": 3,
-    "treiber": "Dollar auf hohem Niveau plus nachlassender Hafen-Bedarf für den Franken (Risikofreude)."
+    "score": 2,
+    "treiber": "Fester Dollar gegen den Franken – aber die zurückkehrende Nervosität gibt dem Franken wieder etwas Hafen-Nachfrage, deshalb von +3 auf +2 getrimmt. Weiterhin das sauberste Dollar-Long, aber kein belegter Vorsprung."
    },
    {
     "paar": "NZD/USD",
@@ -4285,23 +4285,25 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
   ],
   "tagesnews": {
-   "stand": "2026-12-06",
-   "wochentag": "Sonntag",
-   "tenor": "Ruhiger Sonntag vor der Notenbank-Woche: Ab Dienstag entscheiden drei Zentralbanken, Höhepunkt ist die US-Notenbank am Mittwoch – ihr Ausblick für 2027 dürfte den Dollar bewegen.",
+   "stand": "2026-12-07",
+   "wochentag": "Montag",
+   "tenor": "Nervöser Start in die große Notenbank-Woche: An den Börsen wächst die Angst um die Technologie-Aktien, der Dollar hält sich fest nahe seinem Hoch – bis Mittwoch die US-Notenbank entscheidet.",
    "heute": [
-    "📅 Wochenende – die Devisenmärkte sind geschlossen, keine neuen Zahlen. Ab Montag läuft der Handel wieder an, der eigentliche Höhepunkt kommt aber erst ab Dienstag.",
-    "🗓️ Große NOTENBANK-WOCHE voraus: Dienstag die australische Notenbank (Halten erwartet) + Chinas Außenhandel, Mittwoch gleich doppelt – Kanadas Notenbank (Halten) UND die US-Notenbank Fed (Erhöhung auf 4,00–4,25% zu rund 95% eingepreist). Donnerstag folgt die US-Inflation, diesmal ERST nach der Fed.",
-    "🎯 Worauf es ankommt: Die Zinserhöhung der Fed ist so gut wie sicher – entscheidend ist der Ausblick für 2027. Nach dem schwachen Jobbericht vom Freitag könnte der Ton vorsichtiger (taubenhafter) ausfallen, das wäre dollar-dämpfend."
+    "📅 Ruhiger Handelsauftakt – die großen Zahlen kommen erst ab Dienstag. Heute entscheidet sich vor allem, wie nervös der Markt in die Notenbank-Woche startet.",
+    "🇦🇺 Morgen (Dienstag) macht Australiens Notenbank den Anfang (Halten der Zinsen bei 4,85% zu rund 97% erwartet) + Chinas Außenhandelszahlen – beides eher Vorgeplänkel.",
+    "🎯 Höhepunkt ist Mittwoch 20:00 Uhr: Die US-Notenbank hebt die Zinsen fast sicher an (auf 4,00–4,25%) – das ist aber eingepreist. Es zählt der Ausblick auf 2027; nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend.",
+    "⚠️ Neue Nervosität: Sorgen um die Technologie-/KI-Aktien (Stichwort Nvidia) drücken die Börsen, die Angst-Kennzahl ist gestiegen. Das gibt sicheren Häfen wie Franken und Gold wieder etwas Auftrieb."
    ],
    "gestern": [
-    "🇺🇸 Woche mit zwei Gesichtern: Montag bis Donnerstag brach der Dollar auf ein 21-Monats-Hoch aus (Index gut 105), getragen von starken US-Konjunkturdaten (beide Stimmungsbarometer über Erwartung). Dann der Freitags-Schock: Der große US-Jobbericht zeigte 6.000 verlorene Stellen statt +90.000 erwartet, die Vormonate wurden kräftig nach unten revidiert.",
-    "💵 Zum Wochenschluss gab der Dollar sein Hoch etwas ab (Index knapp unter 105), Gold legte als sicherer Hafen zu (rund 3.820 Dollar), Bitcoin rutschte weiter ab (rund 45.600 Dollar), und die Nervosität an den Börsen stieg.",
-    "🇪🇺 Die Euro-Inflation kühlte überraschend auf 3,7% ab – das nahm der Europäischen Zentralbank etwas Druck. 🇨🇦 Kanadas Jobbericht schlug dagegen die Erwartung – der Loonie ist die einzige Währung, die sich dem starken Dollar klar entzieht.",
-    "💡 Kern: Der Dollar-Ausbruch steht auf starker Konjunktur und der sicheren Dezember-Erhöhung – NICHT auf einem gesunden Arbeitsmarkt. Deshalb ist der Aufwärtstrend angeknackst, aber nicht gebrochen."
+    "🇺🇸 Rückblick: Der Dollar beendete die Woche fest nahe seinem 21-Monats-Hoch (Index knapp 105) – trotz des Jobschocks vom Freitag (6.000 verlorene Stellen statt +90.000 erwartet). Die sichere Dezember-Zinserhöhung trägt ihn.",
+    "💰 Bitcoin stürzte über die Woche um rund ein Viertel ab (von gut 50.000 auf etwa 46.000 Dollar) – der starke Dollar und die Flucht aus riskanten Anlagen zogen Geld aus der Kryptowelt.",
+    "🥇 Gold legte als sicherer Hafen zu (rund 3.790 Dollar, +3% auf Wochensicht) und kratzte zum Wochenstart kurz wieder an der Marke von 3.800 Dollar.",
+    "🇯🇵 Der Yen bleibt extrem schwach (Dollar nahe 160,80 Yen, dicht an einem 4-Monats-Tief) – nur die Drohung mit einer Eingreif-Aktion der japanischen Behörden bremst den weiteren Verfall.",
+    "🇨🇦 Kanadas Dollar bleibt der klarste Gewinner abseits des US-Dollars – gestützt vom starken Jobbericht und dem am stärksten gestiegenen Kurzfrist-Zins."
    ],
    "ausblick": [
-    "🎯 Nächste Woche: Mittwoch 9.12. um 20:00 Wien der US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend wird der Ausblick auf 2027.",
-    "📅 Donnerstag 10.12. die US-Inflation November (diesmal NACH der Fed, daher gedämpfte Wirkung)."
+    "🎯 Mittwoch 9.12. um 20:00 Wien: US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend ist der Ausblick auf 2027.",
+    "📅 Donnerstag 10.12.: US-Inflation November (diesmal NACH der Fed → gedämpfte Wirkung). Dazwischen Dienstag Australiens Notenbank + Chinas Außenhandel, Mittwoch auch Kanadas Notenbank + Chinas Inflation."
    ]
   }
  },
@@ -5245,7 +5247,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -2,
    "score": 0,
    "cotExtrem": null,
-   "treiber": "Risikofreude belebt das Carry-Geschäft zulasten des Yen – bewusst klein wegen des Interventionsrisikos nahe 160 und der überfüllten Yen-Long-Wette (Rückschlag-Risiko).",
+   "treiber": "Dollar-Stärke gegen den schwachen Yen, bewusst klein: Interventionsrisiko nahe 160 deckelt nach oben, und die überfüllte Yen-Long-Wette wird bereits abgebaut (abnehmendes Rückschlag-Risiko).",
    "istCross": false
   },
   {
@@ -5256,7 +5258,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -6,
    "score": -7,
    "cotExtrem": "extrem",
-   "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) und die Risikofreude federn den Fall aber ab; klein gehalten.",
+   "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) federt den Fall ab, die nervösere Börsenstimmung ist ein leichter Gegenwind für die Risiko-Währung; klein gehalten.",
    "istCross": false
   },
   {
@@ -5272,13 +5274,13 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "USD/CHF",
-   "baseScore": 3,
+   "baseScore": 2,
    "tiltCot": 1,
    "tiltZins": 5,
    "tiltGesamt": 6,
-   "score": 9,
+   "score": 8,
    "cotExtrem": null,
-   "treiber": "Dollar auf hohem Niveau plus nachlassender Hafen-Bedarf für den Franken (Risikofreude).",
+   "treiber": "Fester Dollar gegen den Franken – aber die zurückkehrende Nervosität gibt dem Franken wieder etwas Hafen-Nachfrage, deshalb von +3 auf +2 getrimmt. Weiterhin das sauberste Dollar-Long, aber kein belegter Vorsprung.",
    "istCross": false
   },
   {
@@ -5327,18 +5329,18 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/CHF",
-   "baseScore": 2,
+   "baseScore": 1,
    "tiltCot": -1,
    "tiltZins": -1,
    "tiltGesamt": -2,
-   "score": 0,
+   "score": -1,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-06T06:09:03.341Z",
+  "stand": "2026-12-07T06:10:13.258Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
   "gewertet": 44,

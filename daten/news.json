@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-06T06:09:03.331Z",
+  "stand": "2026-12-07T06:11:19.408Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/",
+      "datum": "2026-12-07T04:31:35.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
+      "link": "https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month/",
+      "datum": "2026-12-07T00:45:51.000Z"
+    },
     {
       "quelle": "Fed",
       "titel": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -71,18 +83,6 @@
       "titel": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
       "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
       "datum": "2026-12-04T02:58:12.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "There's only one game in town for markets today",
-      "link": "https://investinglive.com/news/there-s-only-one-game-in-town-for-markets-today/",
-      "datum": "2026-12-03T23:47:34.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
-      "datum": "2026-12-03T22:07:00.000Z"
     },
     {
       "quelle": "Fed",

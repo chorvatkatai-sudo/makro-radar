@@ -27190,6 +27190,26 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-06T19:29:00-05:00|AUD|ANZ Job Advertisements m/m": {
+      "datum": "2026-12-06T19:29:00-05:00",
+      "land": "AUD",
+      "titel": "ANZ Job Advertisements m/m",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "2.2%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-06T19:30:00-05:00|AUD|ANZ Job Advertisements m/m": {
+      "datum": "2026-12-06T19:30:00-05:00",
+      "land": "AUD",
+      "titel": "ANZ Job Advertisements m/m",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "4.1%",
+      "actual": null,
+      "notiz": null
     }
   }
 }

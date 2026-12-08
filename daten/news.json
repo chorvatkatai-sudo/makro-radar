@@ -1,11 +1,47 @@
 {
-  "stand": "2026-12-07T20:39:12.276Z",
+  "stand": "2026-12-08T06:12:07.030Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Asian stocks shake off early tech jitters",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
+      "datum": "2026-12-08T04:23:41.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China's exports rise 30% in November as imports surge 42% and crude buying jumps",
+      "link": "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/",
+      "datum": "2026-12-08T03:09:43.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
+      "link": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
+      "datum": "2026-12-08T00:30:21.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
+      "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
+      "datum": "2026-12-08T00:07:45.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
+      "link": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
+      "datum": "2026-12-07T23:55:11.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas market news wrap: Tesla shares sink after SpaceX merger falls apart",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/",
+      "datum": "2026-12-07T21:11:47.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
@@ -43,46 +79,10 @@
       "datum": "2026-12-07T06:59:51.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/",
-      "datum": "2026-12-07T04:31:35.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
-      "link": "https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month/",
-      "datum": "2026-12-07T00:45:51.000Z"
-    },
-    {
       "quelle": "Fed",
       "titel": "Federal Reserve Board announces approval of application by First Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "datum": "2026-12-04T21:30:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
-      "datum": "2026-12-04T20:56:35.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
-      "link": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
-      "datum": "2026-12-04T15:00:25.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Canada Employment change for November 23.9K vs 20K estimate",
-      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
-      "datum": "2026-12-04T13:32:16.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US November non-farm payrolls -6K vs +90K expected",
-      "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
-      "datum": "2026-12-04T13:30:13.000Z"
     },
     {
       "quelle": "Fed",

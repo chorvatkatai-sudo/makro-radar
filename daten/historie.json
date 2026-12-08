@@ -27240,6 +27240,26 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-07T21:30:00-05:00|CNY|Trade Balance": {
+      "datum": "2026-12-07T21:30:00-05:00",
+      "land": "CNY",
+      "titel": "Trade Balance",
+      "impact": "Low",
+      "prognose": "810B",
+      "vorher": "713B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-07T21:30:00-05:00|CNY|USD-Denominated Trade Balance": {
+      "datum": "2026-12-07T21:30:00-05:00",
+      "land": "CNY",
+      "titel": "USD-Denominated Trade Balance",
+      "impact": "Low",
+      "prognose": "120.4B",
+      "vorher": "105.3B",
+      "actual": null,
+      "notiz": null
     }
   }
 }

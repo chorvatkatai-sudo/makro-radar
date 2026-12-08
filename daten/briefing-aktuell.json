@@ -14,8 +14,8 @@
   "waehrungen": {
     "USD": {
       "stimmung": "neutral",
-      "score": 3,
-      "grund": "Der Ausbruch auf ein 21-Monats-Hoch (Index gut 105) hielt dank starker Konjunktur (beide Stimmungs-Barometer über Erwartung) und der quasi sicheren Dezember-Erhöhung. ABER der heutige Jobbericht (−6.000 statt +90.000) riss eine Kerbe hinein: Der Dollar gab sein Hoch etwas ab, die Zinsen bröckelten – deshalb nur klein positiv, kein belegter Vorsprung."
+      "score": 2,
+      "grund": "Der Dollar hält sich flach nahe seinem 21-Monats-Hoch; der kurze US-Zins zog von allen am stärksten an und die Dezember-Erhöhung ist so gut wie sicher. Aber er rallyte trotz der Risk-off-Welle NICHT weiter – der Jobschock und das Risiko eines vorsichtigeren Ausblicks am Mittwoch deckeln ihn."
     },
     "EUR": {
       "stimmung": "neutral",
@@ -29,65 +29,65 @@
     },
     "JPY": {
       "stimmung": "bärisch",
-      "score": -2,
-      "grund": "Der Yen bleibt fundamental schwach nahe 160 (Carry), die aufkommende Nervosität an den Börsen nimmt dem Carry-Geschäft aber etwas Schwung, und die überfüllte Yen-Long-Wette der Großspekulanten wird bereits abgebaut (geringeres Rückschlag-Risiko) → nur noch moderat schwächer; Interventionsrisiko deckelt zusätzlich."
+      "score": -1,
+      "grund": "Der Yen bleibt fundamental schwach nahe 160,80 (Carry, 4-Monats-Tief-Nähe), nur die Interventionsdrohung bremst. ABER: Die zurückkehrende Börsen-Angst gibt ihm etwas Hafen-Bid zurück, und die großen Spekulanten bauen ihre überfüllte Long-Wette ab (weniger Rückschlag-Risiko) – daher nur noch leicht negativ."
     },
     "CHF": {
       "stimmung": "neutral",
-      "score": -1,
-      "grund": "Mit der zurückkehrenden Nervosität an den Börsen (Angst-Kennzahl gestiegen) bekommt der Franken wieder etwas Hafen-Nachfrage – nahezu neutral, nicht mehr klar schwach wie in der vollen Risikofreude der Vorwoche."
+      "score": 1,
+      "grund": "Mit der deutlich gestiegenen Börsen-Angst (Angst-Kennzahl ~23,5) und dem Gold-Anstieg kehrt der Hafen-Bid für den Franken zurück – die klarste Regime-Umkehr gegenüber der Vorwoche (damals nahm die Risikofreude dem Franken das Bid)."
     },
     "CAD": {
       "stimmung": "neutral",
-      "score": 3,
-      "grund": "Der kanadische kurze Zins zog diese Woche am allerstärksten an (+0,27), der Jobbericht schlug die Erwartung (+23.900, Quote fiel auf 6,4%), und der Loonie ist die einzige Währung, die sich dem starken Dollar klar entzieht = klarste eigene Geschichte."
+      "score": 1,
+      "grund": "Der kanadische kurze Zins zog diese Woche am zweitstärksten an (nach dem US-Zins) und der Jobbericht war stark – eigene Loonie-Stärke. ABER das Öl fiel um fast 6% auf Wochensicht, was die Geschichte spürbar abschwächt. Daher nur noch leicht positiv."
     },
     "AUD": {
       "stimmung": "neutral",
       "score": 0,
-      "grund": "Der Risiko-Rückenwind der Vorwoche fällt mit der nervöseren Börsenstimmung weg; die extreme Rekord-Short-Wette (Squeeze-Gefahr nach oben) hält dagegen, ein RBA-Halten am Dienstag ist ein Nicht-Ereignis → neutral."
+      "grund": "Die Notenbank hielt wie erwartet (einstimmig, Ton eher straff) – kein Kurstreiber. Dem gegenüber steht der Risk-off-Gegenwind der nervösen Börsen; die extreme Short-Wette (größte je gemessene) wirkt als Squeeze-Polster. Netto neutral."
     },
     "NZD": {
       "stimmung": "neutral",
       "score": 0,
-      "grund": "Wie beim Aussie fällt der Risiko-Rückenwind weg; die extreme Short-Wette (Squeeze) stützt gegen → neutral."
+      "grund": "Wie beim Aussie fällt der Risiko-Rückenwind mit der nervöseren Börsenstimmung weg; die extreme Short-Wette (erhöht) polstert über die Squeeze-Gefahr. Netto neutral."
     }
   },
   "paare": [
     {
       "paar": "EUR/USD",
       "score": -1,
-      "treiber": "Fester Dollar (Ausbruch hielt) trifft auf abgekühlte Euro-Inflation (3,7%) – dagegen bremst die Rekord-Short-Wette auf den Euro (Squeeze nach oben). Klein gehalten; der Jobbericht-Schock heute dämpft die Dollar-Seite."
+      "treiber": "Fester Dollar gegen den Euro, aber die abgekühlte Euro-Inflation und die extreme Short-Wette (Squeeze) polstern – bewusst klein."
     },
     {
       "paar": "GBP/USD",
       "score": -2,
-      "treiber": "Fester Dollar mit (vormittags) frischem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte."
+      "treiber": "Fester Dollar mit frischem kurzfristigem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte."
     },
     {
       "paar": "USD/JPY",
-      "score": 2,
-      "treiber": "Dollar-Stärke gegen den schwachen Yen, bewusst klein: Interventionsrisiko nahe 160 deckelt nach oben, und die überfüllte Yen-Long-Wette wird bereits abgebaut (abnehmendes Rückschlag-Risiko)."
+      "score": 1,
+      "treiber": "Dollar-Stärke gegen den schwachen Yen – bewusst klein: Die zurückkehrende Börsen-Angst gibt dem Yen Hafen-Bid, die Interventionsdrohung deckelt nach oben."
     },
     {
       "paar": "AUD/USD",
       "score": -1,
-      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) federt den Fall ab, die nervösere Börsenstimmung ist ein leichter Gegenwind für die Risiko-Währung; klein gehalten."
+      "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, Risk-off bremst, die extreme Short-Wette (Squeeze) polstert."
     },
     {
       "paar": "USD/CAD",
-      "score": 0,
-      "treiber": "Bewusst neutral: Der feste Dollar trifft auf einen Loonie mit eigenem, starkem Zins-Rückenwind und einem Jobbericht-Beat – das löst das Paar vom Dollar-Block."
+      "score": 1,
+      "treiber": "Leicht pro-Dollar: Das gefallene Öl schwächt die Loonie-Geschichte, auch wenn der kanadische Kurzzins weiter kräftig stieg."
     },
     {
       "paar": "USD/CHF",
-      "score": 2,
-      "treiber": "Fester Dollar gegen den Franken – aber die zurückkehrende Nervosität gibt dem Franken wieder etwas Hafen-Nachfrage, deshalb von +3 auf +2 getrimmt. Weiterhin das sauberste Dollar-Long, aber kein belegter Vorsprung."
+      "score": 0,
+      "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst, Gold-Anstieg) gegenüber – löst sich vom Dollar-Block."
     },
     {
       "paar": "NZD/USD",
       "score": -2,
-      "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze bremst den Fall."
+      "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fällt weg, der extreme Short-Squeeze bremst."
     }
   ],
   "wochenausblick": {
@@ -191,21 +191,20 @@
     "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
   ],
   "tagesnews": {
-    "stand": "2026-12-07",
-    "wochentag": "Montag",
-    "tenor": "Nervöser Start in die große Notenbank-Woche: An den Börsen wächst die Angst um die Technologie-Aktien, der Dollar hält sich fest nahe seinem Hoch – bis Mittwoch die US-Notenbank entscheidet.",
+    "stand": "2026-12-08",
+    "wochentag": "Dienstag",
+    "tenor": "Große Notenbank-Woche läuft an: Australiens Notenbank hält die Zinsen wie erwartet hoch, die Angst vor den Technologie-Aktien drückt die Börsen – morgen Abend entscheidet die US-Notenbank.",
     "heute": [
-      "📅 Ruhiger Handelsauftakt – die großen Zahlen kommen erst ab Dienstag. Heute entscheidet sich vor allem, wie nervös der Markt in die Notenbank-Woche startet.",
-      "🇦🇺 Morgen (Dienstag) macht Australiens Notenbank den Anfang (Halten der Zinsen bei 4,85% zu rund 97% erwartet) + Chinas Außenhandelszahlen – beides eher Vorgeplänkel.",
-      "🎯 Höhepunkt ist Mittwoch 20:00 Uhr: Die US-Notenbank hebt die Zinsen fast sicher an (auf 4,00–4,25%) – das ist aber eingepreist. Es zählt der Ausblick auf 2027; nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend.",
-      "⚠️ Neue Nervosität: Sorgen um die Technologie-/KI-Aktien (Stichwort Nvidia) drücken die Börsen, die Angst-Kennzahl ist gestiegen. Das gibt sicheren Häfen wie Franken und Gold wieder etwas Auftrieb."
+      "🇦🇺 Australiens Notenbank lässt den Leitzins wie erwartet bei 4,85% (18-Jahres-Hoch), einstimmig und erste Pause seit August. Ton eher straff: Bedingungen bleiben „noch eine Weile restriktiv\", Inflation 2027 überwiegend über 3%. Der Aussie bewegte sich kaum – war eingepreist.",
+      "⚠️ Rückkehr der Angst: Ein Ausverkauf bei Technologie-Aktien (Nvidia rund −6%, verspäteter Quartalsbericht; Tesla rund −10%, geplatzte Gespräche mit SpaceX) hat die Angst-Kennzahl auf etwa 23,5 springen lassen. Das gibt sicheren Häfen – Franken, Gold, teils Yen – wieder Auftrieb und nimmt Risiko-Währungen wie Aussie und Kiwi den Rückenwind.",
+      "🎯 Höhepunkt morgen 20:00 Uhr: Die US-Notenbank tagt ab heute zwei Tage, Entscheid Mittwoch. Eine Zinserhöhung auf 4,00–4,25% ist zu rund 95% eingepreist – es zählt der Ausblick auf 2027. Nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend. Am Donnerstag folgt die US-Inflation.",
+      "🇨🇳 Chinas Außenhandelszahlen für November sind da (Nebenschauplatz) – die Export-Stärke bleibt das Thema."
     ],
     "gestern": [
-      "🇺🇸 Rückblick: Der Dollar beendete die Woche fest nahe seinem 21-Monats-Hoch (Index knapp 105) – trotz des Jobschocks vom Freitag (6.000 verlorene Stellen statt +90.000 erwartet). Die sichere Dezember-Zinserhöhung trägt ihn.",
-      "💰 Bitcoin stürzte über die Woche um rund ein Viertel ab (von gut 50.000 auf etwa 46.000 Dollar) – der starke Dollar und die Flucht aus riskanten Anlagen zogen Geld aus der Kryptowelt.",
-      "🥇 Gold legte als sicherer Hafen zu (rund 3.790 Dollar, +3% auf Wochensicht) und kratzte zum Wochenstart kurz wieder an der Marke von 3.800 Dollar.",
-      "🇯🇵 Der Yen bleibt extrem schwach (Dollar nahe 160,80 Yen, dicht an einem 4-Monats-Tief) – nur die Drohung mit einer Eingreif-Aktion der japanischen Behörden bremst den weiteren Verfall.",
-      "🇨🇦 Kanadas Dollar bleibt der klarste Gewinner abseits des US-Dollars – gestützt vom starken Jobbericht und dem am stärksten gestiegenen Kurzfrist-Zins."
+      "🇺🇸 Die US-Börsen fielen am Montag (Technologie-Index rund −1,5%, breiter Markt −1%), angeführt von Nvidia (−6%, versäumte fristgerechten Quartalsbericht) und Tesla (−10%, abgesagte Fusionsgespräche mit SpaceX) – die Sorge um die Künstliche-Intelligenz-Aktien kehrte zurück.",
+      "🇺🇸 Der Dollar hielt sich flach nahe seinem 21-Monats-Hoch (Index knapp 104,6) – er stieg trotz der Nervosität NICHT weiter, weil der schwache Jobbericht und der Notenbank-Ausblick am Mittwoch ihn deckeln. Der kurze US-Zins zog aber von allen Währungen am stärksten an.",
+      "🥇 Gold legte als sicherer Hafen kräftig zu (rund 3.800 Dollar, etwa +5% auf Wochensicht); Bitcoin rutschte weiter ab (rund 47.700 Dollar, etwa −10% auf Wochensicht) – Geld floss aus riskanten Anlagen.",
+      "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80 (Nähe eines 4-Monats-Tiefs) – nur die Drohung mit einem Eingreifen bremst den Verfall. Immerhin bauen die großen Spekulanten ihre überfüllte Yen-Wette ab, was das Rückschlag-Risiko verringert."
     ],
     "ausblick": [
       "🎯 Mittwoch 9.12. um 20:00 Wien: US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend ist der Ausblick auf 2027.",

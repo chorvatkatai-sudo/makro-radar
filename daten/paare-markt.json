@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07T20:39:12.279Z",
+  "stand": "2026-12-08T06:11:32.042Z",
   "ausBriefing": "2026-12-04",
   "overlayAktiv": true,
   "paare": [
@@ -11,7 +11,7 @@
       "tiltGesamt": -7,
       "score": -8,
       "cotExtrem": "erhoeht",
-      "treiber": "Fester Dollar (Ausbruch hielt) trifft auf abgekühlte Euro-Inflation (3,7%) – dagegen bremst die Rekord-Short-Wette auf den Euro (Squeeze nach oben). Klein gehalten; der Jobbericht-Schock heute dämpft die Dollar-Seite.",
+      "treiber": "Fester Dollar gegen den Euro, aber die abgekühlte Euro-Inflation und die extreme Short-Wette (Squeeze) polstern – bewusst klein.",
       "istCross": false
     },
     {
@@ -22,18 +22,18 @@
       "tiltGesamt": -8,
       "score": -10,
       "cotExtrem": null,
-      "treiber": "Fester Dollar mit (vormittags) frischem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte.",
+      "treiber": "Fester Dollar mit frischem kurzfristigem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte.",
       "istCross": false
     },
     {
       "paar": "USD/JPY",
-      "baseScore": 2,
+      "baseScore": 1,
       "tiltCot": -4,
       "tiltZins": 0,
       "tiltGesamt": -4,
-      "score": -2,
+      "score": -3,
       "cotExtrem": null,
-      "treiber": "Dollar-Stärke gegen den schwachen Yen, bewusst klein: Interventionsrisiko nahe 160 deckelt nach oben, und die überfüllte Yen-Long-Wette wird bereits abgebaut (abnehmendes Rückschlag-Risiko).",
+      "treiber": "Dollar-Stärke gegen den schwachen Yen – bewusst klein: Die zurückkehrende Börsen-Angst gibt dem Yen Hafen-Bid, die Interventionsdrohung deckelt nach oben.",
       "istCross": false
     },
     {
@@ -44,29 +44,29 @@
       "tiltGesamt": -5,
       "score": -6,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar gegen den Aussie – die extreme Short-Wette (Squeeze) federt den Fall ab, die nervösere Börsenstimmung ist ein leichter Gegenwind für die Risiko-Währung; klein gehalten.",
+      "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, Risk-off bremst, die extreme Short-Wette (Squeeze) polstert.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 0,
+      "baseScore": 1,
       "tiltCot": 4,
       "tiltZins": 0,
       "tiltGesamt": 4,
-      "score": 4,
+      "score": 5,
       "cotExtrem": null,
-      "treiber": "Bewusst neutral: Der feste Dollar trifft auf einen Loonie mit eigenem, starkem Zins-Rückenwind und einem Jobbericht-Beat – das löst das Paar vom Dollar-Block.",
+      "treiber": "Leicht pro-Dollar: Das gefallene Öl schwächt die Loonie-Geschichte, auch wenn der kanadische Kurzzins weiter kräftig stieg.",
       "istCross": false
     },
     {
       "paar": "USD/CHF",
-      "baseScore": 2,
+      "baseScore": 0,
       "tiltCot": 1,
       "tiltZins": 4,
       "tiltGesamt": 5,
-      "score": 7,
+      "score": 5,
       "cotExtrem": null,
-      "treiber": "Fester Dollar gegen den Franken – aber die zurückkehrende Nervosität gibt dem Franken wieder etwas Hafen-Nachfrage, deshalb von +3 auf +2 getrimmt. Weiterhin das sauberste Dollar-Long, aber kein belegter Vorsprung.",
+      "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst, Gold-Anstieg) gegenüber – löst sich vom Dollar-Block.",
       "istCross": false
     },
     {
@@ -77,7 +77,7 @@
       "tiltGesamt": -8,
       "score": -10,
       "cotExtrem": "erhoeht",
-      "treiber": "Fester Dollar gegen den Kiwi; der extreme Short-Squeeze bremst den Fall.",
+      "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fällt weg, der extreme Short-Squeeze bremst.",
       "istCross": false
     },
     {
@@ -93,11 +93,11 @@
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": 2,
+      "baseScore": 1,
       "tiltCot": -5,
       "tiltZins": -5,
       "tiltGesamt": -10,
-      "score": -8,
+      "score": -9,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 1,
+      "baseScore": 0,
       "tiltCot": -1,
       "tiltZins": -1,
       "tiltGesamt": -2,
-      "score": -1,
+      "score": -2,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

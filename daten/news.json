@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-08T16:09:04.889Z",
+  "stand": "2026-12-08T20:09:48.166Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "The US treasury sells $39B of 10 year notes at a high yield of 4.977%",
+      "link": "https://investinglive.com/news/the-us-treasury-sells-39-b-of-10-year-notes-at-a-high-yield-of-4-977/",
+      "datum": "2026-12-08T18:07:31.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Canada Trade Balance ($C) for October +4.55B vs +4.95B estimate",
@@ -71,12 +77,6 @@
       "titel": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
       "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
       "datum": "2026-12-08T00:07:45.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
-      "link": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
-      "datum": "2026-12-07T23:55:11.000Z"
     },
     {
       "quelle": "Fed",

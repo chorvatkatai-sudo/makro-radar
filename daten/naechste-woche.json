@@ -715,8 +715,8 @@
     "title": "ADP Employment Change Weekly",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
-    "actual": null,
+    "previous": "9000",
+    "actual": "9000",
     "quelle": "tradingview"
   },
   {
@@ -835,7 +835,7 @@
     "title": "Redbook YoY",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "9.6%",
     "actual": null,
     "quelle": "tradingview"
   },

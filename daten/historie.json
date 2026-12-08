@@ -26527,7 +26527,7 @@
       "titel": "ADP Weekly Employment Change",
       "impact": "Low",
       "prognose": "",
-      "vorher": "",
+      "vorher": "16.5K",
       "actual": null,
       "notiz": null
     },
@@ -27258,6 +27258,36 @@
       "impact": "Low",
       "prognose": "120.4B",
       "vorher": "105.3B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-08T05:02:00-05:00|GBP|10-y Bond Auction": {
+      "datum": "2026-12-08T05:02:00-05:00",
+      "land": "GBP",
+      "titel": "10-y Bond Auction",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "5.27|3.4",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-08T08:14:00-05:00|USD|ADP Weekly Employment Change": {
+      "datum": "2026-12-08T08:14:00-05:00",
+      "land": "USD",
+      "titel": "ADP Weekly Employment Change",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "21.0K",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-08T09:30:00-05:00|USD|Treasury Sec Bessent Speaks": {
+      "datum": "2026-12-08T09:30:00-05:00",
+      "land": "USD",
+      "titel": "Treasury Sec Bessent Speaks",
+      "impact": "Medium",
+      "prognose": "",
+      "vorher": "",
       "actual": null,
       "notiz": null
     }

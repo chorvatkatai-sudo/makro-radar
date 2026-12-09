@@ -484,7 +484,7 @@
     "country": "CNY",
     "title": "Industrial Production YoY",
     "impact": "High",
-    "forecast": "5%",
+    "forecast": "4.9%",
     "previous": "4.8%",
     "actual": null,
     "quelle": "tradingview"
@@ -1385,7 +1385,7 @@
     "title": "MBA 5/1 ARM Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.4%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1395,7 +1395,7 @@
     "title": "MBA 5/1 ARM Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.74%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1405,7 +1405,7 @@
     "title": "MBA 15-Year Mortgage Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.73%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1415,7 +1415,7 @@
     "title": "MBA 15-Year Mortgage Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.95%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1425,7 +1425,7 @@
     "title": "MBA 15-Year Mortgage Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.9%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1435,7 +1435,7 @@
     "title": "MBA Mortgage Applications",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.8%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1445,7 +1445,7 @@
     "title": "MBA 30-Year Mortgage Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "7.35%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1455,7 +1455,7 @@
     "title": "MBA Mortgage Market Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "202.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1465,7 +1465,7 @@
     "title": "MBA Purchase Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "149",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1475,7 +1475,7 @@
     "title": "MBA Mortgage Refinance Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "505.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1485,7 +1485,7 @@
     "title": "MBA 5/1 ARM Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.93%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1642,30 +1642,10 @@
   {
     "date": "2026-12-16T15:30:00.000Z",
     "country": "USD",
-    "title": "EIA Ethanol Production",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": "",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
-    "date": "2026-12-16T15:30:00.000Z",
-    "country": "USD",
-    "title": "EIA Ethanol Stocks",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": "",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
-    "date": "2026-12-16T15:30:00.000Z",
-    "country": "USD",
     "title": "EIA Cushing Crude Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.53",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1675,7 +1655,7 @@
     "title": "EIA Crude Oil Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.92",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1685,7 +1665,7 @@
     "title": "EIA Refinery Crude Runs Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.037",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1695,7 +1675,7 @@
     "title": "EIA Distillate Fuel Production Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.059",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1705,7 +1685,7 @@
     "title": "EIA Gasoline Production Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.286",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1715,7 +1695,7 @@
     "title": "EIA Crude Oil Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "2.36",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1725,7 +1705,7 @@
     "title": "EIA Distillate Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "5.89",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1735,7 +1715,7 @@
     "title": "EIA Gasoline Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "4.42",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1745,7 +1725,7 @@
     "title": "EIA Heating Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.938",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1755,7 +1735,7 @@
     "title": "United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.002",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1765,7 +1745,7 @@
     "title": "EIA Product Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.111",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1775,7 +1755,7 @@
     "title": "EIA Refinery Utilization Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.1%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1785,7 +1765,7 @@
     "title": "EIA Crude Oil Exports Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.18",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2104,7 +2084,7 @@
     "country": "EUR",
     "title": "Deposit Facility Rate",
     "impact": "High",
-    "forecast": "",
+    "forecast": "2.75%",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -2114,7 +2094,7 @@
     "country": "EUR",
     "title": "ECB Interest Rate Decision",
     "impact": "High",
-    "forecast": "",
+    "forecast": "2.9%",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -3006,6 +2986,16 @@
     "impact": "Low",
     "forecast": "",
     "previous": "-1.5%",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-18T11:00:00.000Z",
+    "country": "GBP",
+    "title": "CBI Industrial Trends Orders",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "-12",
     "actual": null,
     "quelle": "tradingview"
   },

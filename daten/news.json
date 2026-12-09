@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-08T20:09:48.166Z",
+  "stand": "2026-12-09T05:24:23.546Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+      "datum": "2026-12-09T04:34:21.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
+      "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
+      "datum": "2026-12-09T02:37:16.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)",
+      "link": "https://investinglive.com/news/china-november-cpi-0-6-y-y-expected-0-6-prior-0-7/",
+      "datum": "2026-12-09T01:31:00.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China inflation preview: CPI seen slipping toward 0.5% as oil keeps factory prices hot",
+      "link": "https://investinglive.com/news/china-inflation-preview-cpi-seen-slipping-toward-0-5-as-oil-keeps-factory-prices-hot/",
+      "datum": "2026-12-08T21:23:31.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas market news wrap: US trade deficit swells",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-us-trade-deficit-swells/",
+      "datum": "2026-12-08T21:09:52.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "The US treasury sells $39B of 10 year notes at a high yield of 4.977%",
@@ -47,36 +77,6 @@
       "titel": "German industry struggles to turn the corner as output slumps in October",
       "link": "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/",
       "datum": "2026-12-08T07:02:33.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "China's export machine is still humming, so what of the US trade war?",
-      "link": "https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/",
-      "datum": "2026-12-08T06:47:17.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Asian stocks shake off early tech jitters",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
-      "datum": "2026-12-08T04:23:41.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "China's exports rise 30% in November as imports surge 42% and crude buying jumps",
-      "link": "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/",
-      "datum": "2026-12-08T03:09:43.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
-      "link": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
-      "datum": "2026-12-08T00:30:21.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
-      "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
-      "datum": "2026-12-08T00:07:45.000Z"
     },
     {
       "quelle": "Fed",

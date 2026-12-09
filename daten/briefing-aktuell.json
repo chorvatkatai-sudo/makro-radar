@@ -191,20 +191,21 @@
     "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
   ],
   "tagesnews": {
-    "stand": "2026-12-08",
-    "wochentag": "Dienstag",
-    "tenor": "Große Notenbank-Woche läuft an: Australiens Notenbank hält die Zinsen wie erwartet hoch, die Angst vor den Technologie-Aktien drückt die Börsen – morgen Abend entscheidet die US-Notenbank.",
+    "stand": "2026-12-09",
+    "wochentag": "Mittwoch",
+    "tenor": "Heute Abend entscheidet die US-Notenbank: Die Zinserhöhung gilt als fast sicher – entscheidend ist der Ausblick auf 2027. Bis dahin warten die Märkte, die Börsen-Angst bleibt erhöht.",
     "heute": [
-      "🇦🇺 Australiens Notenbank lässt den Leitzins wie erwartet bei 4,85% (18-Jahres-Hoch), einstimmig und erste Pause seit August. Ton eher straff: Bedingungen bleiben „noch eine Weile restriktiv\", Inflation 2027 überwiegend über 3%. Der Aussie bewegte sich kaum – war eingepreist.",
-      "⚠️ Rückkehr der Angst: Ein Ausverkauf bei Technologie-Aktien (Nvidia rund −6%, verspäteter Quartalsbericht; Tesla rund −10%, geplatzte Gespräche mit SpaceX) hat die Angst-Kennzahl auf etwa 23,5 springen lassen. Das gibt sicheren Häfen – Franken, Gold, teils Yen – wieder Auftrieb und nimmt Risiko-Währungen wie Aussie und Kiwi den Rückenwind.",
-      "🎯 Höhepunkt morgen 20:00 Uhr: Die US-Notenbank tagt ab heute zwei Tage, Entscheid Mittwoch. Eine Zinserhöhung auf 4,00–4,25% ist zu rund 95% eingepreist – es zählt der Ausblick auf 2027. Nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend. Am Donnerstag folgt die US-Inflation.",
-      "🇨🇳 Chinas Außenhandelszahlen für November sind da (Nebenschauplatz) – die Export-Stärke bleibt das Thema."
+      "🎯 Höhepunkt heute 20:00 Uhr: Die US-Notenbank entscheidet. Eine Zinserhöhung auf 4,00–4,25% ist zu rund 95% eingepreist – es zählt der Ausblick auf 2027 und der Ton. Nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend, ein entschlossener dollar-stützend.",
+      "🇨🇦 Kanadas Notenbank entscheidet heute 15:45 Uhr – erwartet wird ein Halten bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagiert vor allem auf den Ton.",
+      "🇨🇳 Chinas Verbraucherpreise für November kamen heute früh (erwartet nur rund +0,6% zum Vorjahr = weiter sehr niedrige Inflation) – ein Nebenschauplatz neben der Fed.",
+      "📊 Marktlage vor der Fed: Die Börsen-Angst hat sich vom Wochenstart-Sprung leicht beruhigt (Angst-Kennzahl von rund 23 auf knapp 22), bleibt aber hoch. Der Dollar liegt flach knapp unter seinem 21-Monats-Hoch (Index 104,8); der kurze US-Zins zog diese Woche von allen Währungen am stärksten an (Zinserhöhung eingepreist), der lange US-Zins gab leicht nach."
     ],
     "gestern": [
-      "🇺🇸 Die US-Börsen fielen am Montag (Technologie-Index rund −1,5%, breiter Markt −1%), angeführt von Nvidia (−6%, versäumte fristgerechten Quartalsbericht) und Tesla (−10%, abgesagte Fusionsgespräche mit SpaceX) – die Sorge um die Künstliche-Intelligenz-Aktien kehrte zurück.",
-      "🇺🇸 Der Dollar hielt sich flach nahe seinem 21-Monats-Hoch (Index knapp 104,6) – er stieg trotz der Nervosität NICHT weiter, weil der schwache Jobbericht und der Notenbank-Ausblick am Mittwoch ihn deckeln. Der kurze US-Zins zog aber von allen Währungen am stärksten an.",
-      "🥇 Gold legte als sicherer Hafen kräftig zu (rund 3.800 Dollar, etwa +5% auf Wochensicht); Bitcoin rutschte weiter ab (rund 47.700 Dollar, etwa −10% auf Wochensicht) – Geld floss aus riskanten Anlagen.",
-      "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80 (Nähe eines 4-Monats-Tiefs) – nur die Drohung mit einem Eingreifen bremst den Verfall. Immerhin bauen die großen Spekulanten ihre überfüllte Yen-Wette ab, was das Rückschlag-Risiko verringert."
+      "🇦🇺 Australiens Notenbank ließ den Leitzins wie erwartet bei 4,85% (18-Jahres-Hoch) – einstimmig, erste Pause seit August, Ton eher straff. Der Aussie bewegte sich kaum, war eingepreist.",
+      "🇨🇳 Chinas Außenhandelszahlen für November kamen heraus – die Export-Stärke blieb das Thema.",
+      "⚠️ Die Nervosität um Technologie-Aktien (Nvidia, Tesla) hielt an und ließ die Angst-Kennzahl Anfang der Woche auf rund 23 springen. Das gibt sicheren Häfen – Franken und Gold – Auftrieb und nimmt Risiko-Währungen wie Aussie und Kiwi den Rückenwind.",
+      "🥇 Gold hält sich nahe seinem Hoch (rund 3.790 Dollar); Bitcoin erholte sich etwas von seinen Tiefs (rund 47.500 Dollar) nach dem kräftigen Rutsch der Vorwoche.",
+      "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80 (Nähe eines 4-Monats-Tiefs) – nur die Drohung mit einem Eingreifen bremst den Verfall. Die großen Spekulanten bauen ihre überfüllte Yen-Wette weiter ab, was das Rückschlag-Risiko etwas verringert."
     ],
     "ausblick": [
       "🎯 Mittwoch 9.12. um 20:00 Wien: US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend ist der Ausblick auf 2027.",

@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-09T18:38:26.408Z",
+ "erstellt": "2026-12-10T06:13:52.029Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -522,7 +522,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "2.75%",
    "previous": "2.50%",
-   "actual": null
+   "actual": "2.5%"
   },
   {
    "title": "Existing Home Sales",
@@ -576,7 +576,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "4.25%",
    "previous": "4.00%",
-   "actual": null
+   "actual": "4.25%"
   },
   {
    "title": "FOMC Economic Projections",
@@ -4116,80 +4116,80 @@ window.MAKRO_DATA = {
   "waehrungen": {
    "USD": {
     "stimmung": "neutral",
-    "score": 2,
-    "grund": "Der Dollar hält sich flach nahe seinem 21-Monats-Hoch; der kurze US-Zins zog von allen am stärksten an und die Dezember-Erhöhung ist so gut wie sicher. Aber er rallyte trotz der Risk-off-Welle NICHT weiter – der Jobschock und das Risiko eines vorsichtigeren Ausblicks am Mittwoch deckeln ihn."
+    "score": 3,
+    "grund": "Die Fed erhöhte am 9.12. auf 4,00–4,25% und signalisierte zwei weitere Erhöhungen 2027 = festerer Boden für den Dollar. Gedeckelt, weil die Reaktion gedämpft blieb (Warsh entschärfte, langer Zins unter 5%) und heute erst die US-Inflation den Kurs bestätigen muss."
    },
    "EUR": {
     "stimmung": "neutral",
     "score": 1,
-    "grund": "Die überraschend abgekühlte Inflation (3,7% statt ~3,9%) nimmt der EZB etwas Druck und dämpft den Euro – dagegen steht die größte je gemessene Spekulanten-Short-Wette (Squeeze-Gefahr nach oben) und ein leicht steigender Euro-Zins. Beides hält sich etwa die Waage."
+    "grund": "Die zuletzt abgekühlte Inflation (3,7%) nimmt der EZB (17.12.) den Druck; die erhöhte Short-Wette (Squeeze-Gefahr) stützt gegen den festen Dollar."
    },
    "GBP": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Keine eigene Geschichte diese Woche; die Bank von England hält bei 4,00%, die Positionierung ist unauffällig, der Pfund-Zins stieg nur mittelmäßig = neutral."
+    "grund": "Keine eigene Geschichte; das britische Wachstum kommt erst Freitag, die Bank von England erst am 17.12."
    },
    "JPY": {
     "stimmung": "bärisch",
     "score": -1,
-    "grund": "Der Yen bleibt fundamental schwach nahe 160,80 (Carry, 4-Monats-Tief-Nähe), nur die Interventionsdrohung bremst. ABER: Die zurückkehrende Börsen-Angst gibt ihm etwas Hafen-Bid zurück, und die großen Spekulanten bauen ihre überfüllte Long-Wette ab (weniger Rückschlag-Risiko) – daher nur noch leicht negativ."
+    "grund": "Fundamental schwach nahe 160,80 (Carry); gegen die Interventionsdrohung und den Hafen-Bid aus der Börsen-Angst = klein gehalten."
    },
    "CHF": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Mit der deutlich gestiegenen Börsen-Angst (Angst-Kennzahl ~23,5) und dem Gold-Anstieg kehrt der Hafen-Bid für den Franken zurück – die klarste Regime-Umkehr gegenüber der Vorwoche (damals nahm die Risikofreude dem Franken das Bid)."
+    "score": 2,
+    "grund": "Die erhöhte Börsen-Angst gibt dem Franken als sicherem Hafen Auftrieb; heute entscheidet die Schweizer Notenbank (Halten 0% erwartet)."
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Der kanadische kurze Zins zog diese Woche am zweitstärksten an (nach dem US-Zins) und der Jobbericht war stark – eigene Loonie-Stärke. ABER das Öl fiel um fast 6% auf Wochensicht, was die Geschichte spürbar abschwächt. Daher nur noch leicht positiv."
+    "score": 0,
+    "grund": "Das gefallene Öl (Brent −5,5% Woche) ist der Hauptgegenwind; die Notenbank hielt wie erwartet bei 2,50% – kein klares eigenes Signal."
    },
    "AUD": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Die Notenbank hielt wie erwartet (einstimmig, Ton eher straff) – kein Kurstreiber. Dem gegenüber steht der Risk-off-Gegenwind der nervösen Börsen; die extreme Short-Wette (größte je gemessene) wirkt als Squeeze-Polster. Netto neutral."
+    "grund": "Die Notenbank hielt wie erwartet (einstimmig, straffer Ton) – kein Auslöser; die nervöse Börse bremst, die extreme Short-Wette (Squeeze) polstert."
    },
    "NZD": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Wie beim Aussie fällt der Risiko-Rückenwind mit der nervöseren Börsenstimmung weg; die extreme Short-Wette (erhöht) polstert über die Squeeze-Gefahr. Netto neutral."
+    "grund": "Wie beim Aussie fehlt mit der nervöseren Börse der Risiko-Rückenwind; die erhöhte Short-Wette (Squeeze) stützt gegen."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
     "score": -1,
-    "treiber": "Fester Dollar gegen den Euro, aber die abgekühlte Euro-Inflation und die extreme Short-Wette (Squeeze) polstern – bewusst klein."
+    "treiber": "Die Fed erhöhte mit straffem Ausblick, das stützt den Dollar – aber die abgekühlte Euro-Inflation und die erhöhte Short-Wette (Squeeze-Gefahr) polstern; bewusst klein, heute entscheidet die US-Inflation."
    },
    {
     "paar": "GBP/USD",
     "score": -2,
-    "treiber": "Fester Dollar mit frischem kurzfristigem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte."
+    "treiber": "Fester Dollar nach der straffen Fed gegen ein Pfund ohne eigene Geschichte (britisches Wachstum erst Freitag)."
    },
    {
     "paar": "USD/JPY",
-    "score": 1,
-    "treiber": "Dollar-Stärke gegen den schwachen Yen – bewusst klein: Die zurückkehrende Börsen-Angst gibt dem Yen Hafen-Bid, die Interventionsdrohung deckelt nach oben."
+    "score": 0,
+    "treiber": "Bewusst neutral: Dem festen Dollar stehen der Hafen-Bid des Yen aus der Börsen-Angst, die Interventionsdrohung nahe 160 und der zuletzt am stärksten gestiegene japanische Kurzzins gegenüber – löst sich vom Dollar-Block."
    },
    {
     "paar": "AUD/USD",
     "score": -1,
-    "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, Risk-off bremst, die extreme Short-Wette (Squeeze) polstert."
+    "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, die nervöse Börsenstimmung bremst, die extreme Short-Wette (Squeeze) polstert."
    },
    {
     "paar": "USD/CAD",
-    "score": 1,
-    "treiber": "Leicht pro-Dollar: Das gefallene Öl schwächt die Loonie-Geschichte, auch wenn der kanadische Kurzzins weiter kräftig stieg."
+    "score": 2,
+    "treiber": "Pro-Dollar: Das gefallene Öl (Brent −5,5% Woche) schwächt die Loonie-Geschichte, die Notenbank hielt, der feste Dollar kommt dazu."
    },
    {
     "paar": "USD/CHF",
     "score": 0,
-    "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst, Gold-Anstieg) gegenüber – löst sich vom Dollar-Block."
+    "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst) gegenüber – heute entscheidet zudem die Schweizer Notenbank; löst sich vom Dollar-Block."
    },
    {
     "paar": "NZD/USD",
     "score": -2,
-    "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fällt weg, der extreme Short-Squeeze bremst."
+    "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fehlt mit der nervösen Börse, die erhöhte Short-Wette bremst den Rückgang."
    }
   ],
   "wochenausblick": {
@@ -4293,25 +4293,24 @@ window.MAKRO_DATA = {
    "Klumpen bewusst aufgelockert: USD/CAD neutral (eigener starker Loonie-Zins + Jobbericht-Beat lösen es vom Dollar-Block), USD/JPY nur klein positiv (Interventions-Deckel + überfüllte Yen-Long), die Extrem-Short-Wetten auf Euro/Aussie/Kiwi bremsen die Dollar-Stärke – keine 7-fach identische Dollar-Wette, auch wenn der (vormittags erfasste) Zins-Overlay dollar-lastig tiltet."
   ],
   "tagesnews": {
-   "stand": "2026-12-09",
-   "wochentag": "Mittwoch",
-   "tenor": "Heute Abend entscheidet die US-Notenbank: Die Zinserhöhung gilt als fast sicher – entscheidend ist der Ausblick auf 2027. Bis dahin warten die Märkte, die Börsen-Angst bleibt erhöht.",
+   "stand": "2026-12-10",
+   "wochentag": "Donnerstag",
+   "tenor": "Die US-Notenbank erhöhte gestern wie erwartet, signalisierte aber überraschend zwei weitere Erhöhungen für 2027 – heute 14:30 zeigt die US-Inflation, ob der Dollar diesen straffen Kurs hält.",
    "heute": [
-    "🎯 Höhepunkt heute 20:00 Uhr: Die US-Notenbank entscheidet. Eine Zinserhöhung auf 4,00–4,25% ist zu rund 95% eingepreist – es zählt der Ausblick auf 2027 und der Ton. Nach dem schwachen Jobbericht vom Freitag wäre ein vorsichtigerer Ton dollar-dämpfend, ein entschlossener dollar-stützend.",
-    "🇨🇦 Kanadas Notenbank entscheidet heute 15:45 Uhr – erwartet wird ein Halten bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagiert vor allem auf den Ton.",
-    "🇨🇳 Chinas Verbraucherpreise für November kamen heute früh (erwartet nur rund +0,6% zum Vorjahr = weiter sehr niedrige Inflation) – ein Nebenschauplatz neben der Fed.",
-    "📊 Marktlage vor der Fed: Die Börsen-Angst hat sich vom Wochenstart-Sprung leicht beruhigt (Angst-Kennzahl von rund 23 auf knapp 22), bleibt aber hoch. Der Dollar liegt flach knapp unter seinem 21-Monats-Hoch (Index 104,8); der kurze US-Zins zog diese Woche von allen Währungen am stärksten an (Zinserhöhung eingepreist), der lange US-Zins gab leicht nach."
+    "🎯 Heute 14:30 (Wien): US-Inflation November = das Tagesereignis. Erwartet: Kern-Teuerung +0,2% im Monat (Jahresrate springt durch einen Basiseffekt auf rund 2,9%), Schlagzeile rund 3,8% (billiges Benzin drückt). Weil die Zahl NACH der Zinsentscheidung kommt, ist ihre Wirkung gedämpft – nur ein heißer Kern (0,3%) würde eine weitere Erhöhung im Januar wahrscheinlicher machen und den Dollar stützen.",
+    "🇨🇭 Heute 09:30 (Wien): Schweizer Notenbank – erwartet wird ein Halten bei 0% (einige wetten nach zuletzt höherer Inflation auf eine Erhöhung). Mit der nervösen Börsenstimmung hat der Franken als sicherer Hafen ohnehin Rückenwind.",
+    "📊 Marktlage: Die Zinserhöhung ist verdaut, der Dollar hält sich flach knapp unter 105 – kein Rücksprung auf sein 21-Monats-Hoch, weil der Notenbank-Chef den straffen Ausblick mündlich entschärfte. Die Börsen-Angst bleibt erhöht (Angst-Kennzahl rund 22), der lange US-Zins fiel unter 5%, Bitcoin erholte sich kräftig (rund +18% in der Woche)."
    ],
    "gestern": [
-    "🇦🇺 Australiens Notenbank ließ den Leitzins wie erwartet bei 4,85% (18-Jahres-Hoch) – einstimmig, erste Pause seit August, Ton eher straff. Der Aussie bewegte sich kaum, war eingepreist.",
-    "🇨🇳 Chinas Außenhandelszahlen für November kamen heraus – die Export-Stärke blieb das Thema.",
-    "⚠️ Die Nervosität um Technologie-Aktien (Nvidia, Tesla) hielt an und ließ die Angst-Kennzahl Anfang der Woche auf rund 23 springen. Das gibt sicheren Häfen – Franken und Gold – Auftrieb und nimmt Risiko-Währungen wie Aussie und Kiwi den Rückenwind.",
-    "🥇 Gold hält sich nahe seinem Hoch (rund 3.790 Dollar); Bitcoin erholte sich etwas von seinen Tiefs (rund 47.500 Dollar) nach dem kräftigen Rutsch der Vorwoche.",
-    "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80 (Nähe eines 4-Monats-Tiefs) – nur die Drohung mit einem Eingreifen bremst den Verfall. Die großen Spekulanten bauen ihre überfüllte Yen-Wette weiter ab, was das Rückschlag-Risiko etwas verringert."
+    "🇺🇸 Die US-Notenbank erhöhte einstimmig (12:0) auf 4,00–4,25% – die zweite Erhöhung 2026. ÜBERRASCHUNG: Ihr eigener Zins-Ausblick (\"Dot-Plot\") sprang auf 4,6% für Ende 2027 = zwei weitere Erhöhungen signalisiert (einige Mitglieder sehen sogar drei), trotz des zuletzt schwachen Arbeitsmarkts. Chef Warsh sagte, man entferne eine \"zweite Dosis Lockerung\".",
+    "📉 Markt-Reaktion gedämpft: Dollar und Zinsen sprangen kurz hoch und drehten dann zurück – Warshs Ton in der Pressekonferenz klang weicher als der straffe Ausblick, der lange Zins fiel unter 5%. Der Dollar hält flach bei rund 104,7, kein neues Hoch.",
+    "🇨🇦 Kanadas Notenbank hielt wie erwartet bei 2,50% (nach dem starken Arbeitsmarkt zuletzt) – keine große Bewegung beim kanadischen Dollar.",
+    "🏛️ Politischer Druck: Präsident Trump hatte auf Zinssenkungen gedrängt, das Weiße Haus zeigte sich über die Erhöhung empört. Warsh betonte sein \"sehr gutes Verhältnis\" zum Präsidenten.",
+    "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80; nur die Drohung mit einem Eingreifen bremst den Verfall. Die große Spekulanten-Wette auf einen stärkeren Yen wird weiter abgebaut (etwas weniger Rückschlag-Risiko). Die zurückgekehrte Börsen-Angst gibt ihm zugleich etwas Hafen-Auftrieb."
    ],
    "ausblick": [
-    "🎯 Mittwoch 9.12. um 20:00 Wien: US-Zinsentscheid – die Erhöhung (~95%) ist eingepreist, entscheidend ist der Ausblick auf 2027.",
-    "📅 Donnerstag 10.12.: US-Inflation November (diesmal NACH der Fed → gedämpfte Wirkung). Dazwischen Dienstag Australiens Notenbank + Chinas Außenhandel, Mittwoch auch Kanadas Notenbank + Chinas Inflation."
+    "🎯 Heute 14:30 Wien: US-Inflation November (diesmal NACH der Fed → gedämpfte Wirkung). Heute früh zudem die Schweizer Notenbank (Halten 0% erwartet).",
+    "📅 Freitag 11.12.: britisches Wirtschaftswachstum (Monatswert). Danach die nächste große Runde erst am 17.12. (Europäische Zentralbank + Bank von England)."
    ]
   }
  },
@@ -4703,15 +4702,15 @@ window.MAKRO_DATA = {
  },
  "leitzinsen": {
   "hinweis": "Leitzinsen der G10-Zentralbanken. Wird in Claude-Sessions/Briefings gepflegt. satz = Zahl in % (für Differenz-Berechnung), anzeige = Text, richtung = rauf|runter|halten (Erwartung nächste Sitzung).",
-  "stand": "2026-12-04",
+  "stand": "2026-12-10",
   "zinsen": [
    {
     "code": "AUD",
     "bank": "RBA",
     "satz": 4.85,
     "anzeige": "4,85%",
-    "naechste": "Di 8.12.2026, 04:30 Wien",
-    "erwartung": "Stand 4.12.: Halten bei 4,85% erwartet (höchster Leitzins aller großen Währungen). Nach der zögerlichen Erhöhung Anfang November (knappe 6:3) und dem Jobmarkt-Schock ist eine Pause naheliegend. Der Ton/Ausblick bewegt den Aussie mehr als der Beschluss.",
+    "naechste": "Feb 2027",
+    "erwartung": "Stand 10.12.: Die Reserve Bank Australien hielt am 8.12. einstimmig bei 4,85% (18-Jahres-Hoch), erste Pause seit August, Ton eher straff. War eingepreist, der Aussie bewegte sich kaum.",
     "richtung": "halten"
    },
    {
@@ -4726,10 +4725,10 @@ window.MAKRO_DATA = {
    {
     "code": "USD",
     "bank": "Fed",
-    "satz": 3.875,
-    "anzeige": "3,75–4,00%",
-    "naechste": "Mi 9.12.2026, 20:00 Wien (Erhöhung auf 4,00–4,25% ~95% eingepreist)",
-    "erwartung": "Stand 4.12.: Erhöhung um 0,25 Pp am 9.12. gilt als quasi sicher (~95%). Treiber: starke Konjunktur (ISM Industrie 55,4 / Dienstleistungen 55,8) + Dollar-Ausbruch auf 21-Monats-Hoch. ABER der Jobbericht am 4.12. enttäuschte (−6.000 Stellen, Vormonate −78k revidiert; Quote fiel nur technisch auf 4,0%) → Risiko eines vorsichtigeren Ausblicks für 2027. Entscheidend ist der Ton, nicht der Beschluss.",
+    "satz": 4.125,
+    "anzeige": "4,00–4,25%",
+    "naechste": "Ende Jan 2027",
+    "erwartung": "Stand 10.12.: Die Fed erhöhte am 9.12. einstimmig (12:0) auf 4,00–4,25% (zweite Erhöhung 2026). ÜBERRASCHEND straffer Ausblick: Der Dot-Plot sieht den Zins Ende 2027 bei 4,6% = zwei weitere Erhöhungen signalisiert (einige sogar drei), trotz schwachem Jobmarkt. Chef Warsh entschärfte den Ton aber mündlich, die Marktreaktion blieb gedämpft (langer Zins fiel unter 5%).",
     "richtung": "rauf"
    },
    {
@@ -4755,8 +4754,8 @@ window.MAKRO_DATA = {
     "bank": "BOC",
     "satz": 2.5,
     "anzeige": "2,50%",
-    "naechste": "Mi 9.12.2026, 15:45 Wien",
-    "erwartung": "Stand 4.12.: Halten bei 2,50% erwartet. Der Jobbericht am 4.12. schlug die Erwartung (+23.900, Quote fiel von 6,7% auf 6,4%, erster Zuwachs seit Juli) = kein Druck zu senken; zugleich mahnte die Bank nach der überraschenden Oktober-Erhöhung Vorsicht = kein Druck zu erhöhen. Der kanadische Kurzzins stieg diese Woche am stärksten aller Währungen (+0,27).",
+    "naechste": "Ende Jan 2027",
+    "erwartung": "Stand 10.12.: Die Bank von Kanada hielt am 9.12. wie erwartet bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagierte kaum; das gefallene Öl bleibt der Hauptgegenwind.",
     "richtung": "halten"
    },
    {
@@ -4773,8 +4772,8 @@ window.MAKRO_DATA = {
     "bank": "SNB",
     "satz": 0,
     "anzeige": "0,00%",
-    "naechste": "Dez. 2026",
-    "erwartung": "HALTEN bei 0,00% am 24.9. bestätigt (wie erwartet). Überraschung war der Ton: Die SNB nahm ihre 'erhöhte Bereitschaft', den Franken zu bekämpfen, ZURÜCK (der Franken hat seit Juni ohnehin nachgegeben) und hob ihre Inflationsprognose leicht an (0,7% 2026). Der künstliche Abwärtsdruck auf den Franken fällt damit vorerst weg. Zinserhöhungen weiter frühestens 2028 erwartet",
+    "naechste": "Do 10.12.2026, 09:30 Wien",
+    "erwartung": "Stand 10.12.: Entscheid heute 09:30 Wien. Erwartet wird ein Halten bei 0% (einige wetten nach zuletzt höherer Inflation auf eine Erhöhung). Der Ton zur Franken-Stärke ist das Interessante.",
     "richtung": "halten"
    }
   ]
@@ -5238,7 +5237,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -7,
    "score": -8,
    "cotExtrem": "erhoeht",
-   "treiber": "Fester Dollar gegen den Euro, aber die abgekühlte Euro-Inflation und die extreme Short-Wette (Squeeze) polstern – bewusst klein.",
+   "treiber": "Die Fed erhöhte mit straffem Ausblick, das stützt den Dollar – aber die abgekühlte Euro-Inflation und die erhöhte Short-Wette (Squeeze-Gefahr) polstern; bewusst klein, heute entscheidet die US-Inflation.",
    "istCross": false
   },
   {
@@ -5249,18 +5248,18 @@ window.MAKRO_DATA = {
    "tiltGesamt": -8,
    "score": -10,
    "cotExtrem": null,
-   "treiber": "Fester Dollar mit frischem kurzfristigem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte.",
+   "treiber": "Fester Dollar nach der straffen Fed gegen ein Pfund ohne eigene Geschichte (britisches Wachstum erst Freitag).",
    "istCross": false
   },
   {
    "paar": "USD/JPY",
-   "baseScore": 1,
+   "baseScore": 0,
    "tiltCot": -4,
    "tiltZins": 0,
    "tiltGesamt": -4,
-   "score": -3,
+   "score": -4,
    "cotExtrem": null,
-   "treiber": "Dollar-Stärke gegen den schwachen Yen – bewusst klein: Die zurückkehrende Börsen-Angst gibt dem Yen Hafen-Bid, die Interventionsdrohung deckelt nach oben.",
+   "treiber": "Bewusst neutral: Dem festen Dollar stehen der Hafen-Bid des Yen aus der Börsen-Angst, die Interventionsdrohung nahe 160 und der zuletzt am stärksten gestiegene japanische Kurzzins gegenüber – löst sich vom Dollar-Block.",
    "istCross": false
   },
   {
@@ -5271,18 +5270,18 @@ window.MAKRO_DATA = {
    "tiltGesamt": -6,
    "score": -7,
    "cotExtrem": "extrem",
-   "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, Risk-off bremst, die extreme Short-Wette (Squeeze) polstert.",
+   "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, die nervöse Börsenstimmung bremst, die extreme Short-Wette (Squeeze) polstert.",
    "istCross": false
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 1,
+   "baseScore": 2,
    "tiltCot": 4,
    "tiltZins": 5,
    "tiltGesamt": 9,
-   "score": 10,
+   "score": 11,
    "cotExtrem": null,
-   "treiber": "Leicht pro-Dollar: Das gefallene Öl schwächt die Loonie-Geschichte, auch wenn der kanadische Kurzzins weiter kräftig stieg.",
+   "treiber": "Pro-Dollar: Das gefallene Öl (Brent −5,5% Woche) schwächt die Loonie-Geschichte, die Notenbank hielt, der feste Dollar kommt dazu.",
    "istCross": false
   },
   {
@@ -5293,7 +5292,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 4,
    "score": 4,
    "cotExtrem": null,
-   "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst, Gold-Anstieg) gegenüber – löst sich vom Dollar-Block.",
+   "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst) gegenüber – heute entscheidet zudem die Schweizer Notenbank; löst sich vom Dollar-Block.",
    "istCross": false
   },
   {
@@ -5304,7 +5303,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -7,
    "score": -9,
    "cotExtrem": "erhoeht",
-   "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fällt weg, der extreme Short-Squeeze bremst.",
+   "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fehlt mit der nervösen Börse, die erhöhte Short-Wette bremst den Rückgang.",
    "istCross": false
   },
   {
@@ -5353,17 +5352,17 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-09T18:38:25.798Z",
+  "stand": "2026-12-10T06:13:52.028Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
-  "gewertet": 44,
-  "nichtWertbar": 55,
-  "treffer": 20,
-  "quote": 45,
+  "gewertet": 46,
+  "nichtWertbar": 53,
+  "treffer": 21,
+  "quote": 46,
   "zinsentscheide": {
-   "treffer": 11,
-   "gesamt": 11,
-   "quote": 100
+   "treffer": 12,
+   "gesamt": 13,
+   "quote": 92
   },
   "datenPrognosen": {
    "treffer": 9,
@@ -5384,9 +5383,9 @@ window.MAKRO_DATA = {
    "pWert": 0.815
   },
   "exakt": {
-   "treffer": 7,
-   "gesamt": 23,
-   "quote": 30
+   "treffer": 8,
+   "gesamt": 25,
+   "quote": 32
   },
   "textdeutung": {
    "treffer": 13,
@@ -5394,24 +5393,6 @@ window.MAKRO_DATA = {
    "quote": 62
   },
   "letzte": [
-   {
-    "event": "EZB-Zinsentscheid (Oktober)",
-    "datum": "2026-10-29",
-    "richtung": "wie_erwartet",
-    "tatsaechlich": "wie_erwartet",
-    "konsens": "2.65%",
-    "ist": "2.65%",
-    "treffer": true
-   },
-   {
-    "event": "US-Arbeitsmarktbericht Oktober — Beschäftigung außerhalb der Landwirtschaft (NFP)",
-    "datum": "2026-11-06",
-    "richtung": "niedriger",
-    "tatsaechlich": "hoeher",
-    "konsens": "65K",
-    "ist": "165K",
-    "treffer": false
-   },
    {
     "event": "US-Verbraucherpreise CPI Oktober — Kernrate im Monat (ohne Energie/Lebensmittel)",
     "datum": "2026-11-10",
@@ -5465,6 +5446,24 @@ window.MAKRO_DATA = {
     "konsens": "92K",
     "ist": "-6K",
     "treffer": true
+   },
+   {
+    "event": "US-Zinsentscheid (Fed)",
+    "datum": "2026-12-09",
+    "richtung": "wie_erwartet",
+    "tatsaechlich": "wie_erwartet",
+    "konsens": "4.25%",
+    "ist": "4.25%",
+    "treffer": true
+   },
+   {
+    "event": "Kanada-Zinsentscheid (BoC)",
+    "datum": "2026-12-09",
+    "richtung": "wie_erwartet",
+    "tatsaechlich": "niedriger",
+    "konsens": "2.75%",
+    "ist": "2.5%",
+    "treffer": false
    }
   ]
  },
@@ -5829,16 +5828,16 @@ window.MAKRO_DATA = {
   "USD": {
    "ueber": 22,
    "unter": 25,
-   "gleich": 25,
-   "gesamt": 72,
+   "gleich": 26,
+   "gesamt": 73,
    "score": -3
   },
   "CAD": {
    "ueber": 6,
-   "unter": 15,
+   "unter": 16,
    "gleich": 13,
-   "gesamt": 34,
-   "score": -9
+   "gesamt": 35,
+   "score": -10
   },
   "EUR": {
    "ueber": 0,
@@ -6475,6 +6474,26 @@ window.MAKRO_DATA = {
  },
  "historie": [
   {
+   "datum": "2026-12-09T14:00:00-05:00",
+   "land": "USD",
+   "titel": "Federal Funds Rate",
+   "impact": "High",
+   "prognose": "4.25%",
+   "vorher": "4.00%",
+   "actual": "4.25%",
+   "notiz": null
+  },
+  {
+   "datum": "2026-12-09T09:45:00-05:00",
+   "land": "CAD",
+   "titel": "Overnight Rate",
+   "impact": "High",
+   "prognose": "2.75%",
+   "vorher": "2.50%",
+   "actual": "2.5%",
+   "notiz": null
+  },
+  {
    "datum": "2026-12-07T22:30:00-05:00",
    "land": "AUD",
    "titel": "Cash Rate",
@@ -7053,26 +7072,6 @@ window.MAKRO_DATA = {
    "vorher": "4.1%",
    "actual": "4.2%",
    "notiz": "auto:TV unemployment (2026-10-02)"
-  },
-  {
-   "datum": "2026-09-30T08:30:00-04:00",
-   "land": "USD",
-   "titel": "Core PCE Price Index m/m",
-   "impact": "High",
-   "prognose": "0.3%",
-   "vorher": "0.2%",
-   "actual": "0.2",
-   "notiz": null
-  },
-  {
-   "datum": "2026-09-30T08:30:00-04:00",
-   "land": "USD",
-   "titel": "Final GDP q/q",
-   "impact": "High",
-   "prognose": "1.5%",
-   "vorher": "1.5%",
-   "actual": "1.5%",
-   "notiz": "auto:FRED A191RL1Q225SBEA (Ref 2026-04-01)"
   }
  ],
  "anzahlGespeichert": 2729

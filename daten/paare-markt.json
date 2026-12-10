@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T18:38:25.787Z",
+  "stand": "2026-12-10T06:13:52.008Z",
   "ausBriefing": "2026-12-04",
   "overlayAktiv": true,
   "paare": [
@@ -11,7 +11,7 @@
       "tiltGesamt": -7,
       "score": -8,
       "cotExtrem": "erhoeht",
-      "treiber": "Fester Dollar gegen den Euro, aber die abgekühlte Euro-Inflation und die extreme Short-Wette (Squeeze) polstern – bewusst klein.",
+      "treiber": "Die Fed erhöhte mit straffem Ausblick, das stützt den Dollar – aber die abgekühlte Euro-Inflation und die erhöhte Short-Wette (Squeeze-Gefahr) polstern; bewusst klein, heute entscheidet die US-Inflation.",
       "istCross": false
     },
     {
@@ -22,18 +22,18 @@
       "tiltGesamt": -8,
       "score": -10,
       "cotExtrem": null,
-      "treiber": "Fester Dollar mit frischem kurzfristigem Zins-Rückenwind gegen ein Pfund ohne eigene Geschichte.",
+      "treiber": "Fester Dollar nach der straffen Fed gegen ein Pfund ohne eigene Geschichte (britisches Wachstum erst Freitag).",
       "istCross": false
     },
     {
       "paar": "USD/JPY",
-      "baseScore": 1,
+      "baseScore": 0,
       "tiltCot": -4,
       "tiltZins": 0,
       "tiltGesamt": -4,
-      "score": -3,
+      "score": -4,
       "cotExtrem": null,
-      "treiber": "Dollar-Stärke gegen den schwachen Yen – bewusst klein: Die zurückkehrende Börsen-Angst gibt dem Yen Hafen-Bid, die Interventionsdrohung deckelt nach oben.",
+      "treiber": "Bewusst neutral: Dem festen Dollar stehen der Hafen-Bid des Yen aus der Börsen-Angst, die Interventionsdrohung nahe 160 und der zuletzt am stärksten gestiegene japanische Kurzzins gegenüber – löst sich vom Dollar-Block.",
       "istCross": false
     },
     {
@@ -44,18 +44,18 @@
       "tiltGesamt": -6,
       "score": -7,
       "cotExtrem": "extrem",
-      "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, Risk-off bremst, die extreme Short-Wette (Squeeze) polstert.",
+      "treiber": "Fester Dollar gegen den Aussie; die Notenbank-Pause war eingepreist, die nervöse Börsenstimmung bremst, die extreme Short-Wette (Squeeze) polstert.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 1,
+      "baseScore": 2,
       "tiltCot": 4,
       "tiltZins": 5,
       "tiltGesamt": 9,
-      "score": 10,
+      "score": 11,
       "cotExtrem": null,
-      "treiber": "Leicht pro-Dollar: Das gefallene Öl schwächt die Loonie-Geschichte, auch wenn der kanadische Kurzzins weiter kräftig stieg.",
+      "treiber": "Pro-Dollar: Das gefallene Öl (Brent −5,5% Woche) schwächt die Loonie-Geschichte, die Notenbank hielt, der feste Dollar kommt dazu.",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 4,
       "score": 4,
       "cotExtrem": null,
-      "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst, Gold-Anstieg) gegenüber – löst sich vom Dollar-Block.",
+      "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst) gegenüber – heute entscheidet zudem die Schweizer Notenbank; löst sich vom Dollar-Block.",
       "istCross": false
     },
     {
@@ -77,7 +77,7 @@
       "tiltGesamt": -7,
       "score": -9,
       "cotExtrem": "erhoeht",
-      "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fällt weg, der extreme Short-Squeeze bremst.",
+      "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fehlt mit der nervösen Börse, die erhöhte Short-Wette bremst den Rückgang.",
       "istCross": false
     },
     {

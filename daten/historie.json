@@ -26718,7 +26718,7 @@
       "impact": "High",
       "prognose": "2.75%",
       "vorher": "2.50%",
-      "actual": null,
+      "actual": "2.5%",
       "notiz": null
     },
     "2026-12-09T10:00:00-05:00|USD|Existing Home Sales": {
@@ -26778,7 +26778,7 @@
       "impact": "High",
       "prognose": "4.25%",
       "vorher": "4.00%",
-      "actual": null,
+      "actual": "4.25%",
       "notiz": null
     },
     "2026-12-09T14:00:00-05:00|USD|FOMC Economic Projections": {

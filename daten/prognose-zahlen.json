@@ -1,15 +1,15 @@
 {
-  "stand": "2026-12-09T18:38:25.798Z",
+  "stand": "2026-12-10T06:13:52.028Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
-  "gewertet": 44,
-  "nichtWertbar": 55,
-  "treffer": 20,
-  "quote": 45,
+  "gewertet": 46,
+  "nichtWertbar": 53,
+  "treffer": 21,
+  "quote": 46,
   "zinsentscheide": {
-    "treffer": 11,
-    "gesamt": 11,
-    "quote": 100
+    "treffer": 12,
+    "gesamt": 13,
+    "quote": 92
   },
   "datenPrognosen": {
     "treffer": 9,
@@ -30,9 +30,9 @@
     "pWert": 0.815
   },
   "exakt": {
-    "treffer": 7,
-    "gesamt": 23,
-    "quote": 30
+    "treffer": 8,
+    "gesamt": 25,
+    "quote": 32
   },
   "textdeutung": {
     "treffer": 13,
@@ -40,24 +40,6 @@
     "quote": 62
   },
   "letzte": [
-    {
-      "event": "EZB-Zinsentscheid (Oktober)",
-      "datum": "2026-10-29",
-      "richtung": "wie_erwartet",
-      "tatsaechlich": "wie_erwartet",
-      "konsens": "2.65%",
-      "ist": "2.65%",
-      "treffer": true
-    },
-    {
-      "event": "US-Arbeitsmarktbericht Oktober — Beschäftigung außerhalb der Landwirtschaft (NFP)",
-      "datum": "2026-11-06",
-      "richtung": "niedriger",
-      "tatsaechlich": "hoeher",
-      "konsens": "65K",
-      "ist": "165K",
-      "treffer": false
-    },
     {
       "event": "US-Verbraucherpreise CPI Oktober — Kernrate im Monat (ohne Energie/Lebensmittel)",
       "datum": "2026-11-10",
@@ -111,6 +93,24 @@
       "konsens": "92K",
       "ist": "-6K",
       "treffer": true
+    },
+    {
+      "event": "US-Zinsentscheid (Fed)",
+      "datum": "2026-12-09",
+      "richtung": "wie_erwartet",
+      "tatsaechlich": "wie_erwartet",
+      "konsens": "4.25%",
+      "ist": "4.25%",
+      "treffer": true
+    },
+    {
+      "event": "Kanada-Zinsentscheid (BoC)",
+      "datum": "2026-12-09",
+      "richtung": "wie_erwartet",
+      "tatsaechlich": "niedriger",
+      "konsens": "2.75%",
+      "ist": "2.5%",
+      "treffer": false
     }
   ]
 }

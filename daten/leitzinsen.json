@@ -1,14 +1,14 @@
 {
   "hinweis": "Leitzinsen der G10-Zentralbanken. Wird in Claude-Sessions/Briefings gepflegt. satz = Zahl in % (für Differenz-Berechnung), anzeige = Text, richtung = rauf|runter|halten (Erwartung nächste Sitzung).",
-  "stand": "2026-12-04",
+  "stand": "2026-12-10",
   "zinsen": [
     {
       "code": "AUD",
       "bank": "RBA",
       "satz": 4.85,
       "anzeige": "4,85%",
-      "naechste": "Di 8.12.2026, 04:30 Wien",
-      "erwartung": "Stand 4.12.: Halten bei 4,85% erwartet (höchster Leitzins aller großen Währungen). Nach der zögerlichen Erhöhung Anfang November (knappe 6:3) und dem Jobmarkt-Schock ist eine Pause naheliegend. Der Ton/Ausblick bewegt den Aussie mehr als der Beschluss.",
+      "naechste": "Feb 2027",
+      "erwartung": "Stand 10.12.: Die Reserve Bank Australien hielt am 8.12. einstimmig bei 4,85% (18-Jahres-Hoch), erste Pause seit August, Ton eher straff. War eingepreist, der Aussie bewegte sich kaum.",
       "richtung": "halten"
     },
     {
@@ -23,10 +23,10 @@
     {
       "code": "USD",
       "bank": "Fed",
-      "satz": 3.875,
-      "anzeige": "3,75–4,00%",
-      "naechste": "Mi 9.12.2026, 20:00 Wien (Erhöhung auf 4,00–4,25% ~95% eingepreist)",
-      "erwartung": "Stand 4.12.: Erhöhung um 0,25 Pp am 9.12. gilt als quasi sicher (~95%). Treiber: starke Konjunktur (ISM Industrie 55,4 / Dienstleistungen 55,8) + Dollar-Ausbruch auf 21-Monats-Hoch. ABER der Jobbericht am 4.12. enttäuschte (−6.000 Stellen, Vormonate −78k revidiert; Quote fiel nur technisch auf 4,0%) → Risiko eines vorsichtigeren Ausblicks für 2027. Entscheidend ist der Ton, nicht der Beschluss.",
+      "satz": 4.125,
+      "anzeige": "4,00–4,25%",
+      "naechste": "Ende Jan 2027",
+      "erwartung": "Stand 10.12.: Die Fed erhöhte am 9.12. einstimmig (12:0) auf 4,00–4,25% (zweite Erhöhung 2026). ÜBERRASCHEND straffer Ausblick: Der Dot-Plot sieht den Zins Ende 2027 bei 4,6% = zwei weitere Erhöhungen signalisiert (einige sogar drei), trotz schwachem Jobmarkt. Chef Warsh entschärfte den Ton aber mündlich, die Marktreaktion blieb gedämpft (langer Zins fiel unter 5%).",
       "richtung": "rauf"
     },
     {
@@ -52,8 +52,8 @@
       "bank": "BOC",
       "satz": 2.5,
       "anzeige": "2,50%",
-      "naechste": "Mi 9.12.2026, 15:45 Wien",
-      "erwartung": "Stand 4.12.: Halten bei 2,50% erwartet. Der Jobbericht am 4.12. schlug die Erwartung (+23.900, Quote fiel von 6,7% auf 6,4%, erster Zuwachs seit Juli) = kein Druck zu senken; zugleich mahnte die Bank nach der überraschenden Oktober-Erhöhung Vorsicht = kein Druck zu erhöhen. Der kanadische Kurzzins stieg diese Woche am stärksten aller Währungen (+0,27).",
+      "naechste": "Ende Jan 2027",
+      "erwartung": "Stand 10.12.: Die Bank von Kanada hielt am 9.12. wie erwartet bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagierte kaum; das gefallene Öl bleibt der Hauptgegenwind.",
       "richtung": "halten"
     },
     {
@@ -70,8 +70,8 @@
       "bank": "SNB",
       "satz": 0,
       "anzeige": "0,00%",
-      "naechste": "Dez. 2026",
-      "erwartung": "HALTEN bei 0,00% am 24.9. bestätigt (wie erwartet). Überraschung war der Ton: Die SNB nahm ihre 'erhöhte Bereitschaft', den Franken zu bekämpfen, ZURÜCK (der Franken hat seit Juni ohnehin nachgegeben) und hob ihre Inflationsprognose leicht an (0,7% 2026). Der künstliche Abwärtsdruck auf den Franken fällt damit vorerst weg. Zinserhöhungen weiter frühestens 2028 erwartet",
+      "naechste": "Do 10.12.2026, 09:30 Wien",
+      "erwartung": "Stand 10.12.: Entscheid heute 09:30 Wien. Erwartet wird ein Halten bei 0% (einige wetten nach zuletzt höherer Inflation auf eine Erhöhung). Der Ton zur Franken-Stärke ist das Interessante.",
       "richtung": "halten"
     }
   ]

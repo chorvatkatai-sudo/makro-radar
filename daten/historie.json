@@ -27320,6 +27320,16 @@
       "vorher": "-100B",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-10T16:30:00-05:00|AUD|Mid-Year Economic and Fiscal Outlook": {
+      "datum": "2026-12-10T16:30:00-05:00",
+      "land": "AUD",
+      "titel": "Mid-Year Economic and Fiscal Outlook",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

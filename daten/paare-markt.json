@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-10T20:30:13.438Z",
+  "stand": "2026-12-10T23:54:46.362Z",
   "ausBriefing": "2026-12-04",
   "overlayAktiv": true,
   "paare": [
@@ -7,9 +7,9 @@
       "paar": "EUR/USD",
       "baseScore": -1,
       "tiltCot": -2,
-      "tiltZins": -4,
-      "tiltGesamt": -6,
-      "score": -7,
+      "tiltZins": -3,
+      "tiltGesamt": -5,
+      "score": -6,
       "cotExtrem": "erhoeht",
       "treiber": "Die Fed erhöhte mit straffem Ausblick, das stützt den Dollar – aber die abgekühlte Euro-Inflation und die erhöhte Short-Wette (Squeeze-Gefahr) polstern; bewusst klein, heute entscheidet die US-Inflation.",
       "istCross": false
@@ -18,9 +18,9 @@
       "paar": "GBP/USD",
       "baseScore": -2,
       "tiltCot": -3,
-      "tiltZins": -3,
-      "tiltGesamt": -6,
-      "score": -8,
+      "tiltZins": -2,
+      "tiltGesamt": -5,
+      "score": -7,
       "cotExtrem": null,
       "treiber": "Fester Dollar nach der straffen Fed gegen ein Pfund ohne eigene Geschichte (britisches Wachstum erst Freitag).",
       "istCross": false
@@ -51,9 +51,9 @@
       "paar": "USD/CAD",
       "baseScore": 2,
       "tiltCot": 4,
-      "tiltZins": 6,
-      "tiltGesamt": 10,
-      "score": 12,
+      "tiltZins": 5,
+      "tiltGesamt": 9,
+      "score": 11,
       "cotExtrem": null,
       "treiber": "Pro-Dollar: Das gefallene Öl (Brent −5,5% Woche) schwächt die Loonie-Geschichte, die Notenbank hielt, der feste Dollar kommt dazu.",
       "istCross": false
@@ -73,9 +73,9 @@
       "paar": "NZD/USD",
       "baseScore": -2,
       "tiltCot": -5,
-      "tiltZins": -2,
-      "tiltGesamt": -7,
-      "score": -9,
+      "tiltZins": 0,
+      "tiltGesamt": -5,
+      "score": -7,
       "cotExtrem": "erhoeht",
       "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fehlt mit der nervösen Börse, die erhöhte Short-Wette bremst den Rückgang.",
       "istCross": false

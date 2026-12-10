@@ -1,21 +1,21 @@
 {
-  "stand": "2026-12-10T20:30:13.446Z",
+  "stand": "2026-12-10T23:54:46.371Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
-  "gewertet": 46,
-  "nichtWertbar": 53,
-  "treffer": 21,
-  "quote": 46,
+  "gewertet": 47,
+  "nichtWertbar": 52,
+  "treffer": 22,
+  "quote": 47,
   "zinsentscheide": {
     "treffer": 12,
     "gesamt": 13,
     "quote": 92
   },
   "datenPrognosen": {
-    "treffer": 9,
-    "gesamt": 33,
-    "quote": 27,
-    "pWert": 0.014
+    "treffer": 10,
+    "gesamt": 34,
+    "quote": 29,
+    "pWert": 0.024
   },
   "richtungBeiAbweichung": {
     "treffer": 8,
@@ -30,9 +30,9 @@
     "pWert": 0.815
   },
   "exakt": {
-    "treffer": 8,
-    "gesamt": 25,
-    "quote": 32
+    "treffer": 9,
+    "gesamt": 26,
+    "quote": 35
   },
   "textdeutung": {
     "treffer": 13,
@@ -40,15 +40,6 @@
     "quote": 62
   },
   "letzte": [
-    {
-      "event": "US-Verbraucherpreise CPI Oktober — Kernrate im Monat (ohne Energie/Lebensmittel)",
-      "datum": "2026-11-10",
-      "richtung": "wie_erwartet",
-      "tatsaechlich": "hoeher",
-      "konsens": "0.2%",
-      "ist": "0.3%",
-      "treffer": false
-    },
     {
       "event": "US-Erzeugerpreise PPI Oktober (im Monat)",
       "datum": "2026-11-13",
@@ -101,6 +92,15 @@
       "tatsaechlich": "wie_erwartet",
       "konsens": "4.25%",
       "ist": "4.25%",
+      "treffer": true
+    },
+    {
+      "event": "US-Inflation November (Kern, im Monat)",
+      "datum": "2026-12-10",
+      "richtung": "wie_erwartet",
+      "tatsaechlich": "wie_erwartet",
+      "konsens": "3.7%",
+      "ist": "3.7%",
       "treffer": true
     },
     {

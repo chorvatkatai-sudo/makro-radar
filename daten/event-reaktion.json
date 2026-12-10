@@ -1,23 +1,23 @@
 {
-  "stand": "2026-12-10T06:14:35.535Z",
+  "stand": "2026-12-10T20:30:14.994Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
-    "faelle": 53,
-    "treffer": 29,
-    "quote": 55,
-    "schnittGerichtet": 0.049,
-    "schnittBetrag": 0.303,
-    "pWert": 0.583,
+    "faelle": 54,
+    "treffer": 30,
+    "quote": 56,
+    "schnittGerichtet": 0.057,
+    "schnittBetrag": 0.306,
+    "pWert": 0.497,
     "belastbar": false
   },
   "gesamtRoh": {
-    "faelle": 101,
-    "treffer": 56,
-    "quote": 55,
-    "schnittGerichtet": 0.054,
-    "schnittBetrag": 0.329,
-    "pWert": 0.32,
+    "faelle": 102,
+    "treffer": 57,
+    "quote": 56,
+    "schnittGerichtet": 0.058,
+    "schnittBetrag": 0.33,
+    "pWert": 0.276,
     "belastbar": false
   },
   "jeWaehrung": {
@@ -31,13 +31,13 @@
       "belastbar": false
     },
     "CAD": {
-      "faelle": 11,
-      "treffer": 9,
-      "quote": 82,
-      "schnittGerichtet": 0.172,
-      "schnittBetrag": 0.221,
-      "pWert": 0.065,
-      "belastbar": false
+      "faelle": 12,
+      "treffer": 10,
+      "quote": 83,
+      "schnittGerichtet": 0.198,
+      "schnittBetrag": 0.242,
+      "pWert": 0.039,
+      "belastbar": true
     },
     "AUD": {
       "faelle": 10,
@@ -94,6 +94,15 @@
       "schnittBetrag": 0.299,
       "pWert": 0.227,
       "belastbar": false
+    },
+    "Zinsentscheid": {
+      "faelle": 4,
+      "treffer": 2,
+      "quote": 50,
+      "schnittGerichtet": 0.063,
+      "schnittBetrag": 0.552,
+      "pWert": 1,
+      "belastbar": false
     }
   },
   "jeWaehrungRoh": {
@@ -107,13 +116,13 @@
       "belastbar": false
     },
     "CAD": {
-      "faelle": 19,
-      "treffer": 14,
-      "quote": 74,
-      "schnittGerichtet": 0.143,
-      "schnittBetrag": 0.217,
-      "pWert": 0.064,
-      "belastbar": false
+      "faelle": 20,
+      "treffer": 15,
+      "quote": 75,
+      "schnittGerichtet": 0.16,
+      "schnittBetrag": 0.23,
+      "pWert": 0.041,
+      "belastbar": true
     },
     "AUD": {
       "faelle": 22,
@@ -144,15 +153,6 @@
     }
   },
   "letzte": [
-    {
-      "datum": "2026-11-03",
-      "land": "NZD",
-      "titel": "Unemployment Rate",
-      "ueberraschung": "hoeher",
-      "erwartet": "schwächer",
-      "bewegung": 0.222,
-      "wieErwartet": false
-    },
     {
       "datum": "2026-11-06",
       "land": "CAD",
@@ -232,6 +232,15 @@
       "ueberraschung": "hoeher",
       "erwartet": "stärker",
       "bewegung": 0.365,
+      "wieErwartet": true
+    },
+    {
+      "datum": "2026-12-09",
+      "land": "CAD",
+      "titel": "Overnight Rate",
+      "ueberraschung": "niedriger",
+      "erwartet": "schwächer",
+      "bewegung": -0.48,
       "wieErwartet": true
     }
   ]

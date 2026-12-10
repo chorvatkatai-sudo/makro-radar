@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-10T06:14:35.536Z",
+ "erstellt": "2026-12-10T20:30:14.995Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -678,24 +678,6 @@ window.MAKRO_DATA = {
    "actual": null
   },
   {
-   "title": "M2 Money Supply y/y",
-   "country": "CNY",
-   "date": "2026-12-10T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "actual": null
-  },
-  {
-   "title": "New Loans",
-   "country": "CNY",
-   "date": "2026-12-10T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "220B",
-   "previous": "-100B",
-   "actual": null
-  },
-  {
    "title": "Eurogroup Meetings",
    "country": "EUR",
    "date": "2026-12-10T05:15:00-05:00",
@@ -738,7 +720,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "3.7%",
    "previous": "3.7%",
-   "actual": null
+   "actual": "3.7%"
   },
   {
    "title": "Unemployment Claims",
@@ -770,7 +752,7 @@ window.MAKRO_DATA = {
   {
    "title": "Federal Budget Balance",
    "country": "USD",
-   "date": "2026-12-10T14:00:00-05:00",
+   "date": "2026-12-10T13:58:00-05:00",
    "impact": "Low",
    "forecast": "-264.7B",
    "previous": "-404.1B",
@@ -864,6 +846,24 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "-0.2%",
    "previous": "1.2%",
+   "actual": null
+  },
+  {
+   "title": "M2 Money Supply y/y",
+   "country": "CNY",
+   "date": "2026-12-11T04:03:00-05:00",
+   "impact": "Low",
+   "forecast": "7.1%",
+   "previous": "7.1%",
+   "actual": null
+  },
+  {
+   "title": "New Loans",
+   "country": "CNY",
+   "date": "2026-12-11T04:03:00-05:00",
+   "impact": "Low",
+   "forecast": "220B",
+   "previous": "-100B",
    "actual": null
   },
   {
@@ -2894,7 +2894,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Core Inflation Rate MoM Final",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.7%",
    "previous": "0.3%",
    "actual": null,
    "quelle": "tradingview"
@@ -2914,7 +2914,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Core Inflation Rate YoY Final",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.4%",
    "previous": "2.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -2924,7 +2924,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Inflation Rate MoM Final",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.6%",
    "previous": "0.5%",
    "actual": null,
    "quelle": "tradingview"
@@ -2934,7 +2934,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Inflation Rate YoY Final",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "3.7%",
    "previous": "4%",
    "actual": null,
    "quelle": "tradingview"
@@ -2954,7 +2954,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "HICP ex Food & Energy YoY Final",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.1%",
    "previous": "2.2%",
    "actual": null,
    "quelle": "tradingview"
@@ -2984,7 +2984,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Interest Rate",
    "impact": "High",
-   "forecast": "",
+   "forecast": "4%",
    "previous": "4%",
    "actual": null,
    "quelle": "tradingview"
@@ -3265,7 +3265,7 @@ window.MAKRO_DATA = {
    "title": "USDA Beef Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "7.8",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3275,7 +3275,7 @@ window.MAKRO_DATA = {
    "title": "USDA Beef Gross Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "15.7",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3285,7 +3285,7 @@ window.MAKRO_DATA = {
    "title": "USDA Corn Net Export Sales Next Year",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3295,7 +3295,7 @@ window.MAKRO_DATA = {
    "title": "USDA Corn Net Export Sales Total",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "950.8",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3305,7 +3305,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Meal Net Export Sales Next Year",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3315,7 +3315,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Meal Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "74.3",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3325,7 +3325,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Meal Net Export Sales Total",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "74.3",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3335,7 +3335,7 @@ window.MAKRO_DATA = {
    "title": "USDA Corn Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "950.8",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3345,7 +3345,7 @@ window.MAKRO_DATA = {
    "title": "USDA Corn Gross Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "967.1",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3355,7 +3355,7 @@ window.MAKRO_DATA = {
    "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3365,7 +3365,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Oil Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "1.9",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3375,7 +3375,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Oil Net Export Sales Total",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "1.9",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3385,7 +3385,7 @@ window.MAKRO_DATA = {
    "title": "USDA Pork Net Export Sales",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "35.5",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3395,7 +3395,7 @@ window.MAKRO_DATA = {
    "title": "USDA Pork Gross Export Sales",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "39.4",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3405,7 +3405,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Net Export Sales Next Year",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.6",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3415,7 +3415,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "2268.9",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3425,7 +3425,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Gross Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "2324.4",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3435,7 +3435,7 @@ window.MAKRO_DATA = {
    "title": "USDA Soybean Net Export Sales Total",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "2269.5",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3445,7 +3445,7 @@ window.MAKRO_DATA = {
    "title": "USDA Upland Cotton Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "526.3",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3455,7 +3455,7 @@ window.MAKRO_DATA = {
    "title": "USDA Upland Cotton Gross Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "535",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3465,7 +3465,7 @@ window.MAKRO_DATA = {
    "title": "USDA Wheat Net Export Sales Next Year",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "12.6",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3475,7 +3475,7 @@ window.MAKRO_DATA = {
    "title": "USDA Wheat Net Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "399.9",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3485,7 +3485,7 @@ window.MAKRO_DATA = {
    "title": "USDA Wheat Gross Export Sales",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "412.2",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3495,7 +3495,7 @@ window.MAKRO_DATA = {
    "title": "USDA Wheat Net Export Sales Total",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "412.5",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3505,7 +3505,7 @@ window.MAKRO_DATA = {
    "title": "Jobless Claims 4-week Average",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "191.75",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3515,7 +3515,7 @@ window.MAKRO_DATA = {
    "title": "Initial Jobless Claims",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "193",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3525,7 +3525,7 @@ window.MAKRO_DATA = {
    "title": "Continuing Jobless Claims",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "1661",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3585,7 +3585,7 @@ window.MAKRO_DATA = {
    "title": "EIA Natural Gas Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-23 cf",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3655,7 +3655,7 @@ window.MAKRO_DATA = {
    "title": "30-Year Mortgage Rate",
    "impact": "Low",
    "forecast": "",
-   "previous": "7.21%",
+   "previous": "7.23%",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -4779,15 +4779,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-10T06:14:34.518Z",
+  "stand": "2026-12-10T20:30:10.763Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 104.64,
+    "wert": 105.73,
     "tagProzent": 0,
-    "wocheProzent": -0.25,
+    "wocheProzent": 0.79,
     "renditeDelta": false,
     "verlauf": [
      102.91,
@@ -4810,20 +4810,19 @@ window.MAKRO_DATA = {
      104.64,
      104.74,
      104.65,
-     104.64,
-     104.64
+     105.73,
+     105.73
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 20.73,
+    "wert": 25.88,
     "tagProzent": 0,
-    "wocheProzent": 12.3,
+    "wocheProzent": 19.43,
     "renditeDelta": false,
     "verlauf": [
-     17.49,
      18.7,
      19.3,
      22.91,
@@ -4844,16 +4843,17 @@ window.MAKRO_DATA = {
      23.26,
      21.83,
      20.73,
-     20.73
+     25.88,
+     25.88
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 82.08,
+    "wert": 81.73,
     "tagProzent": 0,
-    "wocheProzent": -1.29,
+    "wocheProzent": -1.71,
     "renditeDelta": false,
     "verlauf": [
      86.53,
@@ -4876,17 +4876,17 @@ window.MAKRO_DATA = {
      81.59,
      82.29,
      82.01,
-     82.08,
-     82.08
+     81.73,
+     81.73
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 87.98,
+    "wert": 89.98,
     "tagProzent": 0,
-    "wocheProzent": -3.98,
+    "wocheProzent": -1.8,
     "renditeDelta": false,
     "verlauf": [
      92.76,
@@ -4909,17 +4909,17 @@ window.MAKRO_DATA = {
      89.89,
      90.75,
      89.7,
-     87.98,
-     87.98
+     89.98,
+     89.98
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3803.2,
+    "wert": 3721.9,
     "tagProzent": 0,
-    "wocheProzent": 0.53,
+    "wocheProzent": -1.62,
     "renditeDelta": false,
     "verlauf": [
      4000.5,
@@ -4942,8 +4942,8 @@ window.MAKRO_DATA = {
      3784.8,
      3797.1,
      3801.8,
-     3803.2,
-     3803.2
+     3721.9,
+     3721.9
     ]
    },
    "US02Y": {
@@ -4963,12 +4963,11 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.937,
+    "wert": 4.929,
     "tagProzent": 0,
-    "wocheProzent": -0.14,
+    "wocheProzent": -0.09,
     "renditeDelta": true,
     "verlauf": [
-     4.983,
      4.998,
      5.103,
      5.154,
@@ -4989,19 +4988,19 @@ window.MAKRO_DATA = {
      5.004,
      5.004,
      4.937,
-     4.937
+     4.929,
+     4.929
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.312,
+    "wert": 5.303,
     "tagProzent": 0,
-    "wocheProzent": -0.11,
+    "wocheProzent": -0.07,
     "renditeDelta": true,
     "verlauf": [
-     5.35,
      5.356,
      5.433,
      5.481,
@@ -5022,19 +5021,19 @@ window.MAKRO_DATA = {
      5.366,
      5.367,
      5.312,
-     5.312
+     5.303,
+     5.303
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48659.39,
+    "wert": 47427,
     "tagProzent": 0,
-    "wocheProzent": 13.11,
+    "wocheProzent": 2.19,
     "renditeDelta": false,
     "verlauf": [
-     61901.82,
      58798.98,
      60094.09,
      61161.91,
@@ -5054,8 +5053,9 @@ window.MAKRO_DATA = {
      46408.95,
      47403.43,
      47297.52,
-     48659.39,
-     48659.39
+     50420.13,
+     47427,
+     47427
     ]
    },
    "FEDFUT": {
@@ -5093,7 +5093,7 @@ window.MAKRO_DATA = {
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
   },
-  "kurve2s10s": 0.09,
+  "kurve2s10s": 0.08,
   "cot": {
    "stand": "2026-12-01",
    "waehrungen": {
@@ -5187,36 +5187,36 @@ window.MAKRO_DATA = {
    "stand": "2026-12-10",
    "werte": {
     "USD": {
-     "wert": 4.784,
-     "wocheDelta": 0.047
+     "wert": 4.778,
+     "wocheDelta": 0.041
     },
     "EUR": {
-     "wert": 3.047,
-     "wocheDelta": -0.037
+     "wert": 3.029,
+     "wocheDelta": -0.055
     },
     "GBP": {
-     "wert": 4.846,
-     "wocheDelta": -0.026
+     "wert": 4.848,
+     "wocheDelta": -0.024
     },
     "JPY": {
-     "wert": 1.822,
-     "wocheDelta": 0.037
+     "wert": 1.823,
+     "wocheDelta": 0.038
     },
     "AUD": {
-     "wert": 4.683,
-     "wocheDelta": -0.032
+     "wert": 4.67,
+     "wocheDelta": -0.045
     },
     "CAD": {
-     "wert": 3.239,
-     "wocheDelta": -0.067
+     "wert": 3.209,
+     "wocheDelta": -0.097
     },
     "CHF": {
-     "wert": 0.323,
-     "wocheDelta": -0.011
+     "wert": 0.265,
+     "wocheDelta": -0.069
     },
     "NZD": {
-     "wert": 3.89,
-     "wocheDelta": 0.01
+     "wert": 3.883,
+     "wocheDelta": 0.003
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -5233,9 +5233,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/USD",
    "baseScore": -1,
    "tiltCot": -2,
-   "tiltZins": -3,
-   "tiltGesamt": -5,
-   "score": -6,
+   "tiltZins": -4,
+   "tiltGesamt": -6,
+   "score": -7,
    "cotExtrem": "erhoeht",
    "treiber": "Die Fed erhöhte mit straffem Ausblick, das stützt den Dollar – aber die abgekühlte Euro-Inflation und die erhöhte Short-Wette (Squeeze-Gefahr) polstern; bewusst klein, heute entscheidet die US-Inflation.",
    "istCross": false
@@ -5277,9 +5277,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 2,
    "tiltCot": 4,
-   "tiltZins": 5,
-   "tiltGesamt": 9,
-   "score": 11,
+   "tiltZins": 6,
+   "tiltGesamt": 10,
+   "score": 12,
    "cotExtrem": null,
    "treiber": "Pro-Dollar: Das gefallene Öl (Brent −5,5% Woche) schwächt die Loonie-Geschichte, die Notenbank hielt, der feste Dollar kommt dazu.",
    "istCross": false
@@ -5288,9 +5288,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 0,
    "tiltCot": 1,
-   "tiltZins": 2,
-   "tiltGesamt": 3,
-   "score": 3,
+   "tiltZins": 4,
+   "tiltGesamt": 5,
+   "score": 5,
    "cotExtrem": null,
    "treiber": "Bewusst neutral: Dem festen Dollar steht der zurückgekehrte Hafen-Bid des Frankens (Börsen-Angst) gegenüber – heute entscheidet zudem die Schweizer Notenbank; löst sich vom Dollar-Block.",
    "istCross": false
@@ -5299,9 +5299,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -2,
    "tiltCot": -5,
-   "tiltZins": -1,
-   "tiltGesamt": -6,
-   "score": -8,
+   "tiltZins": -2,
+   "tiltGesamt": -7,
+   "score": -9,
    "cotExtrem": "erhoeht",
    "treiber": "Fester Dollar gegen den Kiwi; der Risiko-Rückenwind fehlt mit der nervösen Börse, die erhöhte Short-Wette bremst den Rückgang.",
    "istCross": false
@@ -5310,9 +5310,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/GBP",
    "baseScore": 1,
    "tiltCot": 0,
-   "tiltZins": 0,
-   "tiltGesamt": 0,
-   "score": 1,
+   "tiltZins": -1,
+   "tiltGesamt": -1,
+   "score": 0,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -5321,9 +5321,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 1,
    "tiltCot": -5,
-   "tiltZins": -3,
-   "tiltGesamt": -8,
-   "score": -7,
+   "tiltZins": -4,
+   "tiltGesamt": -9,
+   "score": -8,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -5352,7 +5352,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-10T06:14:34.926Z",
+  "stand": "2026-12-10T20:30:13.446Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 99,
   "gewertet": 46,
@@ -5468,25 +5468,25 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-10T06:14:35.535Z",
+  "stand": "2026-12-10T20:30:14.994Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
-   "faelle": 53,
-   "treffer": 29,
-   "quote": 55,
-   "schnittGerichtet": 0.049,
-   "schnittBetrag": 0.303,
-   "pWert": 0.583,
+   "faelle": 54,
+   "treffer": 30,
+   "quote": 56,
+   "schnittGerichtet": 0.057,
+   "schnittBetrag": 0.306,
+   "pWert": 0.497,
    "belastbar": false
   },
   "gesamtRoh": {
-   "faelle": 101,
-   "treffer": 56,
-   "quote": 55,
-   "schnittGerichtet": 0.054,
-   "schnittBetrag": 0.329,
-   "pWert": 0.32,
+   "faelle": 102,
+   "treffer": 57,
+   "quote": 56,
+   "schnittGerichtet": 0.058,
+   "schnittBetrag": 0.33,
+   "pWert": 0.276,
    "belastbar": false
   },
   "jeWaehrung": {
@@ -5500,13 +5500,13 @@ window.MAKRO_DATA = {
     "belastbar": false
    },
    "CAD": {
-    "faelle": 11,
-    "treffer": 9,
-    "quote": 82,
-    "schnittGerichtet": 0.172,
-    "schnittBetrag": 0.221,
-    "pWert": 0.065,
-    "belastbar": false
+    "faelle": 12,
+    "treffer": 10,
+    "quote": 83,
+    "schnittGerichtet": 0.198,
+    "schnittBetrag": 0.242,
+    "pWert": 0.039,
+    "belastbar": true
    },
    "AUD": {
     "faelle": 10,
@@ -5563,6 +5563,15 @@ window.MAKRO_DATA = {
     "schnittBetrag": 0.299,
     "pWert": 0.227,
     "belastbar": false
+   },
+   "Zinsentscheid": {
+    "faelle": 4,
+    "treffer": 2,
+    "quote": 50,
+    "schnittGerichtet": 0.063,
+    "schnittBetrag": 0.552,
+    "pWert": 1,
+    "belastbar": false
    }
   },
   "jeWaehrungRoh": {
@@ -5576,13 +5585,13 @@ window.MAKRO_DATA = {
     "belastbar": false
    },
    "CAD": {
-    "faelle": 19,
-    "treffer": 14,
-    "quote": 74,
-    "schnittGerichtet": 0.143,
-    "schnittBetrag": 0.217,
-    "pWert": 0.064,
-    "belastbar": false
+    "faelle": 20,
+    "treffer": 15,
+    "quote": 75,
+    "schnittGerichtet": 0.16,
+    "schnittBetrag": 0.23,
+    "pWert": 0.041,
+    "belastbar": true
    },
    "AUD": {
     "faelle": 22,
@@ -5613,15 +5622,6 @@ window.MAKRO_DATA = {
    }
   },
   "letzte": [
-   {
-    "datum": "2026-11-03",
-    "land": "NZD",
-    "titel": "Unemployment Rate",
-    "ueberraschung": "hoeher",
-    "erwartet": "schwächer",
-    "bewegung": 0.222,
-    "wieErwartet": false
-   },
    {
     "datum": "2026-11-06",
     "land": "CAD",
@@ -5702,18 +5702,75 @@ window.MAKRO_DATA = {
     "erwartet": "stärker",
     "bewegung": 0.365,
     "wieErwartet": true
+   },
+   {
+    "datum": "2026-12-09",
+    "land": "CAD",
+    "titel": "Overnight Rate",
+    "ueberraschung": "niedriger",
+    "erwartet": "schwächer",
+    "bewegung": -0.48,
+    "wieErwartet": true
    }
   ]
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-10T06:14:34.913Z",
+  "stand": "2026-12-10T20:30:13.436Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "The US continues to bleed on the fiscal side as 2027 fiscal deficit numbers rolll in",
+    "link": "https://investinglive.com/news/the-us-continues-to-bleed-on-the-fiscal-side-as-2027-fiscal-deficit-numbers-rolll-in/",
+    "datum": "2026-12-10T19:06:47.000Z"
+   },
+   {
+    "quelle": "Fed",
+    "titel": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+    "datum": "2026-12-10T16:45:00.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "US initial jobless claims shows 193K vs 191K expected. Jobs market is solid.",
+    "link": "https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/",
+    "datum": "2026-12-10T13:31:00.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "US November core CPI +0.2% vs +0.2% expected",
+    "link": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
+    "datum": "2026-12-10T13:30:13.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
+    "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/",
+    "datum": "2026-12-10T13:04:36.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "What are the main events for today?",
+    "link": "https://investinglive.com/news/what-are-the-main-events-for-today-104/",
+    "datum": "2026-12-10T07:39:47.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Germany inflation eases further in November but core prices prove sticky",
+    "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
+    "datum": "2026-12-10T07:02:10.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "SNB to round off the central bank bonanza as markets struggle to find their footing",
+    "link": "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/",
+    "datum": "2026-12-10T06:38:46.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive Asia-Pacific market news: AI funding strains build",
@@ -5757,48 +5814,6 @@ window.MAKRO_DATA = {
     "datum": "2026-12-09T19:00:00.000Z"
    },
    {
-    "quelle": "ForexLive",
-    "titel": "US Wholesale inventories 1.0% vs 0.9% estimate. Sales 1.1% vs 2.4% estimate",
-    "link": "https://investinglive.com/news/us-wholesale-inventories-1-0-vs-0-9-estimate-sales-1-1-vs-2-4-estimate/",
-    "datum": "2026-12-09T15:00:20.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US November existing home sales 3.49m vs 3.65m expected",
-    "link": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
-    "datum": "2026-12-09T15:00:10.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
-    "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-holds-steady-tech-jitters-linger-as-fed-looms/",
-    "datum": "2026-12-09T12:51:01.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "What are the main events for today?",
-    "link": "https://investinglive.com/news/what-are-the-main-events-for-today-103/",
-    "datum": "2026-12-09T07:43:02.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Germany's trade surplus takes a hit as exports stumble in October",
-    "link": "https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/",
-    "datum": "2026-12-09T07:02:24.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
-    "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
-    "datum": "2026-12-09T04:34:21.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-    "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
-    "datum": "2026-12-09T02:37:16.000Z"
-   },
-   {
     "quelle": "Fed",
     "titel": "Federal Reserve Board announces approval of application by First Bancorp",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -5815,12 +5830,6 @@ window.MAKRO_DATA = {
     "titel": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "datum": "2026-11-25T20:00:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "datum": "2026-11-25T20:00:00.000Z"
    }
   ]
  },
@@ -5828,8 +5837,8 @@ window.MAKRO_DATA = {
   "USD": {
    "ueber": 22,
    "unter": 25,
-   "gleich": 26,
-   "gesamt": 73,
+   "gleich": 27,
+   "gesamt": 74,
    "score": -3
   },
   "CAD": {
@@ -6474,6 +6483,16 @@ window.MAKRO_DATA = {
  },
  "historie": [
   {
+   "datum": "2026-12-10T08:30:00-05:00",
+   "land": "USD",
+   "titel": "CPI y/y",
+   "impact": "High",
+   "prognose": "3.7%",
+   "vorher": "3.7%",
+   "actual": "3.7%",
+   "notiz": "auto:TV cpiYoY (2026-12-10)"
+  },
+  {
    "datum": "2026-12-09T14:00:00-05:00",
    "land": "USD",
    "titel": "Federal Funds Rate",
@@ -7062,17 +7081,7 @@ window.MAKRO_DATA = {
    "vorher": "162K",
    "actual": "29K",
    "notiz": null
-  },
-  {
-   "datum": "2026-10-02T08:30:00-04:00",
-   "land": "USD",
-   "titel": "Unemployment Rate",
-   "impact": "High",
-   "prognose": "4.1%",
-   "vorher": "4.1%",
-   "actual": "4.2%",
-   "notiz": "auto:TV unemployment (2026-10-02)"
   }
  ],
- "anzahlGespeichert": 2729
+ "anzahlGespeichert": 2732
 };

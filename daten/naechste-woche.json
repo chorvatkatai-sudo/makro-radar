@@ -1944,7 +1944,7 @@
     "country": "EUR",
     "title": "Core Inflation Rate MoM Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-0.7%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -1964,7 +1964,7 @@
     "country": "EUR",
     "title": "Core Inflation Rate YoY Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "2.4%",
     "previous": "2.6%",
     "actual": null,
     "quelle": "tradingview"
@@ -1974,7 +1974,7 @@
     "country": "EUR",
     "title": "Inflation Rate MoM Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-0.6%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -1984,7 +1984,7 @@
     "country": "EUR",
     "title": "Inflation Rate YoY Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "3.7%",
     "previous": "4%",
     "actual": null,
     "quelle": "tradingview"
@@ -2004,7 +2004,7 @@
     "country": "EUR",
     "title": "HICP ex Food & Energy YoY Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "2.1%",
     "previous": "2.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -2034,7 +2034,7 @@
     "country": "GBP",
     "title": "Interest Rate",
     "impact": "High",
-    "forecast": "",
+    "forecast": "4%",
     "previous": "4%",
     "actual": null,
     "quelle": "tradingview"
@@ -2315,7 +2315,7 @@
     "title": "USDA Beef Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "7.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2325,7 +2325,7 @@
     "title": "USDA Beef Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "15.7",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2335,7 +2335,7 @@
     "title": "USDA Corn Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2345,7 +2345,7 @@
     "title": "USDA Corn Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "950.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2355,7 +2355,7 @@
     "title": "USDA Soybean Meal Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2365,7 +2365,7 @@
     "title": "USDA Soybean Meal Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "74.3",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2375,7 +2375,7 @@
     "title": "USDA Soybean Meal Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "74.3",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2385,7 +2385,7 @@
     "title": "USDA Corn Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "950.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2395,7 +2395,7 @@
     "title": "USDA Corn Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "967.1",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2405,7 +2405,7 @@
     "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2415,7 +2415,7 @@
     "title": "USDA Soybean Oil Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2425,7 +2425,7 @@
     "title": "USDA Soybean Oil Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2435,7 +2435,7 @@
     "title": "USDA Pork Net Export Sales",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "35.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2445,7 +2445,7 @@
     "title": "USDA Pork Gross Export Sales",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "39.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2455,7 +2455,7 @@
     "title": "USDA Soybean Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2465,7 +2465,7 @@
     "title": "USDA Soybean Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2268.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2475,7 +2475,7 @@
     "title": "USDA Soybean Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2324.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2485,7 +2485,7 @@
     "title": "USDA Soybean Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2269.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2495,7 +2495,7 @@
     "title": "USDA Upland Cotton Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "526.3",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2505,7 +2505,7 @@
     "title": "USDA Upland Cotton Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "535",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2515,7 +2515,7 @@
     "title": "USDA Wheat Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "12.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2525,7 +2525,7 @@
     "title": "USDA Wheat Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "399.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2535,7 +2535,7 @@
     "title": "USDA Wheat Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "412.2",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2545,7 +2545,7 @@
     "title": "USDA Wheat Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "412.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2555,7 +2555,7 @@
     "title": "Jobless Claims 4-week Average",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "191.75",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2565,7 +2565,7 @@
     "title": "Initial Jobless Claims",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "193",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2575,7 +2575,7 @@
     "title": "Continuing Jobless Claims",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1661",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2635,7 +2635,7 @@
     "title": "EIA Natural Gas Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-23 cf",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -2705,7 +2705,7 @@
     "title": "30-Year Mortgage Rate",
     "impact": "Low",
     "forecast": "",
-    "previous": "7.21%",
+    "previous": "7.23%",
     "actual": null,
     "quelle": "tradingview"
   },

@@ -26958,8 +26958,8 @@
       "impact": "High",
       "prognose": "3.7%",
       "vorher": "3.7%",
-      "actual": null,
-      "notiz": null
+      "actual": "3.7%",
+      "notiz": "auto:TV cpiYoY (2026-12-10)"
     },
     "2026-12-10T08:30:00-05:00|USD|Unemployment Claims": {
       "datum": "2026-12-10T08:30:00-05:00",
@@ -27288,6 +27288,36 @@
       "impact": "Medium",
       "prognose": "",
       "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-10T13:58:00-05:00|USD|Federal Budget Balance": {
+      "datum": "2026-12-10T13:58:00-05:00",
+      "land": "USD",
+      "titel": "Federal Budget Balance",
+      "impact": "Low",
+      "prognose": "-264.7B",
+      "vorher": "-404.1B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-11T04:03:00-05:00|CNY|M2 Money Supply y/y": {
+      "datum": "2026-12-11T04:03:00-05:00",
+      "land": "CNY",
+      "titel": "M2 Money Supply y/y",
+      "impact": "Low",
+      "prognose": "7.1%",
+      "vorher": "7.1%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-11T04:03:00-05:00|CNY|New Loans": {
+      "datum": "2026-12-11T04:03:00-05:00",
+      "land": "CNY",
+      "titel": "New Loans",
+      "impact": "Low",
+      "prognose": "220B",
+      "vorher": "-100B",
       "actual": null,
       "notiz": null
     }

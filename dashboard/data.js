@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-11T14:13:04.901Z",
+ "erstellt": "2026-12-11T14:17:11.969Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -849,24 +849,6 @@ window.MAKRO_DATA = {
    "actual": null
   },
   {
-   "title": "M2 Money Supply y/y",
-   "country": "CNY",
-   "date": "2026-12-11T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "actual": null
-  },
-  {
-   "title": "New Loans",
-   "country": "CNY",
-   "date": "2026-12-11T04:03:00-05:00",
-   "impact": "Low",
-   "forecast": "220B",
-   "previous": "-100B",
-   "actual": null
-  },
-  {
    "title": "Consumer Inflation Expectations",
    "country": "GBP",
    "date": "2026-12-11T04:30:00-05:00",
@@ -1504,7 +1486,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Average Earnings incl. Bonus (3Mo/Yr)",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "3.4%",
    "previous": "3.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -1514,7 +1496,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Average Earnings Excluding Bonus",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "3.4%",
    "previous": "3.5%",
    "actual": null,
    "quelle": "tradingview"
@@ -1534,7 +1516,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Unemployment Rate",
    "impact": "High",
-   "forecast": "",
+   "forecast": "4.6%",
    "previous": "4.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -1604,7 +1586,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Industrial Production MoM",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "-0.3%",
    "previous": "0.2%",
    "actual": null,
    "quelle": "tradingview"
@@ -1614,7 +1596,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "Industrial Production YoY",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-1.6%",
    "previous": "-1.5%",
    "actual": null,
    "quelle": "tradingview"
@@ -2084,7 +2066,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Services Inflation YoY",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "3.8%",
    "previous": "3.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -2104,7 +2086,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Core Inflation Rate MoM",
    "impact": "High",
-   "forecast": "",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "actual": null,
    "quelle": "tradingview"
@@ -2114,7 +2096,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Core Inflation Rate YoY",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "2.9%",
    "previous": "2.8%",
    "actual": null,
    "quelle": "tradingview"
@@ -2124,7 +2106,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Inflation Rate MoM",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "-0.2%",
    "previous": "0.5%",
    "actual": null,
    "quelle": "tradingview"
@@ -2134,7 +2116,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Inflation Rate YoY",
    "impact": "High",
-   "forecast": "3.9%",
+   "forecast": "3.7%",
    "previous": "3.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -2254,7 +2236,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "S&P Global Composite PMI Flash",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "52",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2264,7 +2246,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "S&P Global Manufacturing PMI Flash",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "53",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2274,7 +2256,7 @@ window.MAKRO_DATA = {
    "country": "EUR",
    "title": "S&P Global Services PMI Flash",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "51.5",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2284,7 +2266,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "S&P Global Composite PMI Flash",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "52.6",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2294,7 +2276,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "S&P Global Manufacturing PMI Flash",
    "impact": "High",
-   "forecast": "",
+   "forecast": "53",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2304,7 +2286,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "S&P Global Services PMI Flash",
    "impact": "High",
-   "forecast": "",
+   "forecast": "52.7",
    "previous": "",
    "actual": null,
    "quelle": "tradingview"
@@ -2994,7 +2976,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "BoE MPC Vote Cut",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "0",
    "previous": "0",
    "actual": null,
    "quelle": "tradingview"
@@ -3004,7 +2986,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "BoE MPC Vote Hike",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "6",
    "previous": "9",
    "actual": null,
    "quelle": "tradingview"
@@ -3014,7 +2996,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "BoE MPC Vote Unchanged",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "3",
    "previous": "0",
    "actual": null,
    "quelle": "tradingview"
@@ -3864,7 +3846,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Retail Sales MoM",
    "impact": "High",
-   "forecast": "",
+   "forecast": "-0.3%",
    "previous": "0.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -3874,7 +3856,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Retail Sales YoY",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "2.4%",
    "previous": "2.3%",
    "actual": null,
    "quelle": "tradingview"
@@ -3884,7 +3866,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Retail Sales ex Fuel MoM",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.5%",
    "previous": "0.9%",
    "actual": null,
    "quelle": "tradingview"
@@ -3894,7 +3876,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Retail Sales ex Fuel YoY",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.7%",
    "previous": "2.5%",
    "actual": null,
    "quelle": "tradingview"
@@ -4792,15 +4774,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-11T06:12:55.356Z",
+  "stand": "2026-12-11T14:17:11.058Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 105.62,
+    "wert": 105.29,
     "tagProzent": 0,
-    "wocheProzent": 0.94,
+    "wocheProzent": 0.62,
     "renditeDelta": false,
     "verlauf": [
      103.17,
@@ -4823,20 +4805,19 @@ window.MAKRO_DATA = {
      104.74,
      104.65,
      105.67,
-     105.62,
-     105.62
+     105.29,
+     105.29
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 26.23,
+    "wert": 26.16,
     "tagProzent": 0,
-    "wocheProzent": 21.04,
+    "wocheProzent": 12.47,
     "renditeDelta": false,
     "verlauf": [
-     18.7,
      19.3,
      22.91,
      25.46,
@@ -4857,16 +4838,17 @@ window.MAKRO_DATA = {
      21.83,
      20.73,
      26.23,
-     26.23
+     26.16,
+     26.16
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 79.17,
+    "wert": 77.48,
     "tagProzent": 0,
-    "wocheProzent": -2.97,
+    "wocheProzent": -5.04,
     "renditeDelta": false,
     "verlauf": [
      88.74,
@@ -4889,17 +4871,17 @@ window.MAKRO_DATA = {
      82.29,
      82.01,
      81.91,
-     79.17,
-     79.17
+     77.48,
+     77.48
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 87.21,
+    "wert": 83.4,
     "tagProzent": 0,
-    "wocheProzent": -2.98,
+    "wocheProzent": -7.22,
     "renditeDelta": false,
     "verlauf": [
      95.82,
@@ -4922,17 +4904,17 @@ window.MAKRO_DATA = {
      90.75,
      89.7,
      90.18,
-     87.21,
-     87.21
+     83.4,
+     83.4
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3674.4,
+    "wert": 3740.1,
     "tagProzent": 0,
-    "wocheProzent": -2.92,
+    "wocheProzent": -1.18,
     "renditeDelta": false,
     "verlauf": [
      3885.3,
@@ -4955,8 +4937,8 @@ window.MAKRO_DATA = {
      3797.1,
      3801.8,
      3745.8,
-     3674.4,
-     3674.4
+     3740.1,
+     3740.1
     ]
    },
    "US02Y": {
@@ -4976,12 +4958,11 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.929,
+    "wert": 4.891,
     "tagProzent": 0,
-    "wocheProzent": -0.09,
+    "wocheProzent": -0.11,
     "renditeDelta": true,
     "verlauf": [
-     4.998,
      5.103,
      5.154,
      5.121,
@@ -5002,19 +4983,19 @@ window.MAKRO_DATA = {
      5.004,
      4.937,
      4.929,
-     4.929
+     4.891,
+     4.891
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.303,
+    "wert": 5.286,
     "tagProzent": 0,
-    "wocheProzent": -0.07,
+    "wocheProzent": -0.08,
     "renditeDelta": true,
     "verlauf": [
-     5.356,
      5.433,
      5.481,
      5.467,
@@ -5035,19 +5016,19 @@ window.MAKRO_DATA = {
      5.367,
      5.312,
      5.303,
-     5.303
+     5.286,
+     5.286
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 46485.76,
+    "wert": 46555,
     "tagProzent": 0,
-    "wocheProzent": 0.17,
+    "wocheProzent": -1.79,
     "renditeDelta": false,
     "verlauf": [
-     58798.98,
      60094.09,
      61161.91,
      61210.98,
@@ -5067,8 +5048,9 @@ window.MAKRO_DATA = {
      47403.43,
      47297.52,
      50420.13,
-     46485.76,
-     46485.76
+     46876.63,
+     46555,
+     46555
     ]
    },
    "FEDFUT": {
@@ -5106,7 +5088,7 @@ window.MAKRO_DATA = {
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
   },
-  "kurve2s10s": 0.11,
+  "kurve2s10s": 0.07,
   "cot": {
    "stand": "2026-12-01",
    "waehrungen": {
@@ -5200,32 +5182,32 @@ window.MAKRO_DATA = {
    "stand": "2026-12-11",
    "werte": {
     "USD": {
-     "wert": 4.721,
-     "wocheDelta": -0.13
+     "wert": 4.713,
+     "wocheDelta": -0.138
     },
     "EUR": {
-     "wert": 3.029,
-     "wocheDelta": -0.131
+     "wert": 3.007,
+     "wocheDelta": -0.153
     },
     "GBP": {
-     "wert": 4.848,
-     "wocheDelta": -0.093
+     "wert": 4.74,
+     "wocheDelta": -0.201
     },
     "JPY": {
-     "wert": 1.795,
-     "wocheDelta": -0.031
+     "wert": 1.804,
+     "wocheDelta": -0.022
     },
     "AUD": {
-     "wert": 4.651,
-     "wocheDelta": -0.115
+     "wert": 4.65,
+     "wocheDelta": -0.116
     },
     "CAD": {
-     "wert": 3.193,
-     "wocheDelta": -0.22
+     "wert": 3.131,
+     "wocheDelta": -0.282
     },
     "CHF": {
-     "wert": 0.265,
-     "wocheDelta": -0.101
+     "wert": 0.222,
+     "wocheDelta": -0.144
     },
     "NZD": {
      "wert": 3.868,
@@ -5257,9 +5239,9 @@ window.MAKRO_DATA = {
    "paar": "GBP/USD",
    "baseScore": -3,
    "tiltCot": -3,
-   "tiltZins": 1,
-   "tiltGesamt": -2,
-   "score": -5,
+   "tiltZins": -3,
+   "tiltGesamt": -6,
+   "score": -9,
    "cotExtrem": null,
    "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; die Bank von England hält nächste Woche wohl. Bewusst klein.",
    "istCross": false
@@ -5268,9 +5250,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 1,
    "tiltCot": -4,
-   "tiltZins": -4,
-   "tiltGesamt": -8,
-   "score": -7,
+   "tiltZins": -5,
+   "tiltGesamt": -9,
+   "score": -8,
    "cotExtrem": null,
    "treiber": "Bewusst winzig: Der Dollar ist stark, aber der Yen bekommt in der Angst Hafen-Auftrieb, die Bank von Japan erhöht wohl (1,50%) und die Interventionsdrohung nahe 160,8 deckelt nach oben.",
    "istCross": false
@@ -5290,9 +5272,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 3,
    "tiltCot": 4,
-   "tiltZins": 4,
-   "tiltGesamt": 8,
-   "score": 11,
+   "tiltZins": 6,
+   "tiltGesamt": 10,
+   "score": 13,
    "cotExtrem": null,
    "treiber": "Klarster Dollar-Long der Woche: Der kanadische Kurzzins fiel am stärksten und das Öl gab nach – eigene Loonie-Schwäche löst das Paar vom reinen Dollar-Block.",
    "istCross": false
@@ -5323,9 +5305,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/GBP",
    "baseScore": 0,
    "tiltCot": 0,
-   "tiltZins": -2,
-   "tiltGesamt": -2,
-   "score": -2,
+   "tiltZins": 2,
+   "tiltGesamt": 2,
+   "score": 2,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -5334,9 +5316,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": -1,
    "tiltCot": -5,
-   "tiltZins": -4,
-   "tiltGesamt": -9,
-   "score": -10,
+   "tiltZins": -5,
+   "tiltGesamt": -10,
+   "score": -11,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -5356,16 +5338,16 @@ window.MAKRO_DATA = {
    "paar": "EUR/CHF",
    "baseScore": 0,
    "tiltCot": -1,
-   "tiltZins": -1,
-   "tiltGesamt": -2,
-   "score": -2,
+   "tiltZins": 0,
+   "tiltGesamt": -1,
+   "score": -1,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-11T14:13:04.900Z",
+  "stand": "2026-12-11T14:17:11.496Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 104,
   "gewertet": 47,
@@ -5481,7 +5463,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-11T06:12:56.414Z",
+  "stand": "2026-12-11T14:17:11.968Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -5729,13 +5711,49 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-11T06:12:55.779Z",
+  "stand": "2026-12-11T14:17:11.485Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive European session wrap: US futures fight back as oil prices tumble",
+    "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
+    "datum": "2026-12-11T12:42:18.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
+    "link": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/",
+    "datum": "2026-12-11T09:51:35.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "The market selloff deepens but there's a bit of a twist today",
+    "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/",
+    "datum": "2026-12-11T08:33:23.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "French inflation falls back below 3% in November",
+    "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
+    "datum": "2026-12-11T07:45:43.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "What are the main events for today?",
+    "link": "https://investinglive.com/news/what-are-the-main-events-for-today-105/",
+    "datum": "2026-12-11T07:28:27.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "UK economy loses steam in October as growth falls short of estimates",
+    "link": "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/",
+    "datum": "2026-12-11T07:00:48.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
@@ -5777,42 +5795,6 @@ window.MAKRO_DATA = {
     "titel": "US November core CPI +0.2% vs +0.2% expected",
     "link": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
     "datum": "2026-12-10T13:30:13.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
-    "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/",
-    "datum": "2026-12-10T13:04:36.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "What are the main events for today?",
-    "link": "https://investinglive.com/news/what-are-the-main-events-for-today-104/",
-    "datum": "2026-12-10T07:39:47.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Germany inflation eases further in November but core prices prove sticky",
-    "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
-    "datum": "2026-12-10T07:02:10.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "SNB to round off the central bank bonanza as markets struggle to find their footing",
-    "link": "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/",
-    "datum": "2026-12-10T06:38:46.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive Asia-Pacific market news: AI funding strains build",
-    "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
-    "datum": "2026-12-10T04:31:08.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "AI-driven attacks have hit unemployment systems in at least 17 US states",
-    "link": "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/",
-    "datum": "2026-12-10T01:56:53.000Z"
    },
    {
     "quelle": "Fed",

@@ -1,11 +1,47 @@
 {
-  "stand": "2026-12-11T06:12:55.779Z",
+  "stand": "2026-12-11T14:17:11.485Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European session wrap: US futures fight back as oil prices tumble",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
+      "datum": "2026-12-11T12:42:18.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
+      "link": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/",
+      "datum": "2026-12-11T09:51:35.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "The market selloff deepens but there's a bit of a twist today",
+      "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/",
+      "datum": "2026-12-11T08:33:23.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "French inflation falls back below 3% in November",
+      "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
+      "datum": "2026-12-11T07:45:43.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-105/",
+      "datum": "2026-12-11T07:28:27.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK economy loses steam in October as growth falls short of estimates",
+      "link": "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/",
+      "datum": "2026-12-11T07:00:48.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
@@ -47,42 +83,6 @@
       "titel": "US November core CPI +0.2% vs +0.2% expected",
       "link": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
       "datum": "2026-12-10T13:30:13.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/",
-      "datum": "2026-12-10T13:04:36.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-104/",
-      "datum": "2026-12-10T07:39:47.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Germany inflation eases further in November but core prices prove sticky",
-      "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
-      "datum": "2026-12-10T07:02:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "SNB to round off the central bank bonanza as markets struggle to find their footing",
-      "link": "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/",
-      "datum": "2026-12-10T06:38:46.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: AI funding strains build",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
-      "datum": "2026-12-10T04:31:08.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "AI-driven attacks have hit unemployment systems in at least 17 US states",
-      "link": "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/",
-      "datum": "2026-12-10T01:56:53.000Z"
     },
     {
       "quelle": "Fed",

@@ -554,7 +554,7 @@
     "country": "GBP",
     "title": "Average Earnings incl. Bonus (3Mo/Yr)",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "3.4%",
     "previous": "3.6%",
     "actual": null,
     "quelle": "tradingview"
@@ -564,7 +564,7 @@
     "country": "GBP",
     "title": "Average Earnings Excluding Bonus",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "3.4%",
     "previous": "3.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -584,7 +584,7 @@
     "country": "GBP",
     "title": "Unemployment Rate",
     "impact": "High",
-    "forecast": "",
+    "forecast": "4.6%",
     "previous": "4.6%",
     "actual": null,
     "quelle": "tradingview"
@@ -654,7 +654,7 @@
     "country": "EUR",
     "title": "Industrial Production MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "-0.3%",
     "previous": "0.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -664,7 +664,7 @@
     "country": "EUR",
     "title": "Industrial Production YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-1.6%",
     "previous": "-1.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -1134,7 +1134,7 @@
     "country": "GBP",
     "title": "Services Inflation YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "3.8%",
     "previous": "3.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -1154,7 +1154,7 @@
     "country": "GBP",
     "title": "Core Inflation Rate MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "-0.1%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -1164,7 +1164,7 @@
     "country": "GBP",
     "title": "Core Inflation Rate YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "2.9%",
     "previous": "2.8%",
     "actual": null,
     "quelle": "tradingview"
@@ -1174,7 +1174,7 @@
     "country": "GBP",
     "title": "Inflation Rate MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "-0.2%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -1184,7 +1184,7 @@
     "country": "GBP",
     "title": "Inflation Rate YoY",
     "impact": "High",
-    "forecast": "3.9%",
+    "forecast": "3.7%",
     "previous": "3.6%",
     "actual": null,
     "quelle": "tradingview"
@@ -1304,7 +1304,7 @@
     "country": "EUR",
     "title": "S&P Global Composite PMI Flash",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "52",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1314,7 +1314,7 @@
     "country": "EUR",
     "title": "S&P Global Manufacturing PMI Flash",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "53",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1324,7 +1324,7 @@
     "country": "EUR",
     "title": "S&P Global Services PMI Flash",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "51.5",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1334,7 +1334,7 @@
     "country": "GBP",
     "title": "S&P Global Composite PMI Flash",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "52.6",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1344,7 +1344,7 @@
     "country": "GBP",
     "title": "S&P Global Manufacturing PMI Flash",
     "impact": "High",
-    "forecast": "",
+    "forecast": "53",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -1354,7 +1354,7 @@
     "country": "GBP",
     "title": "S&P Global Services PMI Flash",
     "impact": "High",
-    "forecast": "",
+    "forecast": "52.7",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -2044,7 +2044,7 @@
     "country": "GBP",
     "title": "BoE MPC Vote Cut",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0",
     "previous": "0",
     "actual": null,
     "quelle": "tradingview"
@@ -2054,7 +2054,7 @@
     "country": "GBP",
     "title": "BoE MPC Vote Hike",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "6",
     "previous": "9",
     "actual": null,
     "quelle": "tradingview"
@@ -2064,7 +2064,7 @@
     "country": "GBP",
     "title": "BoE MPC Vote Unchanged",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "3",
     "previous": "0",
     "actual": null,
     "quelle": "tradingview"
@@ -2914,7 +2914,7 @@
     "country": "GBP",
     "title": "Retail Sales MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "-0.3%",
     "previous": "0.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -2924,7 +2924,7 @@
     "country": "GBP",
     "title": "Retail Sales YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "2.4%",
     "previous": "2.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -2934,7 +2934,7 @@
     "country": "GBP",
     "title": "Retail Sales ex Fuel MoM",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-0.5%",
     "previous": "0.9%",
     "actual": null,
     "quelle": "tradingview"
@@ -2944,7 +2944,7 @@
     "country": "GBP",
     "title": "Retail Sales ex Fuel YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "2.7%",
     "previous": "2.5%",
     "actual": null,
     "quelle": "tradingview"

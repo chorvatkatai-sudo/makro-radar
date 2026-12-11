@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-10T23:54:46.360Z",
+  "stand": "2026-12-11T06:12:55.779Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+      "datum": "2026-12-11T04:45:32.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "NZ factories keep growing: PMI eases to 54.1 but new orders and jobs point higher",
@@ -77,12 +83,6 @@
       "titel": "AI-driven attacks have hit unemployment systems in at least 17 US states",
       "link": "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/",
       "datum": "2026-12-10T01:56:53.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
-      "link": "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/",
-      "datum": "2026-12-10T00:12:52.000Z"
     },
     {
       "quelle": "Fed",

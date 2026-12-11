@@ -26878,7 +26878,7 @@
       "impact": "High",
       "prognose": "0.00%",
       "vorher": "0.00%",
-      "actual": null,
+      "actual": "0.00%",
       "notiz": null
     },
     "2026-12-10T04:00:00-05:00|CHF|SNB Press Conference": {
@@ -26928,7 +26928,7 @@
       "impact": "High",
       "prognose": "0.2%",
       "vorher": "0.3%",
-      "actual": null,
+      "actual": "0.2%",
       "notiz": null
     },
     "2026-12-10T08:30:00-05:00|USD|Core CPI y/y": {
@@ -26938,7 +26938,7 @@
       "impact": "High",
       "prognose": "2.9%",
       "vorher": "2.6%",
-      "actual": null,
+      "actual": "2.9%",
       "notiz": null
     },
     "2026-12-10T08:30:00-05:00|USD|CPI m/m": {
@@ -26948,7 +26948,7 @@
       "impact": "High",
       "prognose": "-0.1%",
       "vorher": "0.4%",
-      "actual": null,
+      "actual": "-0.1%",
       "notiz": null
     },
     "2026-12-10T08:30:00-05:00|USD|CPI y/y": {

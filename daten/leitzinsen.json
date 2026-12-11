@@ -1,6 +1,6 @@
 {
   "hinweis": "Leitzinsen der G10-Zentralbanken. Wird in Claude-Sessions/Briefings gepflegt. satz = Zahl in % (für Differenz-Berechnung), anzeige = Text, richtung = rauf|runter|halten (Erwartung nächste Sitzung).",
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "zinsen": [
     {
       "code": "AUD",
@@ -34,18 +34,18 @@
       "bank": "RBNZ",
       "satz": 2.75,
       "anzeige": "2,75%",
-      "naechste": "Dez 2026",
-      "erwartung": "Am Mi 28.10. ÜBERRASCHEND bei 2,75% GEHALTEN (knappe 4:3-Abstimmung) — der Markt hatte zu ~90% eine Erhöhung auf 3,00% erwartet, der Kiwi fiel rund 1,7%. Die Notenbank signalisierte aber, dass eine straffere Politik weiterhin wahrscheinlich sei (mögliche Erhöhung im Dezember). Timing hängt vom Konjunkturbild ab",
-      "richtung": "rauf"
+      "naechste": "Feb 2027",
+      "erwartung": "Stand 11.12.: Die Reserve Bank Neuseeland tagte diese Woche (Di 8.12.); das Ergebnis wurde im Cloud-Feed NICHT erfasst → Stand 2,75% ist unbestätigt (ggf. in nächster lokaler Session nachtragen). Zuvor (28.10.) überraschend bei 2,75% gehalten, mit Signal für mögliche weitere Straffung. In der Risk-off-Woche ein Verlierer, aber durch die extreme Short-Wette (Squeeze) gefedert.",
+      "richtung": "halten"
     },
     {
       "code": "EUR",
       "bank": "EZB",
       "satz": 2.5,
       "anzeige": "2,50%",
-      "naechste": "17.12.2026",
-      "erwartung": "Stand 4.12.: Zinsen bei 2,50% (Einlagensatz) / nächste Sitzung 17.12. Die Euro-Inflation kühlte im November überraschend auf 3,7% ab (erwartet ~3,9%, vor allem Energie-Basiseffekt, Kern 2,4%) – das nimmt der EZB etwas Druck, die Tür zu einer Senkung bleibt aber vorerst zu (Inflation weiter deutlich über Ziel). Lagarde: Inflationsrisiken weiter nach oben geneigt. Größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr.",
-      "richtung": "halten"
+      "naechste": "Do 17.12.2026, 14:15 Wien",
+      "erwartung": "Stand 11.12.: Zinsen bei 2,50% (Einlagensatz) / Entscheid Do 17.12. Der Markt preist jetzt eine Erhöhung um 0,25 Pp auf 2,75% ein (Hauptsatz 2,90%). ABER: Die Euro-Inflation kühlte im November auf 3,7% ab (Kern nur 2,4%) – das ist ein echtes Argument für ein Halten oder eine sehr vorsichtige Erhöhung, der Ton könnte taubenhaft werden. Dazu die Nachfolge (Lagarde geht Feb 2027). Größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr.",
+      "richtung": "rauf"
     },
     {
       "code": "CAD",
@@ -61,8 +61,8 @@
       "bank": "BOJ",
       "satz": 1.25,
       "anzeige": "1,25%",
-      "naechste": "Dez 2026",
-      "erwartung": "Stand 30.10.: Am Fr 30.10. wie erwartet bei 1,25% GEHALTEN (höchster Leitzins seit 1995), mit leicht straffem Ton — die zugrunde liegende Inflation nähere sich dem Ziel, man wolle weiter anheben (nächster möglicher Schritt eher Dezember). Der Yen reagierte kaum. HEIKEL: Die Großspekulanten bauen ihre überfüllte net-LONG-Wette auf Yen weiter aus (z +1,2) = Rückschlag-Risiko, falls sie platzt. Der Carry-Nachteil (hohe US-Zinsen) hält den Yen schwach.",
+      "naechste": "Fr 18.12.2026, ~04:00 Wien",
+      "erwartung": "Stand 11.12.: Zins bei 1,25% (höchster seit 1995) / Entscheid Fr 18.12. Der Markt erwartet eine Erhöhung um 0,25 Pp auf 1,50% – die heiße Japan-Inflation (Kern 2,6% erwartet) stützt den Schritt. Wie im Oktober könnte eine gespaltene Abstimmung oder ein vorsichtiger Ton die Wirkung nehmen. Die überfüllte Spekulanten-Long-Wette auf den Yen wird gerade abgebaut (von z+1,9 auf z+1,36) = Squeeze-Gefahr. Der Carry-Nachteil hält den Yen bislang schwach (~160,8).",
       "richtung": "rauf"
     },
     {
@@ -70,8 +70,8 @@
       "bank": "SNB",
       "satz": 0,
       "anzeige": "0,00%",
-      "naechste": "Do 10.12.2026, 09:30 Wien",
-      "erwartung": "Stand 10.12.: Entscheid heute 09:30 Wien. Erwartet wird ein Halten bei 0% (einige wetten nach zuletzt höherer Inflation auf eine Erhöhung). Der Ton zur Franken-Stärke ist das Interessante.",
+      "naechste": "2027",
+      "erwartung": "Stand 11.12.: Am Do 10.12. wie erwartet bei 0% GEHALTEN (6. Mal in Folge). Die Schweizer Notenbank klang bei der Inflation aber wachsamer (1,4% im November); eine Erhöhung wurde auf 2027 verschoben. Der Franken gab nach der Entscheidung leicht nach.",
       "richtung": "halten"
     }
   ]

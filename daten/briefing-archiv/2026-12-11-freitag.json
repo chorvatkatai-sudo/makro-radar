@@ -1,0 +1,227 @@
+{
+  "datum": "2026-12-11",
+  "typ": "freitag",
+  "titel": "Fed erhöht UND droht mit mehr für 2027 → Börsen-Panik, Dollar flüchtet auf 21-Monats-Hoch; nächste Woche Doppel-Notenbank (EZB + Bank von England Do, Bank von Japan Fr)",
+  "lage": [
+    "Diese Woche war Notenbank-Woche – und sie endete mit einem Knall. Die US-Notenbank erhöhte den Zins wie erwartet auf 4,00–4,25%, kündigte aber überraschend ZWEI weitere Erhöhungen für 2027 an (einige wollen sogar drei).",
+    "Am Tag darauf kam die US-Inflation: die Kernrate +0,2% im Monat (genau wie erwartet), aber mit 2,9% im Jahr weiter zäh über dem 2%-Ziel. Die Schlagzeile fiel auf 3,7% (billiges Benzin drückte).",
+    "Die laue Zahl beruhigte die Börsen NICHT – im Gegenteil: Weil die Notenbank mehr Erhöhungen angedroht hat, bekamen die Aktienmärkte Angst vor „höher für länger“. Sie stürzten rund 3% ab, das Angst-Barometer sprang um gut 20% nach oben.",
+    "In der Panik floh das Geld in den Dollar – er sprang auf ein 21-Monats-Hoch (knapp 105,7). Diesmal war der Dollar der sichere Hafen: Gold fiel MIT (−2,9%), Bitcoin brach weiter ein (rund 46.000$).",
+    "Wichtige Nuance: Über die ganze Woche fielen die US-Kurzzinsen sogar leicht (sie waren vor der Fed-Sitzung zurückgekommen). Die Dollar-Stärke steht also auf Panik-Flucht UND straffer Fed – NICHT auf einem frischen Zinsvorsprung. Das macht sie umkehranfällig, wenn die Angst nachlässt.",
+    "Die anderen Notenbanken hielten alle still: Australien (4,85%), Kanada (2,50%) und die Schweiz (0%) ließen die Zinsen unverändert; die Schweizer klangen bei der Inflation nur etwas wachsamer.",
+    "Verlierer der Woche sind die Risiko-Währungen (Aussie, Kiwi) und vor allem der Kanada-Dollar (sein Kurzzins fiel am stärksten, dazu billiges Öl −3%). Der Yen bekommt durch die Risiko-Angst etwas Hafen-Auftrieb, bleibt aber nahe der Interventionszone (~160,8) schwach."
+  ],
+  "waehrungen": {
+    "USD": {
+      "stimmung": "bullisch",
+      "score": 8,
+      "grund": "Die Fed erhöhte UND signalisierte zwei weitere Erhöhungen für 2027 (straff); in der Börsen-Panik floss das Geld in den Dollar → 21-Monats-Hoch. Gedeckelt, weil fluchtgetrieben und der Wochen-Kurzzins fiel = umkehranfällig."
+    },
+    "EUR": {
+      "stimmung": "neutral",
+      "score": -1,
+      "grund": "Risk-off und der mitgefallene Euro-Kurzzins drücken, aber die EZB erhöht nächste Woche wohl (2,75%) und die Rekord-Short-Wette (Squeeze) polstert – unterm Strich eine Waage."
+    },
+    "GBP": {
+      "stimmung": "neutral",
+      "score": 0,
+      "grund": "Keine eigene Story; das Pfund steht unter der allgemeinen Dollar-Stärke, die Bank von England hält nächste Woche voraussichtlich bei 4,00%."
+    },
+    "JPY": {
+      "stimmung": "neutral",
+      "score": 1,
+      "grund": "Die zurückgekehrte Börsen-Angst gibt dem Yen etwas Hafen-Auftrieb, nächste Woche dürfte die Bank von Japan erhöhen (1,50%) – aber fundamental bleibt er schwach nahe der Interventionszone."
+    },
+    "CHF": {
+      "stimmung": "neutral",
+      "score": -1,
+      "grund": "Risk-off brächte dem Franken eigentlich Hafen-Nachfrage, aber der Dollar gewann das Hafen-Rennen und die Schweizer Notenbank hält bei 0% – der Franken gab nach dem Entscheid leicht nach."
+    },
+    "CAD": {
+      "stimmung": "bärisch",
+      "score": -3,
+      "grund": "Klarster Nicht-Dollar-Verlierer: Der kanadische Kurzzins fiel am stärksten (−0,22 Pp) und das Öl gab rund 3% nach; die Bank von Kanada hielt bei 2,50%."
+    },
+    "AUD": {
+      "stimmung": "neutral",
+      "score": -2,
+      "grund": "Die Risiko-Panik (Angst-Barometer 26) belastet den Aussie, aber die größte je gemessene Spekulanten-Short-Wette (Squeeze-Gefahr) polstert den Absturz; die Reserve Bank hielt bei 4,85%."
+    },
+    "NZD": {
+      "stimmung": "neutral",
+      "score": -2,
+      "grund": "Wie der Aussie ein Risk-off-Verlierer, aber die extreme Short-Wette (Squeeze) und der am wenigsten gefallene Kurzzins federn ab."
+    }
+  },
+  "paare": [
+    {
+      "paar": "EUR/USD",
+      "score": -3,
+      "treiber": "Starker Hafen-Dollar nach der zähen US-Inflation + Falken-Fed; die kühle Euro-Inflation und die Rekord-Short-Wette (Squeeze) polstern. Bewusst klein."
+    },
+    {
+      "paar": "GBP/USD",
+      "score": -3,
+      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; die Bank von England hält nächste Woche wohl. Bewusst klein."
+    },
+    {
+      "paar": "USD/JPY",
+      "score": 1,
+      "treiber": "Bewusst winzig: Der Dollar ist stark, aber der Yen bekommt in der Angst Hafen-Auftrieb, die Bank von Japan erhöht wohl (1,50%) und die Interventionsdrohung nahe 160,8 deckelt nach oben."
+    },
+    {
+      "paar": "AUD/USD",
+      "score": -2,
+      "treiber": "Risk-off-Verlierer gegen den Hafen-Dollar; die größte je gemessene Short-Wette (Squeeze-Gefahr) bremst den Absturz."
+    },
+    {
+      "paar": "USD/CAD",
+      "score": 3,
+      "treiber": "Klarster Dollar-Long der Woche: Der kanadische Kurzzins fiel am stärksten und das Öl gab nach – eigene Loonie-Schwäche löst das Paar vom reinen Dollar-Block."
+    },
+    {
+      "paar": "USD/CHF",
+      "score": 2,
+      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, der aber selbst Hafen ist – deshalb nur gedämpft bullisch."
+    },
+    {
+      "paar": "NZD/USD",
+      "score": -2,
+      "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) und der am wenigsten gefallene Kurzzins federn ab."
+    }
+  ],
+  "wochenausblick": {
+    "text": [
+      "Nächste Woche ist WIEDER Doppel-Notenbank-Woche in Europa: Donnerstag 17.12. entscheiden die Europäische Zentralbank UND die Bank von England, Freitag 18.12. folgt die Bank von Japan.",
+      "Der Markt erwartet, dass die EZB um 0,25 Punkte erhöht (Einlagensatz auf 2,75%) – trotz der zuletzt kühleren Inflation (3,7%). Der Ton/Ausblick entscheidet: Eine sehr vorsichtige („taubenhafte“) Erhöhung oder ein überraschendes Halten würde den Euro dämpfen.",
+      "Die Bank von England hält voraussichtlich bei 4,00%. Die Bank von Japan dürfte auf 1,50% erhöhen – das könnte den sehr schwachen Yen stützen (Achtung: viele wetten schon auf einen stärkeren Yen, ein Squeeze ist möglich).",
+      "Dazu die UK-Inflation (Mi, erwartet 3,9%) als Pfund-Test, die US-Erzeugerpreise (Di) und der US-Einzelhandel (Mi) als Konjunktur-Checks, sowie die Kanada-Inflation (Mo).",
+      "Grundstimmung: Solange die Börsen-Angst anhält, bleibt der Dollar als Hafen gefragt. Lässt die Angst nach, ist die Dollar-Rally umkehranfällig – frische Zinsen stützen sie nicht."
+    ],
+    "termine": [
+      {
+        "tag": "Mo 14.12.",
+        "land": "CAD",
+        "titel": "Kanada-Inflation November (14:30 Wien)",
+        "warum": "Zeigt, ob die Bank von Kanada entspannt bleiben kann; zuletzt 3,1% im Jahr."
+      },
+      {
+        "tag": "Di 15.12.",
+        "land": "USD",
+        "titel": "US-Erzeugerpreise (PPI) November (14:30 Wien)",
+        "warum": "Vorstufe der Inflation – Konsens −0,1% im Monat; bestätigt oder dämpft die Fed-Falken."
+      },
+      {
+        "tag": "Mi 16.12.",
+        "land": "GBP",
+        "titel": "UK-Inflation November (08:00 Wien)",
+        "warum": "Pfund-Event; Konsens 3,9% (Energie-Basiseffekt). Heiß = mehr Druck auf die Bank von England."
+      },
+      {
+        "tag": "Mi 16.12.",
+        "land": "USD",
+        "titel": "US-Einzelhandel November (14:30 Wien)",
+        "warum": "Konsum-Check der größten Volkswirtschaft; wichtig nach der Börsen-Panik."
+      },
+      {
+        "tag": "Do 17.12.",
+        "land": "EUR",
+        "titel": "EZB-Zinsentscheid (14:15 Wien) + Pressekonferenz (14:45)",
+        "warum": "Markt erwartet Erhöhung auf 2,75% Einlagensatz; der Ton zum weiteren Pfad bewegt den Euro."
+      },
+      {
+        "tag": "Do 17.12.",
+        "land": "GBP",
+        "titel": "Bank von England — Zinsentscheid (13:00 Wien)",
+        "warum": "Halten bei 4,00% erwartet; der Ausblick für 2027 zählt mehr als der Beschluss."
+      },
+      {
+        "tag": "Do 17.12.",
+        "land": "JPY",
+        "titel": "Japan-Inflation November (00:30 Wien)",
+        "warum": "Kernrate erwartet 2,6% (heiß) – stützt eine Erhöhung der Bank von Japan am Freitag."
+      },
+      {
+        "tag": "Fr 18.12.",
+        "land": "JPY",
+        "titel": "Bank von Japan — Zinsentscheid (~04:00 Wien)",
+        "warum": "Erhöhung auf 1,50% erwartet = Yen-Event; könnte den schwachen Yen stützen (Squeeze-Gefahr)."
+      }
+    ]
+  },
+  "prognosen": [
+    {
+      "event": "Europäische Zentralbank — Zinsentscheid",
+      "termin": "Donnerstag 17.12., 14:15 Wiener Zeit (Pressekonferenz 14:45)",
+      "prognoseMarkt": "Konsens: Erhöhung um 0,25 Pp auf 2,75% Einlagensatz (Hauptsatz 2,90%). Die Erhöhung ist eingepreist; entscheidend ist der Ton zum weiteren Pfad.",
+      "meineEinschaetzung": "Ich erwarte die eingepreiste Erhöhung. ABER: Die Euro-Inflation kühlte zuletzt auf 3,7% (Kern nur 2,4%) – das ist ein echtes Argument für ein Halten oder eine sehr vorsichtige Erhöhung, der Ton könnte also taubenhaft ausfallen. Dazu die Nachfolge-Unsicherheit (Lagarde geht Feb 2027). Kleine Wette mit viel Unsicherheit im Ton.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Falkiger Ton / klares Signal für weitere Erhöhungen → Euro fester, EUR/USD höher.",
+      "wennNiedriger": "Überraschendes Halten oder taubenhafte Erhöhung → Euro schwächer; die Rekord-Short-Wette könnte sich aber in einem Squeeze entladen."
+    },
+    {
+      "event": "Bank von England — Zinsentscheid",
+      "termin": "Donnerstag 17.12., 13:00 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Halten bei 4,00%.",
+      "meineEinschaetzung": "Ich erwarte das Halten. Kein eigener Treiber beim Pfund; es steht unter der allgemeinen Dollar-Stärke. Der Ausblick (wie viele Erhöhungen 2027?) bewegt mehr als der Beschluss selbst.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Überraschende Erhöhung oder sehr falkiger Ton → Pfund fester.",
+      "wennNiedriger": "Taubenhafter Ton → Pfund schwächer."
+    },
+    {
+      "event": "Bank von Japan — Zinsentscheid",
+      "termin": "Freitag 18.12., ~04:00 Wiener Zeit",
+      "prognoseMarkt": "Konsens: Erhöhung um 0,25 Pp auf 1,50% (höchster Stand seit 1995). Die heiße Japan-Inflation (Kern 2,6% erwartet) stützt den Schritt.",
+      "meineEinschaetzung": "Ich erwarte die eingepreiste Erhöhung. Fundamental yen-stützend, aber wie schon im Oktober kann eine gespaltene Abstimmung oder ein vorsichtiger Ton die Wirkung nehmen (der Yen blieb damals schwach). Achtung Squeeze: Die überfüllte Spekulanten-Long-Wette auf den Yen wird gerade abgebaut.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Erhöhung + klares Signal für weitere Schritte → Yen deutlich fester, USD/JPY runter (dämpft die Interventionsgefahr).",
+      "wennNiedriger": "Überraschendes Halten oder sehr vorsichtiger Ton → Yen schwach nahe der Interventionszone."
+    },
+    {
+      "event": "UK-Inflation November (Jahresrate)",
+      "termin": "Mittwoch 16.12., 08:00 Wiener Zeit",
+      "prognoseMarkt": "Konsens: 3,9% im Jahr (nach 3,6% im Oktober; Energie-Basiseffekt treibt).",
+      "meineEinschaetzung": "Ich neige leicht zu NIEDRIGER als 3,9%. Benennbarer Grund: Die Schlagzeilen-Inflation kam zuletzt mehrfach einen Tick kühler als erwartet (Euro-Raum 3,7% statt 3,9%, USA 3,7% statt 3,9%) – die Energie-Basiseffekte werden gerade überschätzt. Gegenrisiko ist die klebrige UK-Dienstleistungsinflation. Kleine Wette.",
+      "richtung": "niedriger",
+      "wennHoeher": "Über 3,9% → Pfund fester (mehr Druck auf die Bank von England), auch wenn die Dollar-Stärke überlagern kann.",
+      "wennNiedriger": "Unter 3,9% → Pfund schwächer, Bank von England entspannter."
+    },
+    {
+      "event": "US-Erzeugerpreise (PPI) November, im Monat",
+      "termin": "Dienstag 15.12., 14:30 Wiener Zeit",
+      "prognoseMarkt": "Konsens: −0,1% im Monat (Kern +0,2%).",
+      "meineEinschaetzung": "Ich erwarte in etwa die eingepreiste Abkühlung – das passt zur lauen Verbraucher-Inflation (Kern +0,2%, Schlagzeile −0,1%). Billiges Öl drückt die Schlagzeile, die Kernrate bleibt der zähe Teil.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Heißer als erwartet → bestätigt die Fed-Falken, Dollar fester.",
+      "wennNiedriger": "Kühler als erwartet → leiser Hoffnungsschimmer für 2027, dämpft die Fed-Angst etwas."
+    }
+  ],
+  "lehren": [
+    "Prognose-Bilanz Vorwoche (7.–11.12.): 4/4 getroffen — Fed `wie_erwartet` (Erhöhung) ✓, US-Kern-Inflation `wie_erwartet` (+0,2% EXAKT = strikter Treffer) ✓, RBA `wie_erwartet` (Halten) ✓, Bank von Kanada `wie_erwartet` (Halten) ✓. ABER: 3 davon sind Zinsentscheide (fast geschenkt). Der einzige echte Daten-Call (Kern-Inflation) landete exakt → bestätigt: `wie_erwartet` funktioniert, wenn es einen echten Punktwert gibt.",
+    "Lehre der Woche: In einem Falken-Regime kann sogar eine LAUE/wie-erwartete Inflation Risk-off auslösen. Die Fed hatte am Vortag zwei weitere Erhöhungen für 2027 angedroht – da reichte die zähe Kernrate (2,9%), damit die Börsen „höher für länger“ fürchten und rund 3% abstürzen. Der Markt handelt den künftigen Pfad, nicht den einzelnen Wert.",
+    "Der Dollar-Ausbruch (21-Monats-Hoch) ist Hafen- UND Falken-getrieben, ABER der Wochen-Kurzzins fiel (er war vor der Fed zurückgekommen). Dollar-Stärke ohne frischen Zinsvorsprung ist umkehranfällig, sobald die Panik nachlässt – wie schon in der Dash-for-Cash-Woche vom 20.11.",
+    "Klumpen bewusst: 6/7 Paare dollar-stark = im Kern eine Dollar/Risk-off-Wette. Gelöst, wo es paar-eigene Gründe gibt: USD/JPY klein (Yen-Hafen-Bid + Erhöhung der Bank von Japan + Interventionsdeckel), USD/CHF klein (Franken ist selbst Hafen), USD/CAD der klarste (kanadischer Kurzzins fiel am stärksten + Öl runter), AUD/NZD durch Extrem-Shorts gepolstert.",
+    "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
+  ],
+  "tagesnews": {
+    "stand": "2026-12-11",
+    "wochentag": "Freitag",
+    "tenor": "Die laue US-Inflation beruhigte die Zins-Angst nicht – die Börsen stürzten rund 3 Prozent, der Dollar sprang als sicherer Hafen auf ein 21-Monats-Hoch; heute früh das britische Wachstum.",
+    "heute": [
+      "🇬🇧 Heute 08:00 (Wien): britisches Wirtschaftswachstum für Oktober (Monatswert). Erwartet +0,1% (nach +0,2% im September). Das Pfund ist nach der Dollar-Stärke ohnehin unter Druck; die Bank von England erhöht wohl erst nächste Woche (17.12.).",
+      "📊 Marktlage heute früh: Der Dollar steht auf einem 21-Monats-Hoch (knapp 105,7), die Börsen-Angst ist hochgeschnellt (Angst-Kennzahl rund 26, +21% in der Woche). Gold fiel, Öl gab nach. Verlierer sind die Risiko-Währungen (Aussie, Kiwi) und der Kanada-Dollar.",
+      "📅 Danach dünner Kalender – die nächste große Runde erst Mittwoch 17.12.: Europäische Zentralbank + Bank von England (beide dürften erhöhen)."
+    ],
+    "gestern": [
+      "🇺🇸 Die US-Inflation November kam praktisch wie erwartet: Kernrate +0,2% im Monat (Jahresrate 2,9% = höchste seit über einem Jahr, klebt über dem 2%-Ziel), Schlagzeile −0,1% im Monat / 3,7% im Jahr (billiges Benzin −8,6% drückte).",
+      "📉 ÜBERRASCHENDE REAKTION: Die laue Zahl beruhigte die Zins-Angst NICHT – die Kernrate bleibt zäh und die Notenbank hat am Vortag zwei weitere Erhöhungen für 2027 signalisiert. Die US-Börsen stürzten rund 3% (alle 11 Sektoren rot, Nvidia −5,5%), die Angst-Kennzahl sprang um 26% auf rund 26.",
+      "💵 „Flucht in den Dollar\": In der Panik floss das Geld in den Dollar – er sprang auf ein 21-Monats-Hoch (größter Tagesgewinn seit Mai 2025). Gold fiel diesmal MIT (kein Hafen), der lange US-Zins kletterte wieder Richtung 4,95%.",
+      "🇨🇭 Die Schweizer Notenbank hielt wie erwartet bei 0% (6. Mal in Folge), klang aber wachsamer bei der Inflation (1,4% im November); eine Erhöhung wurde auf 2027 verschoben. Der Franken gab nach der Entscheidung leicht nach.",
+      "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80; die zurückgekehrte Börsen-Angst gibt ihm etwas Hafen-Auftrieb, nur die Interventionsdrohung bremst den weiteren Verfall."
+    ],
+    "ausblick": [
+      "🎯 Heute 08:00 Wien: britisches Wirtschaftswachstum Oktober (erwartet +0,1% im Monat).",
+      "📅 Nächste große Runde erst Mittwoch 17.12.: Europäische Zentralbank + Bank von England (Erhöhung erwartet)."
+    ]
+  }
+}

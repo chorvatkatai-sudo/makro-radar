@@ -2648,6 +2648,82 @@
       },
       "mitMarktOverlay": true,
       "auswertung": null
+    },
+    {
+      "woche": "2026-12-14",
+      "ausBriefing": "2026-12-11",
+      "paare": {
+        "EUR/USD": -5,
+        "GBP/USD": -5,
+        "USD/JPY": -7,
+        "AUD/USD": -4,
+        "USD/CAD": 11,
+        "USD/CHF": 3,
+        "NZD/USD": -4,
+        "EUR/GBP": -2,
+        "EUR/JPY": -10,
+        "AUD/NZD": -2,
+        "EUR/CHF": -2
+      },
+      "komponenten": {
+        "EUR/USD": {
+          "base": -3,
+          "cot": -2,
+          "zins": 0
+        },
+        "GBP/USD": {
+          "base": -3,
+          "cot": -3,
+          "zins": 1
+        },
+        "USD/JPY": {
+          "base": 1,
+          "cot": -4,
+          "zins": -4
+        },
+        "AUD/USD": {
+          "base": -2,
+          "cot": -2,
+          "zins": 0
+        },
+        "USD/CAD": {
+          "base": 3,
+          "cot": 4,
+          "zins": 4
+        },
+        "USD/CHF": {
+          "base": 2,
+          "cot": 1,
+          "zins": 0
+        },
+        "NZD/USD": {
+          "base": -2,
+          "cot": -5,
+          "zins": 3
+        },
+        "EUR/GBP": {
+          "base": 0,
+          "cot": 0,
+          "zins": -2
+        },
+        "EUR/JPY": {
+          "base": -1,
+          "cot": -5,
+          "zins": -4
+        },
+        "AUD/NZD": {
+          "base": 0,
+          "cot": 0,
+          "zins": -2
+        },
+        "EUR/CHF": {
+          "base": 0,
+          "cot": -1,
+          "zins": -1
+        }
+      },
+      "mitMarktOverlay": true,
+      "auswertung": null
     }
   ]
 }

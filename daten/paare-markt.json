@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-11T06:12:55.781Z",
-  "ausBriefing": "2026-12-04",
+  "stand": "2026-12-11T14:13:04.880Z",
+  "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
     {
@@ -11,7 +11,7 @@
       "tiltGesamt": -2,
       "score": -5,
       "cotExtrem": "erhoeht",
-      "treiber": "Starker Hafen-Dollar nach der zähen US-Inflation + Risk-off; die kühle Euro-Inflation und die Rekord-Short-Wette (Squeeze) polstern. Bewusst klein.",
+      "treiber": "Starker Hafen-Dollar nach der zähen US-Inflation + Falken-Fed; die kühle Euro-Inflation und die Rekord-Short-Wette (Squeeze) polstern. Bewusst klein.",
       "istCross": false
     },
     {
@@ -22,7 +22,7 @@
       "tiltGesamt": -2,
       "score": -5,
       "cotExtrem": null,
-      "treiber": "Das Pfund fiel mit der Dollar-Stärke und der Risk-off-Stimmung; heute das britische Wachstum (erw. +0,1%), Bank von England erst 17.12.",
+      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; die Bank von England hält nächste Woche wohl. Bewusst klein.",
       "istCross": false
     },
     {
@@ -33,7 +33,7 @@
       "tiltGesamt": -8,
       "score": -7,
       "cotExtrem": null,
-      "treiber": "Bewusst klein/gelöst vom Dollar-Block: Dem Hafen-Dollar stehen der Yen-Hafen-Bid aus der Börsen-Angst, die Interventionsdrohung nahe 160 und der gestiegene japanische Kurzzins gegenüber.",
+      "treiber": "Bewusst winzig: Der Dollar ist stark, aber der Yen bekommt in der Angst Hafen-Auftrieb, die Bank von Japan erhöht wohl (1,50%) und die Interventionsdrohung nahe 160,8 deckelt nach oben.",
       "istCross": false
     },
     {
@@ -44,29 +44,29 @@
       "tiltGesamt": -2,
       "score": -4,
       "cotExtrem": "extrem",
-      "treiber": "Hafen-Dollar gegen die Risiko-Währung in der Börsen-Panik; die extreme Short-Wette (Squeeze) polstert.",
+      "treiber": "Risk-off-Verlierer gegen den Hafen-Dollar; die größte je gemessene Short-Wette (Squeeze-Gefahr) bremst den Absturz.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 4,
+      "baseScore": 3,
       "tiltCot": 4,
       "tiltZins": 4,
       "tiltGesamt": 8,
-      "score": 12,
+      "score": 11,
       "cotExtrem": null,
-      "treiber": "Klarster Dollar-Long: gefallenes Öl, am stärksten gefallener kanadischer Kurzzins, Notenbank-Halten und der feste Dollar ziehen am selben Strang.",
+      "treiber": "Klarster Dollar-Long der Woche: Der kanadische Kurzzins fiel am stärksten und das Öl gab nach – eigene Loonie-Schwäche löst das Paar vom reinen Dollar-Block.",
       "istCross": false
     },
     {
       "paar": "USD/CHF",
-      "baseScore": 1,
+      "baseScore": 2,
       "tiltCot": 1,
       "tiltZins": 0,
       "tiltGesamt": 1,
-      "score": 2,
+      "score": 3,
       "cotExtrem": null,
-      "treiber": "Bewusst klein: Der Dollar gewann in der Panik das Hafen-Rennen, aber der Franken bekommt selbst Hafen-Bid; Notenbank hielt bei 0%.",
+      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, der aber selbst Hafen ist – deshalb nur gedämpft bullisch.",
       "istCross": false
     },
     {
@@ -77,7 +77,7 @@
       "tiltGesamt": -2,
       "score": -4,
       "cotExtrem": "erhoeht",
-      "treiber": "Hafen-Dollar gegen den Kiwi; mit der nervösen Börse fehlt der Risiko-Rückenwind, die Short-Wette (Squeeze) bremst den Rückgang.",
+      "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) und der am wenigsten gefallene Kurzzins federn ab.",
       "istCross": false
     },
     {
@@ -93,11 +93,11 @@
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": 0,
+      "baseScore": -1,
       "tiltCot": -5,
       "tiltZins": -4,
       "tiltGesamt": -9,
-      "score": -9,
+      "score": -10,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": -1,
+      "baseScore": 0,
       "tiltCot": -1,
       "tiltZins": -1,
       "tiltGesamt": -2,
-      "score": -3,
+      "score": -2,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

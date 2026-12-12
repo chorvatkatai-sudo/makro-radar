@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-11T14:17:11.969Z",
+ "erstellt": "2026-12-12T06:08:43.034Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -4288,24 +4288,26 @@ window.MAKRO_DATA = {
    "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
   ],
   "tagesnews": {
-   "stand": "2026-12-11",
-   "wochentag": "Freitag",
-   "tenor": "Die laue US-Inflation beruhigte die Zins-Angst nicht – die Börsen stürzten rund 3 Prozent, der Dollar sprang als sicherer Hafen auf ein 21-Monats-Hoch; heute früh das britische Wachstum.",
+   "stand": "2026-12-12",
+   "wochentag": "Samstag",
+   "tenor": "Wochenende, die Märkte ruhen: Die Notenbank-Woche endete mit einem Knall – der Dollar steht auf einem 21-Monats-Hoch; nächste Woche entscheiden gleich drei Notenbanken über die Zinsen.",
    "heute": [
-    "🇬🇧 Heute 08:00 (Wien): britisches Wirtschaftswachstum für Oktober (Monatswert). Erwartet +0,1% (nach +0,2% im September). Das Pfund ist nach der Dollar-Stärke ohnehin unter Druck; die Bank von England erhöht wohl erst nächste Woche (17.12.).",
-    "📊 Marktlage heute früh: Der Dollar steht auf einem 21-Monats-Hoch (knapp 105,7), die Börsen-Angst ist hochgeschnellt (Angst-Kennzahl rund 26, +21% in der Woche). Gold fiel, Öl gab nach. Verlierer sind die Risiko-Währungen (Aussie, Kiwi) und der Kanada-Dollar.",
-    "📅 Danach dünner Kalender – die nächste große Runde erst Mittwoch 17.12.: Europäische Zentralbank + Bank von England (beide dürften erhöhen)."
+    "🛌 Samstag – die Devisenmärkte sind zu, keine neuen Zahlen. Zeit für den Rück- und Ausblick.",
+    "📊 Stand nach der Woche: Der Dollar steht auf einem 21-Monats-Hoch (Dollar-Index gut 105), die Börsen-Angst bleibt erhöht (Angst-Kennzahl rund 26). Gold und Öl gaben nach. Unter Druck: Risiko-Währungen (Aussie, Kiwi) und der Kanada-Dollar."
    ],
    "gestern": [
-    "🇺🇸 Die US-Inflation November kam praktisch wie erwartet: Kernrate +0,2% im Monat (Jahresrate 2,9% = höchste seit über einem Jahr, klebt über dem 2%-Ziel), Schlagzeile −0,1% im Monat / 3,7% im Jahr (billiges Benzin −8,6% drückte).",
-    "📉 ÜBERRASCHENDE REAKTION: Die laue Zahl beruhigte die Zins-Angst NICHT – die Kernrate bleibt zäh und die Notenbank hat am Vortag zwei weitere Erhöhungen für 2027 signalisiert. Die US-Börsen stürzten rund 3% (alle 11 Sektoren rot, Nvidia −5,5%), die Angst-Kennzahl sprang um 26% auf rund 26.",
-    "💵 „Flucht in den Dollar\": In der Panik floss das Geld in den Dollar – er sprang auf ein 21-Monats-Hoch (größter Tagesgewinn seit Mai 2025). Gold fiel diesmal MIT (kein Hafen), der lange US-Zins kletterte wieder Richtung 4,95%.",
-    "🇨🇭 Die Schweizer Notenbank hielt wie erwartet bei 0% (6. Mal in Folge), klang aber wachsamer bei der Inflation (1,4% im November); eine Erhöhung wurde auf 2027 verschoben. Der Franken gab nach der Entscheidung leicht nach.",
-    "🇯🇵 Der Yen bleibt sehr schwach nahe 160,80; die zurückgekehrte Börsen-Angst gibt ihm etwas Hafen-Auftrieb, nur die Interventionsdrohung bremst den weiteren Verfall."
+    "🇺🇸 Die große Geschichte der Woche: Die US-Notenbank erhöhte den Zins auf 4,00–4,25% UND signalisierte für 2027 noch zwei weitere Erhöhungen. Das ist der eigentliche Schock – nicht die Zahl, sondern der angedrohte Pfad.",
+    "📉 Die US-Inflation kam am Donnerstag lau herein (Kernrate +0,2% im Monat, Schlagzeile nur 3,7% im Jahr dank billigem Benzin) – beruhigte die Märkte aber NICHT: Weil die Notenbank mehr Straffung angedroht hat, fürchteten die Börsen „höher für länger\" und stürzten rund 3%.",
+    "💵 In der Panik floss das Geld in den Dollar (sicherer Hafen) – 21-Monats-Hoch. Gold fiel diesmal MIT (kein Hafen), Bitcoin rutschte weiter ab (rund 46.000$). Wichtig: Die kurzen US-Zinsen fielen über die Woche netto – die Dollar-Stärke steht auf Panik-Flucht plus Falken-Notenbank, nicht auf frischem Zinsvorsprung = umkehranfällig, wenn die Angst nachlässt.",
+    "🇬🇧 Das britische Wirtschaftswachstum (Freitagfrüh) lief mit; das Pfund bleibt nach der Dollar-Stärke unter Druck.",
+    "🇨🇭🇦🇺🇨🇦 Davor: Die Schweizer Notenbank hielt bei 0% (wachsamer bei der Inflation), Australien pausierte erstmals seit August bei 4,85%, Kanada hielt bei 2,50%."
    ],
    "ausblick": [
-    "🎯 Heute 08:00 Wien: britisches Wirtschaftswachstum Oktober (erwartet +0,1% im Monat).",
-    "📅 Nächste große Runde erst Mittwoch 17.12.: Europäische Zentralbank + Bank von England (Erhöhung erwartet)."
+    "⚠️ Nächste Woche ist DOPPEL-Notenbank-Woche – gleich drei Zins-Entscheide in zwei Tagen:",
+    "🇨🇦 Montag 14:30 Wien: kanadische Inflation. 🇬🇧🇨🇳 Dienstag: US-Erzeugerpreise (erwartet −0,1% im Monat), britischer Arbeitsmarkt, China-Daten.",
+    "🇬🇧🇺🇸 Mittwoch 09:00 Wien: britische Inflation (erwartet 3,9% im Jahr) + US-Einzelhandel.",
+    "🏦 Donnerstag ist der Höhepunkt: Europäische Zentralbank 14:15 (Erhöhung auf 2,75% erwartet – der TON entscheidet) UND Bank von England 13:00 (Halten bei 4,00% erwartet).",
+    "🇯🇵 Freitag früh: Bank von Japan (Erhöhung auf 1,50% erwartet) = das große Yen-Ereignis der Woche."
    ]
   }
  },
@@ -5347,7 +5349,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-11T14:17:11.496Z",
+  "stand": "2026-12-12T06:08:43.032Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 104,
   "gewertet": 47,

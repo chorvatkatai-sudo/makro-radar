@@ -1,20 +1,14 @@
 {
-  "wochenAusgewertet": 23,
-  "treffer": 90,
-  "gesamt": 200,
-  "quote": 45,
+  "wochenAusgewertet": 24,
+  "treffer": 98,
+  "gesamt": 210,
+  "quote": 47,
   "wochenErfasst": 25,
   "proPaar": {
     "USD/JPY": {
-      "treffer": 7,
-      "gesamt": 22,
+      "treffer": 8,
+      "gesamt": 23,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": true,
-          "score": -3,
-          "move": -0.12
-        },
         {
           "woche": "2026-11-02",
           "treffer": false,
@@ -44,22 +38,22 @@
           "treffer": false,
           "score": -3,
           "move": 0.88
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": 2,
+          "move": 0.48
         }
       ],
-      "quote": 32,
+      "quote": 35,
       "konfidenz": "mittel",
-      "pWert": 0.134
+      "pWert": 0.21
     },
     "EUR/USD": {
-      "treffer": 8,
-      "gesamt": 23,
+      "treffer": 9,
+      "gesamt": 24,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": true,
-          "score": -2,
-          "move": -0.14
-        },
         {
           "woche": "2026-11-02",
           "treffer": false,
@@ -89,22 +83,22 @@
           "treffer": false,
           "score": 2,
           "move": -0.85
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": -6,
+          "move": -0.41
         }
       ],
-      "quote": 35,
+      "quote": 38,
       "konfidenz": "mittel",
-      "pWert": 0.21
+      "pWert": 0.307
     },
     "GBP/USD": {
-      "treffer": 14,
-      "gesamt": 22,
+      "treffer": 15,
+      "gesamt": 23,
       "letzte": [
-        {
-          "woche": "2026-10-19",
-          "treffer": true,
-          "score": 3,
-          "move": 0.28
-        },
         {
           "woche": "2026-10-26",
           "treffer": true,
@@ -134,22 +128,22 @@
           "treffer": true,
           "score": -5,
           "move": -0.76
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": -9,
+          "move": -0.22
         }
       ],
-      "quote": 64,
+      "quote": 65,
       "konfidenz": "mittel",
-      "pWert": 0.286
+      "pWert": 0.21
     },
     "AUD/USD": {
-      "treffer": 11,
-      "gesamt": 22,
+      "treffer": 12,
+      "gesamt": 23,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": false,
-          "score": -4,
-          "move": 0
-        },
         {
           "woche": "2026-11-02",
           "treffer": false,
@@ -179,22 +173,22 @@
           "treffer": true,
           "score": -10,
           "move": -0.64
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": -7,
+          "move": -0.89
         }
       ],
-      "quote": 50,
+      "quote": 52,
       "konfidenz": "mittel",
       "pWert": 1
     },
     "NZD/USD": {
-      "treffer": 13,
-      "gesamt": 21,
+      "treffer": 14,
+      "gesamt": 22,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": false,
-          "score": 2,
-          "move": -0.79
-        },
         {
           "woche": "2026-11-02",
           "treffer": true,
@@ -224,22 +218,22 @@
           "treffer": true,
           "score": -4,
           "move": -1.09
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": -8,
+          "move": -0.15
         }
       ],
-      "quote": 62,
+      "quote": 64,
       "konfidenz": "mittel",
-      "pWert": 0.383
+      "pWert": 0.286
     },
     "USD/CAD": {
       "treffer": 10,
-      "gesamt": 23,
+      "gesamt": 24,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": true,
-          "score": -6,
-          "move": -0.42
-        },
         {
           "woche": "2026-11-02",
           "treffer": false,
@@ -269,22 +263,22 @@
           "treffer": false,
           "score": 1,
           "move": -0.06
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": false,
+          "score": -1,
+          "move": 0.92
         }
       ],
-      "quote": 43,
+      "quote": 42,
       "konfidenz": "mittel",
-      "pWert": 0.678
+      "pWert": 0.541
     },
     "USD/CHF": {
-      "treffer": 9,
-      "gesamt": 22,
+      "treffer": 10,
+      "gesamt": 23,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": false,
-          "score": 3,
-          "move": -0.39
-        },
         {
           "woche": "2026-11-02",
           "treffer": true,
@@ -314,22 +308,22 @@
           "treffer": false,
           "score": -3,
           "move": 1.63
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": 9,
+          "move": 0.83
         }
       ],
-      "quote": 41,
+      "quote": 43,
       "konfidenz": "mittel",
-      "pWert": 0.523
+      "pWert": 0.678
     },
     "EUR/GBP": {
       "treffer": 5,
-      "gesamt": 11,
+      "gesamt": 12,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": false,
-          "score": 1,
-          "move": -0.52
-        },
         {
           "woche": "2026-11-02",
           "treffer": false,
@@ -359,22 +353,22 @@
           "treffer": false,
           "score": 6,
           "move": -0.09
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": false,
+          "score": 1,
+          "move": -0.2
         }
       ],
-      "quote": 45,
+      "quote": 42,
       "konfidenz": "mittel",
-      "pWert": 1
+      "pWert": 0.774
     },
     "EUR/JPY": {
-      "treffer": 4,
-      "gesamt": 12,
+      "treffer": 5,
+      "gesamt": 13,
       "letzte": [
-        {
-          "woche": "2026-10-26",
-          "treffer": true,
-          "score": -2,
-          "move": -0.27
-        },
         {
           "woche": "2026-11-02",
           "treffer": true,
@@ -404,11 +398,17 @@
           "treffer": true,
           "score": 4,
           "move": 0.02
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": 1,
+          "move": 0.06
         }
       ],
-      "quote": 33,
+      "quote": 38,
       "konfidenz": "mittel",
-      "pWert": 0.388
+      "pWert": 0.581
     },
     "AUD/NZD": {
       "treffer": 3,
@@ -456,15 +456,9 @@
       "pWert": 0.146
     },
     "EUR/CHF": {
-      "treffer": 6,
-      "gesamt": 10,
+      "treffer": 7,
+      "gesamt": 11,
       "letzte": [
-        {
-          "woche": "2026-10-12",
-          "treffer": true,
-          "score": -2,
-          "move": -0.43
-        },
         {
           "woche": "2026-10-19",
           "treffer": true,
@@ -494,20 +488,26 @@
           "treffer": false,
           "score": -2,
           "move": 0.76
+        },
+        {
+          "woche": "2026-12-07",
+          "treffer": true,
+          "score": 1,
+          "move": 0.41
         }
       ],
-      "quote": 60,
+      "quote": 64,
       "konfidenz": "mittel",
-      "pWert": 0.754
+      "pWert": 0.549
     }
   },
   "kalibrierung": {
     "schwach": {
       "min": 1,
       "max": 25,
-      "treffer": 87,
-      "gesamt": 193,
-      "quote": 45
+      "treffer": 95,
+      "gesamt": 203,
+      "quote": 47
     },
     "mittel": {
       "min": 26,
@@ -525,37 +525,31 @@
     }
   },
   "wochenWette": {
-    "treffer": 11,
-    "gesamt": 23,
-    "quote": 48,
+    "treffer": 12,
+    "gesamt": 24,
+    "quote": 50,
     "konzentration": 84,
-    "usdWertungen": 155,
+    "usdWertungen": 162,
     "zufallsband": [
       7,
-      16
+      17
     ],
     "vomZufallUnterscheidbar": false
   },
   "overlayVergleich": {
     "seit": "2026-07-22",
     "mitOverlay": {
-      "treffer": 70,
-      "gesamt": 147,
-      "quote": 48
+      "treffer": 78,
+      "gesamt": 156,
+      "quote": 50
     },
     "nurBase": {
-      "treffer": 70,
-      "gesamt": 147,
-      "quote": 48
+      "treffer": 78,
+      "gesamt": 156,
+      "quote": 50
     }
   },
   "letzte": [
-    {
-      "woche": "2026-10-26",
-      "quote": 45,
-      "treffer": 5,
-      "gesamt": 11
-    },
     {
       "woche": "2026-11-02",
       "quote": 33,
@@ -585,6 +579,12 @@
       "quote": 36,
       "treffer": 4,
       "gesamt": 11
+    },
+    {
+      "woche": "2026-12-07",
+      "quote": 80,
+      "treffer": 8,
+      "gesamt": 10
     }
   ]
 }

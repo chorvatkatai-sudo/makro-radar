@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-13T06:07:58.623Z",
+  "stand": "2026-12-13T06:08:33.674Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
@@ -17,10 +17,10 @@
     {
       "paar": "GBP/USD",
       "baseScore": -3,
-      "tiltCot": -3,
-      "tiltZins": -3,
-      "tiltGesamt": -6,
-      "score": -9,
+      "tiltCot": -1,
+      "tiltZins": -4,
+      "tiltGesamt": -5,
+      "score": -8,
       "cotExtrem": null,
       "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; die Bank von England hält nächste Woche wohl. Bewusst klein.",
       "istCross": false
@@ -28,10 +28,10 @@
     {
       "paar": "USD/JPY",
       "baseScore": 1,
-      "tiltCot": -4,
-      "tiltZins": -5,
-      "tiltGesamt": -9,
-      "score": -8,
+      "tiltCot": -2,
+      "tiltZins": -2,
+      "tiltGesamt": -4,
+      "score": -3,
       "cotExtrem": null,
       "treiber": "Bewusst winzig: Der Dollar ist stark, aber der Yen bekommt in der Angst Hafen-Auftrieb, die Bank von Japan erhöht wohl (1,50%) und die Interventionsdrohung nahe 160,8 deckelt nach oben.",
       "istCross": false
@@ -39,21 +39,21 @@
     {
       "paar": "AUD/USD",
       "baseScore": -2,
-      "tiltCot": -2,
-      "tiltZins": 0,
-      "tiltGesamt": -2,
-      "score": -4,
-      "cotExtrem": "extrem",
+      "tiltCot": -4,
+      "tiltZins": -2,
+      "tiltGesamt": -6,
+      "score": -8,
+      "cotExtrem": null,
       "treiber": "Risk-off-Verlierer gegen den Hafen-Dollar; die größte je gemessene Short-Wette (Squeeze-Gefahr) bremst den Absturz.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
       "baseScore": 3,
-      "tiltCot": 4,
+      "tiltCot": 5,
       "tiltZins": 6,
-      "tiltGesamt": 10,
-      "score": 13,
+      "tiltGesamt": 11,
+      "score": 14,
       "cotExtrem": null,
       "treiber": "Klarster Dollar-Long der Woche: Der kanadische Kurzzins fiel am stärksten und das Öl gab nach – eigene Loonie-Schwäche löst das Paar vom reinen Dollar-Block.",
       "istCross": false
@@ -61,10 +61,10 @@
     {
       "paar": "USD/CHF",
       "baseScore": 2,
-      "tiltCot": 1,
+      "tiltCot": 3,
       "tiltZins": 0,
-      "tiltGesamt": 1,
-      "score": 3,
+      "tiltGesamt": 3,
+      "score": 5,
       "cotExtrem": null,
       "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, der aber selbst Hafen ist – deshalb nur gedämpft bullisch.",
       "istCross": false
@@ -73,9 +73,9 @@
       "paar": "NZD/USD",
       "baseScore": -2,
       "tiltCot": -5,
-      "tiltZins": 3,
-      "tiltGesamt": -2,
-      "score": -4,
+      "tiltZins": 2,
+      "tiltGesamt": -3,
+      "score": -5,
       "cotExtrem": "erhoeht",
       "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) und der am wenigsten gefallene Kurzzins federn ab.",
       "istCross": false
@@ -83,10 +83,10 @@
     {
       "paar": "EUR/GBP",
       "baseScore": 0,
-      "tiltCot": 0,
-      "tiltZins": 2,
-      "tiltGesamt": 2,
-      "score": 2,
+      "tiltCot": -1,
+      "tiltZins": 4,
+      "tiltGesamt": 3,
+      "score": 3,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -94,10 +94,10 @@
     {
       "paar": "EUR/JPY",
       "baseScore": -1,
-      "tiltCot": -5,
-      "tiltZins": -5,
-      "tiltGesamt": -10,
-      "score": -11,
+      "tiltCot": -4,
+      "tiltZins": -2,
+      "tiltGesamt": -6,
+      "score": -7,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -105,21 +105,21 @@
     {
       "paar": "AUD/NZD",
       "baseScore": 0,
-      "tiltCot": 0,
-      "tiltZins": -2,
+      "tiltCot": 2,
+      "tiltZins": -4,
       "tiltGesamt": -2,
       "score": -2,
-      "cotExtrem": "extrem",
+      "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "EUR/CHF",
       "baseScore": 0,
-      "tiltCot": -1,
+      "tiltCot": 1,
       "tiltZins": 0,
-      "tiltGesamt": -1,
-      "score": -1,
+      "tiltGesamt": 1,
+      "score": 1,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

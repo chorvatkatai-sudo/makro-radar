@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-12T06:08:43.034Z",
+ "erstellt": "2026-12-13T06:07:58.643Z",
  "wochenStart": "2026-12-06",
  "events": [
   {
@@ -4288,19 +4288,19 @@ window.MAKRO_DATA = {
    "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
   ],
   "tagesnews": {
-   "stand": "2026-12-12",
-   "wochentag": "Samstag",
-   "tenor": "Wochenende, die Märkte ruhen: Die Notenbank-Woche endete mit einem Knall – der Dollar steht auf einem 21-Monats-Hoch; nächste Woche entscheiden gleich drei Notenbanken über die Zinsen.",
+   "stand": "2026-12-13",
+   "wochentag": "Sonntag",
+   "tenor": "Ruhiges Wochenende: Der Dollar steht nach dem Notenbank-Schock auf einem 21-Monats-Hoch; ab Donnerstag entscheiden gleich drei Notenbanken – Europa, Großbritannien und Japan – über ihre Zinsen.",
    "heute": [
-    "🛌 Samstag – die Devisenmärkte sind zu, keine neuen Zahlen. Zeit für den Rück- und Ausblick.",
-    "📊 Stand nach der Woche: Der Dollar steht auf einem 21-Monats-Hoch (Dollar-Index gut 105), die Börsen-Angst bleibt erhöht (Angst-Kennzahl rund 26). Gold und Öl gaben nach. Unter Druck: Risiko-Währungen (Aussie, Kiwi) und der Kanada-Dollar."
+    "🛌 Sonntag – die Devisenmärkte sind geschlossen, keine neuen Zahlen. Blick nach vorn auf eine volle Woche.",
+    "📅 Ab Montag wird es eng getaktet: Kanada-Inflation (Mo), US-Erzeugerpreise (Di), britische Inflation + US-Einzelhandel (Mi). Höhepunkt am Donnerstag mit der Europäischen Zentralbank (Erhöhung auf 2,75% erwartet) und der Bank von England (Halten erwartet), dazu die Bank von Japan am Freitag (Erhöhung auf 1,50% erwartet).",
+    "👀 Worauf es ankommt: Bei Europa und Japan ist die Erhöhung schon eingepreist – entscheidend ist der TON. Ein taubenhafter Beiklang (wegen der zuletzt kühlen Inflation) könnte den eingepreisten Schritt entwerten."
    ],
    "gestern": [
-    "🇺🇸 Die große Geschichte der Woche: Die US-Notenbank erhöhte den Zins auf 4,00–4,25% UND signalisierte für 2027 noch zwei weitere Erhöhungen. Das ist der eigentliche Schock – nicht die Zahl, sondern der angedrohte Pfad.",
-    "📉 Die US-Inflation kam am Donnerstag lau herein (Kernrate +0,2% im Monat, Schlagzeile nur 3,7% im Jahr dank billigem Benzin) – beruhigte die Märkte aber NICHT: Weil die Notenbank mehr Straffung angedroht hat, fürchteten die Börsen „höher für länger\" und stürzten rund 3%.",
-    "💵 In der Panik floss das Geld in den Dollar (sicherer Hafen) – 21-Monats-Hoch. Gold fiel diesmal MIT (kein Hafen), Bitcoin rutschte weiter ab (rund 46.000$). Wichtig: Die kurzen US-Zinsen fielen über die Woche netto – die Dollar-Stärke steht auf Panik-Flucht plus Falken-Notenbank, nicht auf frischem Zinsvorsprung = umkehranfällig, wenn die Angst nachlässt.",
-    "🇬🇧 Das britische Wirtschaftswachstum (Freitagfrüh) lief mit; das Pfund bleibt nach der Dollar-Stärke unter Druck.",
-    "🇨🇭🇦🇺🇨🇦 Davor: Die Schweizer Notenbank hielt bei 0% (wachsamer bei der Inflation), Australien pausierte erstmals seit August bei 4,85%, Kanada hielt bei 2,50%."
+    "🇺🇸 Die Geschichte der Woche: Die US-Notenbank erhöhte auf 4,00–4,25% UND signalisierte für 2027 noch zwei weitere Erhöhungen. Der Schock war nicht die Zahl, sondern der angedrohte Zins-Pfad.",
+    "📉 Die US-Inflation kam am Donnerstag lau (Kernrate +0,2% im Monat, Schlagzeile 3,7% im Jahr), beruhigte die Börsen aber NICHT: Aus Angst vor „höher für länger\" stürzten die Aktienmärkte rund 3%, die Angst-Kennzahl sprang auf etwa 26.",
+    "💵 In der Panik floss das Geld in den Dollar (21-Monats-Hoch) – Gold fiel diesmal MIT (kein Hafen), Bitcoin rutschte Richtung 46.000$. WICHTIG: Die kurzen US-Zinsen fielen über die Woche netto; die Dollar-Stärke steht auf Panik-Flucht plus Falken-Notenbank, nicht auf frischem Zinsvorsprung = umkehranfällig, wenn die Angst nachlässt.",
+    "🇨🇭🇦🇺🇨🇦 Die kleineren Notenbanken: Die Schweiz hielt bei 0% (wachsamer bei der Inflation), Australien pausierte erstmals seit August bei 4,85%, Kanada hielt bei 2,50%. Unter Druck blieben Kanada-Dollar, Aussie und Kiwi."
    ],
    "ausblick": [
     "⚠️ Nächste Woche ist DOPPEL-Notenbank-Woche – gleich drei Zins-Entscheide in zwei Tagen:",
@@ -5349,7 +5349,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-12T06:08:43.032Z",
+  "stand": "2026-12-13T06:07:58.642Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 104,
   "gewertet": 47,

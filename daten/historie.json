@@ -27536,7 +27536,7 @@
       "land": "CNY",
       "titel": "Fixed Asset Investment ytd/y",
       "impact": "Low",
-      "prognose": "-8.3%",
+      "prognose": "-8.4%",
       "vorher": "-8.1%",
       "actual": null,
       "notiz": null
@@ -27546,7 +27546,7 @@
       "land": "CNY",
       "titel": "Industrial Production y/y",
       "impact": "Low",
-      "prognose": "4.9%",
+      "prognose": "5.0%",
       "vorher": "4.8%",
       "actual": null,
       "notiz": null
@@ -27636,7 +27636,7 @@
       "land": "CHF",
       "titel": "PPI m/m",
       "impact": "Low",
-      "prognose": "0.8%",
+      "prognose": "0.4%",
       "vorher": "0.9%",
       "actual": null,
       "notiz": null
@@ -27646,7 +27646,7 @@
       "land": "EUR",
       "titel": "Industrial Production m/m",
       "impact": "Low",
-      "prognose": "-0.3%",
+      "prognose": "-0.1%",
       "vorher": "0.2%",
       "actual": null,
       "notiz": null
@@ -27656,7 +27656,7 @@
       "land": "EUR",
       "titel": "German ZEW Economic Sentiment",
       "impact": "Low",
-      "prognose": "31.2",
+      "prognose": "31.5",
       "vorher": "35.6",
       "actual": null,
       "notiz": null
@@ -27666,7 +27666,7 @@
       "land": "EUR",
       "titel": "ZEW Economic Sentiment",
       "impact": "Low",
-      "prognose": "23.5",
+      "prognose": "23.3",
       "vorher": "26.5",
       "actual": null,
       "notiz": null
@@ -27686,7 +27686,7 @@
       "land": "CAD",
       "titel": "Housing Starts",
       "impact": "Low",
-      "prognose": "245K",
+      "prognose": "248K",
       "vorher": "245K",
       "actual": null,
       "notiz": null
@@ -27706,7 +27706,7 @@
       "land": "CAD",
       "titel": "Wholesale Sales m/m",
       "impact": "Low",
-      "prognose": "-1.8%",
+      "prognose": "-1.7%",
       "vorher": "0.7%",
       "actual": null,
       "notiz": null
@@ -27726,7 +27726,7 @@
       "land": "USD",
       "titel": "PPI m/m",
       "impact": "High",
-      "prognose": "-0.2%",
+      "prognose": "-0.1%",
       "vorher": "0.3%",
       "actual": null,
       "notiz": null
@@ -27736,7 +27736,7 @@
       "land": "USD",
       "titel": "Empire State Manufacturing Index",
       "impact": "Low",
-      "prognose": "10.3",
+      "prognose": "10.4",
       "vorher": "7.8",
       "actual": null,
       "notiz": null
@@ -27806,7 +27806,7 @@
       "land": "USD",
       "titel": "TIC Long-Term Purchases",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "164.2B",
       "vorher": "155.3B",
       "actual": null,
       "notiz": null
@@ -27826,7 +27826,7 @@
       "land": "NZD",
       "titel": "Current Account",
       "impact": "Low",
-      "prognose": "-9.30B",
+      "prognose": "-9.14B",
       "vorher": "-1.67B",
       "actual": null,
       "notiz": null
@@ -27876,7 +27876,7 @@
       "land": "JPY",
       "titel": "Trade Balance",
       "impact": "Low",
-      "prognose": "-0.81T",
+      "prognose": "-0.78T",
       "vorher": "-0.77T",
       "actual": null,
       "notiz": null
@@ -27956,7 +27956,7 @@
       "land": "EUR",
       "titel": "French Flash Manufacturing PMI",
       "impact": "Medium",
-      "prognose": "48.0",
+      "prognose": "47.9",
       "vorher": "47.9",
       "actual": null,
       "notiz": null
@@ -27986,7 +27986,7 @@
       "land": "EUR",
       "titel": "German Flash Services PMI",
       "impact": "Medium",
-      "prognose": "54.7",
+      "prognose": "54.6",
       "vorher": "54.0",
       "actual": null,
       "notiz": null
@@ -28046,7 +28046,7 @@
       "land": "EUR",
       "titel": "Italian Trade Balance",
       "impact": "Low",
-      "prognose": "3.22B",
+      "prognose": "2.87B",
       "vorher": "2.08B",
       "actual": null,
       "notiz": null
@@ -28106,7 +28106,7 @@
       "land": "USD",
       "titel": "Capacity Utilization Rate",
       "impact": "Low",
-      "prognose": "76.8%",
+      "prognose": "76.7%",
       "vorher": "76.4%",
       "actual": null,
       "notiz": null
@@ -28146,7 +28146,7 @@
       "land": "USD",
       "titel": "Business Inventories m/m",
       "impact": "Low",
-      "prognose": "0.6%",
+      "prognose": "0.7%",
       "vorher": "0.5%",
       "actual": null,
       "notiz": null
@@ -28156,7 +28156,7 @@
       "land": "USD",
       "titel": "NAHB Housing Market Index",
       "impact": "Low",
-      "prognose": "25",
+      "prognose": "26",
       "vorher": "25",
       "actual": null,
       "notiz": null
@@ -28196,7 +28196,7 @@
       "land": "AUD",
       "titel": "Employment Change",
       "impact": "High",
-      "prognose": "20.5K",
+      "prognose": "23.0K",
       "vorher": "-43.5K",
       "actual": null,
       "notiz": null
@@ -28276,7 +28276,7 @@
       "land": "GBP",
       "titel": "MPC Official Bank Rate Votes",
       "impact": "High",
-      "prognose": "6-0-3",
+      "prognose": "5-0-4",
       "vorher": "9-0-0",
       "actual": null,
       "notiz": null
@@ -28316,7 +28316,7 @@
       "land": "CAD",
       "titel": "Foreign Securities Purchases",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "15.48B",
       "vorher": "19.46B",
       "actual": null,
       "notiz": null
@@ -28326,7 +28326,7 @@
       "land": "CAD",
       "titel": "IPPI m/m",
       "impact": "Low",
-      "prognose": "-0.2%",
+      "prognose": "-0.1%",
       "vorher": "0.3%",
       "actual": null,
       "notiz": null
@@ -28346,7 +28346,7 @@
       "land": "CAD",
       "titel": "RMPI m/m",
       "impact": "Low",
-      "prognose": "-2.2%",
+      "prognose": "-2.3%",
       "vorher": "-1.0%",
       "actual": null,
       "notiz": null
@@ -28356,7 +28356,7 @@
       "land": "USD",
       "titel": "Philly Fed Manufacturing Index",
       "impact": "Medium",
-      "prognose": "11.8",
+      "prognose": "12.3",
       "vorher": "6.3",
       "actual": null,
       "notiz": null
@@ -28416,7 +28416,7 @@
       "land": "USD",
       "titel": "Pending Home Sales m/m",
       "impact": "Low",
-      "prognose": "1.0%",
+      "prognose": "-0.1%",
       "vorher": "-4.7%",
       "actual": null,
       "notiz": null
@@ -28546,7 +28546,7 @@
       "land": "GBP",
       "titel": "Retail Sales m/m",
       "impact": "Medium",
-      "prognose": "-0.2%",
+      "prognose": "-0.3%",
       "vorher": "0.7%",
       "actual": null,
       "notiz": null
@@ -28596,7 +28596,7 @@
       "land": "CAD",
       "titel": "Retail Sales m/m",
       "impact": "Low",
-      "prognose": "-1.2%",
+      "prognose": "-1.4%",
       "vorher": "0.8%",
       "actual": null,
       "notiz": null
@@ -28606,7 +28606,7 @@
       "land": "USD",
       "titel": "Current Account",
       "impact": "Low",
-      "prognose": "-324B",
+      "prognose": "-327B",
       "vorher": "-246B",
       "actual": null,
       "notiz": null
@@ -28648,6 +28648,26 @@
       "impact": "Low",
       "prognose": "-0.1%",
       "vorher": "-0.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-14T04:02:00-05:00|CNY|M2 Money Supply y/y": {
+      "datum": "2026-12-14T04:02:00-05:00",
+      "land": "CNY",
+      "titel": "M2 Money Supply y/y",
+      "impact": "Low",
+      "prognose": "7.1%",
+      "vorher": "7.1%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-14T04:02:00-05:00|CNY|New Loans": {
+      "datum": "2026-12-14T04:02:00-05:00",
+      "land": "CNY",
+      "titel": "New Loans",
+      "impact": "Low",
+      "prognose": "220B",
+      "vorher": "-100B",
       "actual": null,
       "notiz": null
     }

@@ -115,7 +115,7 @@
     "title": "USDA Corn Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1078.934",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -125,7 +125,7 @@
     "title": "USDA Soybean Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1265.376",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -135,7 +135,7 @@
     "title": "USDA Wheat Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "395.027",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -784,7 +784,7 @@
     "country": "USD",
     "title": "PCE Price Index MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -1293,6 +1293,36 @@
     "date": "2026-12-23T23:50:00.000Z",
     "country": "JPY",
     "title": "Stock Investment by Foreigners",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-24T00:00:00.000Z",
+    "country": "NZD",
+    "title": "New Zealand-Budget balance-Budget Cash Balance*",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-24T00:00:00.000Z",
+    "country": "NZD",
+    "title": "New Zealand-Budget balance-Net Debt Forecast*",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-24T00:00:00.000Z",
+    "country": "NZD",
+    "title": "New Zealand-Budget balance-OBEGAL Forecast*",
     "impact": "Low",
     "forecast": "",
     "previous": "",

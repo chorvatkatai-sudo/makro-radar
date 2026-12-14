@@ -1,11 +1,65 @@
 {
-  "stand": "2026-12-14T06:11:15.055Z",
+  "stand": "2026-12-14T21:54:24.313Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "RBC sees Canada's economy improving in 2027, forecasts another 50 bps from the BOC",
+      "link": "https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/",
+      "datum": "2026-12-14T20:28:37.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Goldman Sachs trims 2027 US GDP forecast to 2.0% from 2.3%",
+      "link": "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/",
+      "datum": "2026-12-14T20:05:30.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "New Zealand prices fall 3.4% year-over-year",
+      "link": "https://investinglive.com/news/new-zealand-prices-fall-3-4-year-over-year/",
+      "datum": "2026-12-14T18:36:11.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China's Xi: Protectionism won't make is more competitive",
+      "link": "https://investinglive.com/news/china-s-xi-protectionism-won-t-make-is-more-competitive/",
+      "datum": "2026-12-14T16:37:02.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump: We will discuss war, trade and peace at G20",
+      "link": "https://investinglive.com/news/trump-we-will-discuss-war-trade-and-peace-at-g20/",
+      "datum": "2026-12-14T16:25:16.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada Manufacturing Sales for October 2.0% vs 2.3% estimate",
+      "link": "https://investinglive.com/news/canada-manufacturing-sales-for-october-2-0-vs-2-3-estimate/",
+      "datum": "2026-12-14T13:31:20.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada November CPI 2.4% y/y vs 2.6% expected",
+      "link": "https://investinglive.com/news/canada-november-cpi-2-4-y-y-vs-2-6-expected/",
+      "datum": "2026-12-14T13:30:12.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European news wrap: Risk sentiment deteriorates; no clear catalyst except Trump's hawkish Iran remarks",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/",
+      "datum": "2026-12-14T12:31:15.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-106/",
+      "datum": "2026-12-14T07:16:06.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
@@ -25,64 +79,10 @@
       "datum": "2026-12-11T22:19:13.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "What’s on tap next week? US retail sales and three big central bank decisions",
-      "link": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
-      "datum": "2026-12-11T21:25:50.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "OpenAI introduces GPT 6.3 Astra",
-      "link": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
-      "datum": "2026-12-11T19:50:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US Senate advances funding bill to avert government shutdown",
-      "link": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/",
-      "datum": "2026-12-11T17:50:03.000Z"
-    },
-    {
       "quelle": "Fed",
       "titel": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "datum": "2026-12-11T16:00:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: US futures fight back as oil prices tumble",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
-      "datum": "2026-12-11T12:42:18.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
-      "link": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/",
-      "datum": "2026-12-11T09:51:35.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "The market selloff deepens but there's a bit of a twist today",
-      "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/",
-      "datum": "2026-12-11T08:33:23.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "French inflation falls back below 3% in November",
-      "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
-      "datum": "2026-12-11T07:45:43.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-105/",
-      "datum": "2026-12-11T07:28:27.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK economy loses steam in October as growth falls short of estimates",
-      "link": "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/",
-      "datum": "2026-12-11T07:00:48.000Z"
     },
     {
       "quelle": "Fed",

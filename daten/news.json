@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-13T06:08:33.672Z",
+  "stand": "2026-12-14T06:11:15.055Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold/",
+      "datum": "2026-12-14T04:36:42.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "NZ card spending drops 3.3% y/y in November as services sector stays stuck in low gear",
+      "link": "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/",
+      "datum": "2026-12-13T22:07:47.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
@@ -71,18 +83,6 @@
       "titel": "UK economy loses steam in October as growth falls short of estimates",
       "link": "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/",
       "datum": "2026-12-11T07:00:48.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-      "datum": "2026-12-11T04:45:32.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "NZ factories keep growing: PMI eases to 54.1 but new orders and jobs point higher",
-      "link": "https://investinglive.com/news/nz-factories-keep-growing-pmi-eases-to-54-1-but-new-orders-and-jobs-point-higher/",
-      "datum": "2026-12-10T21:37:53.000Z"
     },
     {
       "quelle": "Fed",

@@ -784,7 +784,7 @@
     "country": "USD",
     "title": "PCE Price Index MoM",
     "impact": "Medium",
-    "forecast": "0%",
+    "forecast": "",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"

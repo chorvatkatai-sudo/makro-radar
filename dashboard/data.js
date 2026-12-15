@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-14T21:54:24.971Z",
+ "erstellt": "2026-12-15T06:10:59.923Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -81,7 +81,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "-0.4%",
    "previous": "0.2%",
-   "actual": null
+   "actual": "-0.6%"
   },
   {
    "title": "Median CPI y/y",
@@ -90,7 +90,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "2.1%",
    "previous": "2.0%",
-   "actual": null
+   "actual": "2.0%"
   },
   {
    "title": "Trimmed CPI y/y",
@@ -99,7 +99,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "1.9%",
    "previous": "1.8%",
-   "actual": null
+   "actual": "1.7%"
   },
   {
    "title": "Core CPI m/m",
@@ -189,7 +189,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "5.0%",
    "previous": "4.8%",
-   "actual": null
+   "actual": "4.6%"
   },
   {
    "title": "NBS Press Conference",
@@ -207,7 +207,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "0.8%",
    "previous": "0.4%",
-   "actual": null
+   "actual": "0.5%"
   },
   {
    "title": "Unemployment Rate",
@@ -216,7 +216,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "5.1%",
    "previous": "5.1%",
-   "actual": null
+   "actual": "5.1%"
   },
   {
    "title": "German WPI m/m",
@@ -2991,79 +2991,79 @@ window.MAKRO_DATA = {
    "USD": {
     "stimmung": "bullisch",
     "score": 6,
-    "grund": "21-Monats-Hoch + Falken-Fed halten den Dollar oben, aber die Angst ebbt ab (VIX 26→23), Gold/Bitcoin erholen sich und die Woche brachte fallende US-Kurzzinsen = umkehranfällig."
+    "grund": "21-Monats-Hoch + Falken-Fed halten den Dollar oben; die US-Kurzzinsen fielen aber leicht = umkehranfällig. Nächste Tests: US-Erzeugerpreise heute, drei Notenbanken ab Donnerstag."
    },
    "EUR": {
     "stimmung": "neutral",
     "score": -1,
-    "grund": "Risk-off-Druck + mitgefallener Zins gegen EZB-Erhöhung Do + Rekord-Short-Squeeze = Waage."
+    "grund": "Dollar-Druck + mitgefallener Zins gegen Zins-Erhöhung der Europäischen Zentralbank am Donnerstag + Rekord-Short-Squeeze = Waage."
    },
    "GBP": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Keine eigene Story; BoE Do ist eine knappe Entscheidung (Markt neigt zur Erhöhung), UK-Inflation Mi."
+    "grund": "Keine eigene Story; heute Arbeitsmarkt, Mittwoch Inflation, Donnerstag knappe Zins-Entscheidung der Bank von England."
    },
    "JPY": {
     "stimmung": "neutral",
     "score": 2,
-    "grund": "Yen-Kurzzins fiel am wenigsten (relativer Zins-Rückenwind) + BoJ-Erhöhung Fr, bleibt aber sehr schwach nahe Intervention."
+    "grund": "Yen-Kurzzins fiel am wenigsten (relativer Rückenwind) + Zins-Erhöhung der Bank von Japan am Freitag, bleibt aber sehr schwach nahe Interventionszone."
    },
    "CHF": {
     "stimmung": "neutral",
     "score": -1,
-    "grund": "Dollar gewann das Hafen-Rennen, SNB hält 0%."
+    "grund": "Dollar gewann das Hafen-Rennen, Schweizer Notenbank hält 0%."
    },
    "CAD": {
     "stimmung": "bärisch",
     "score": -3,
-    "grund": "Klarster Verlierer außerhalb des Dollars: Kurzzins fiel am stärksten + Öl −3%; heute CAD-Inflation (zweiseitiges Risiko)."
+    "grund": "Inflation fiel überraschend stark (2,4%, Kern weich) → Zins-Pause wahrscheinlich; dazu Öl −6% + am stärksten gefallener Kurzzins = klarster Verlierer außerhalb des Dollars."
    },
    "AUD": {
     "stimmung": "neutral",
     "score": -1,
-    "grund": "Risk-off ebbt ab + extreme Short-Wette wird abgebaut (Teil-Squeeze) = Entlastung Richtung neutral."
+    "grund": "Chinas schwache Konjunktur bremst, aber die extreme Short-Wette wird kräftig abgebaut (Teil-Squeeze) = Waage nahe neutral."
    },
    "NZD": {
     "stimmung": "neutral",
     "score": -2,
-    "grund": "Risk-off-Verlierer gegen extreme Short-Wette (Squeeze); NZ-Wachstum Mi."
+    "grund": "Chinas Schwäche + wieder nervösere Börsen belasten; die extreme Short-Wette (Squeeze) bremst den Abwärtsdruck."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
     "score": -2,
-    "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; EZB-Erhöhung Do + Rekord-Short federn ab."
+    "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab."
    },
    {
     "paar": "GBP/USD",
     "score": -2,
-    "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; BoE-Entscheid Do knapp."
+    "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp."
    },
    {
     "paar": "USD/JPY",
     "score": -1,
-    "treiber": "Yen-Kurzzins fiel am wenigsten + BoJ-Erhöhung Fr + nachlassende Angst nimmt dem Dollar etwas Hafen-Vorteil; Intervention deckelt beide Seiten."
+    "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten."
    },
    {
     "paar": "AUD/USD",
     "score": -1,
-    "treiber": "Risk-off ebbt ab + extreme Short-Wette wird abgebaut = Entlastung für den Aussie."
+    "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral."
    },
    {
     "paar": "USD/CAD",
     "score": 3,
-    "treiber": "Klarster Dollar-Long: kanadischer Kurzzins fiel am stärksten + Öl schwach; heute CAD-Inflation als Risiko."
+    "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten."
    },
    {
     "paar": "USD/CHF",
     "score": 2,
-    "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, SNB 0%."
+    "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%."
    },
    {
     "paar": "NZD/USD",
     "score": -2,
-    "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) bremst."
+    "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst."
    }
   ],
   "wochenausblick": {
@@ -3180,20 +3180,21 @@ window.MAKRO_DATA = {
    "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
   ],
   "tagesnews": {
-   "stand": "2026-12-14",
-   "wochentag": "Montag",
-   "tenor": "Der Dollar bleibt nach dem Zins-Schock sehr stark (21-Monats-Hoch), doch die Börsen-Nervosität lässt nach; heute kommt Kanadas Inflation, ab Donnerstag entscheiden drei Notenbanken über die Zinsen.",
+   "stand": "2026-12-15",
+   "wochentag": "Dienstag",
+   "tenor": "Der Dollar hält sein Hoch; Kanadas Inflation fiel überraschend stark und Chinas Wirtschaft schwächelt. Heute US-Erzeugerpreise, ab Donnerstag drei Zins-Entscheide.",
    "heute": [
-    "🇨🇦 Heute 14:30 Wien: Kanadas Inflation (November). Erwartet wird ein Rückgang auf rund 2,5–2,9% im Jahr (von 3,1%). Die Kern-Werte bleiben aber zäh (Median ~2,0%, Trimmed ~1,9%) – das entscheidet, ob die kanadische Notenbank 2027 nochmal erhöht.",
-    "📊 Der Dollar hält sein 21-Monats-Hoch (Dollar-Index rund 105,5, siebte Gewinnwoche in Folge), gibt aber einen Hauch nach. Euro bei etwa 1,078, der Yen ist mit ~161,4 sehr schwach und nah an der Interventionszone.",
-    "😌 Die Panik vom Freitag ebbt leicht ab: Die Angst-Kennzahl der Börsen (VIX) fiel von 26 auf 23, Gold (~3.744$) und Bitcoin (~48.400$) erholen sich etwas.",
-    "📅 Es ist eine Doppel-Notenbank-Woche: Donnerstag Europa (Erhöhung erwartet) UND Großbritannien (knappe Entscheidung – Markt neigt inzwischen zur Erhöhung), Freitag früh Japan (Erhöhung auf 1,50% erwartet)."
+    "🇺🇸 Heute 14:30 Wien: US-Erzeugerpreise (PPI, November) – der wichtigste US-Termin der Woche. Erwartet wird ein leichtes Minus (−0,1% zum Vormonat). Kühl = passt zur zuletzt lauen Inflation; heiß = Rückenwind für den ohnehin starken Dollar.",
+    "🇨🇳 Heute früh: Chinas Wirtschaft schwächelt auf breiter Front – Industrie nur +4,6% (unter ~5% erwartet), Einzelhandel +0,5% (Autoverkäufe −20%), Investitionen fallen, kein neues Konjunkturpaket signalisiert. Das bremst die rohstoffnahen Währungen Australien- und Neuseeland-Dollar.",
+    "🇬🇧 Heute 08:00 Wien: britischer Arbeitsmarkt (Löhne + Arbeitslosenquote) – wichtig vor der knappen britischen Zins-Entscheidung am Donnerstag. (Wert bei Redaktionsschluss noch offen.)",
+    "📅 Ab Donnerstag die Doppel-Notenbank-Woche: Europa UND Großbritannien (Do), Japan Freitag früh (Erhöhung auf 1,50% erwartet)."
    ],
    "gestern": [
-    "🇺🇸 Rückblick: Die US-Notenbank hatte die Woche mit einem Knall beendet – Erhöhung auf 4,00–4,25% UND die Androhung von zwei weiteren Erhöhungen 2027. Die Börsen fielen rund 3%, das Geld floh in den Dollar.",
-    "💵 Besonderheit: Diesmal war der Dollar der sichere Hafen, Gold fiel über die Woche MIT (−2,9%) statt zu steigen.",
-    "📉 Feine Nuance: Über die Woche fielen die kurzen US-Zinsen netto – die Dollar-Stärke steht auf Angst-Flucht plus Falken-Notenbank, NICHT auf frischem Zinsvorsprung. Das macht sie anfällig, sobald die Nervosität nachlässt – genau das deutet sich am Wochenende an.",
-    "🛢️ Öl gab nach (−3%), was den kanadischen Dollar zusätzlich belastete; er ist aktuell der klarste Verlierer außerhalb des Dollars. Die extreme Wette gegen den Aussie wird dagegen gerade abgebaut (Teil-Squeeze)."
+    "🇨🇦 Gestern: Kanadas Inflation fiel überraschend kräftig auf 2,4% im Jahr (von 3,1%, erwartet 2,6%) – tiefster Stand seit Juni. Hauptgrund Benzin. Auch die zähen Kern-Werte gaben nach (Median 2,0%, Trimmed 1,7%). Das macht eine Zins-Pause der kanadischen Notenbank wahrscheinlich = schwächer für den „Loonie\".",
+    "🛢️ Öl bleibt der zweite Belaster für Kanada: Sorte WTI rund 77$ (−6% über die Woche). Laue Inflation + Öl + am stärksten gefallener Kurzzins = der kanadische Dollar ist der klarste Verlierer außerhalb des Dollars.",
+    "💵 Der Dollar hält sein 21-Monats-Hoch (Dollar-Index rund 106). Die kurzen US-Zinsen gaben zwar leicht nach, aber die Falken-Notenbank + Hafen-Nachfrage halten ihn oben.",
+    "📉 Positionierung: Die rekord-extreme Wette gegen den Australien-Dollar wird gerade kräftig abgebaut (Teil-Squeeze) – das „Pulverfass\" entschärft sich. Euro- und Kiwi-Wetten gegen die Währung bleiben aber erhöht.",
+    "😬 Die Börsen-Nervosität ist leicht zurück (Angst-Kennzahl VIX wieder bei ~24,6), Gold ~3.683$ und Bitcoin ~46.400$ etwas schwächer."
    ],
    "ausblick": [
     "⚠️ Doppel-Notenbank-Woche – drei Zins-Entscheide in zwei Tagen:",
@@ -4120,7 +4121,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -2,
    "score": -4,
    "cotExtrem": "erhoeht",
-   "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; EZB-Erhöhung Do + Rekord-Short federn ab.",
+   "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab.",
    "istCross": false
   },
   {
@@ -4131,7 +4132,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -5,
    "score": -7,
    "cotExtrem": null,
-   "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; BoE-Entscheid Do knapp.",
+   "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
    "istCross": false
   },
   {
@@ -4142,7 +4143,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -2,
    "score": -3,
    "cotExtrem": null,
-   "treiber": "Yen-Kurzzins fiel am wenigsten + BoJ-Erhöhung Fr + nachlassende Angst nimmt dem Dollar etwas Hafen-Vorteil; Intervention deckelt beide Seiten.",
+   "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
    "istCross": false
   },
   {
@@ -4153,7 +4154,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -12,
    "score": -13,
    "cotExtrem": null,
-   "treiber": "Risk-off ebbt ab + extreme Short-Wette wird abgebaut = Entlastung für den Aussie.",
+   "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral.",
    "istCross": false
   },
   {
@@ -4164,7 +4165,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 10,
    "score": 13,
    "cotExtrem": null,
-   "treiber": "Klarster Dollar-Long: kanadischer Kurzzins fiel am stärksten + Öl schwach; heute CAD-Inflation als Risiko.",
+   "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten.",
    "istCross": false
   },
   {
@@ -4175,7 +4176,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 8,
    "score": 10,
    "cotExtrem": null,
-   "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, SNB 0%.",
+   "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%.",
    "istCross": false
   },
   {
@@ -4186,7 +4187,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -5,
    "score": -7,
    "cotExtrem": "erhoeht",
-   "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) bremst.",
+   "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst.",
    "istCross": false
   },
   {
@@ -4235,7 +4236,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-14T21:54:24.323Z",
+  "stand": "2026-12-15T06:10:59.922Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 104,
   "gewertet": 47,
@@ -4726,10 +4727,10 @@ window.MAKRO_DATA = {
   },
   "CAD": {
    "ueber": 6,
-   "unter": 16,
+   "unter": 19,
    "gleich": 13,
-   "gesamt": 35,
-   "score": -10
+   "gesamt": 38,
+   "score": -13
   },
   "EUR": {
    "ueber": 0,
@@ -5366,6 +5367,36 @@ window.MAKRO_DATA = {
  },
  "historie": [
   {
+   "datum": "2026-12-14T08:30:00-05:00",
+   "land": "CAD",
+   "titel": "CPI m/m",
+   "impact": "High",
+   "prognose": "-0.4%",
+   "vorher": "0.2%",
+   "actual": "-0.6%",
+   "notiz": null
+  },
+  {
+   "datum": "2026-12-14T08:30:00-05:00",
+   "land": "CAD",
+   "titel": "Median CPI y/y",
+   "impact": "High",
+   "prognose": "2.1%",
+   "vorher": "2.0%",
+   "actual": "2.0%",
+   "notiz": null
+  },
+  {
+   "datum": "2026-12-14T08:30:00-05:00",
+   "land": "CAD",
+   "titel": "Trimmed CPI y/y",
+   "impact": "High",
+   "prognose": "1.9%",
+   "vorher": "1.8%",
+   "actual": "1.7%",
+   "notiz": null
+  },
+  {
    "datum": "2026-12-10T08:30:00-05:00",
    "land": "USD",
    "titel": "Core CPI m/m",
@@ -5934,36 +5965,6 @@ window.MAKRO_DATA = {
    "vorher": "0.3%",
    "actual": "0.3%",
    "notiz": null
-  },
-  {
-   "datum": "2026-10-14T08:30:00-04:00",
-   "land": "USD",
-   "titel": "Core CPI y/y",
-   "impact": "High",
-   "prognose": "2.5%",
-   "vorher": "2.4%",
-   "actual": "2.6%",
-   "notiz": null
-  },
-  {
-   "datum": "2026-10-14T08:30:00-04:00",
-   "land": "USD",
-   "titel": "CPI m/m",
-   "impact": "High",
-   "prognose": "0.6%",
-   "vorher": "0.4%",
-   "actual": "0.6%",
-   "notiz": null
-  },
-  {
-   "datum": "2026-10-14T08:30:00-04:00",
-   "land": "USD",
-   "titel": "CPI y/y",
-   "impact": "High",
-   "prognose": "3.6%",
-   "vorher": "3.4%",
-   "actual": "3.7%",
-   "notiz": "auto:TV cpiYoY (2026-10-14)"
   }
  ],
  "anzahlGespeichert": 2867

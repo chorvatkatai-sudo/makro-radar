@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-14T21:54:24.315Z",
+  "stand": "2026-12-15T06:10:59.903Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
@@ -11,7 +11,7 @@
       "tiltGesamt": -2,
       "score": -4,
       "cotExtrem": "erhoeht",
-      "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; EZB-Erhöhung Do + Rekord-Short federn ab.",
+      "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab.",
       "istCross": false
     },
     {
@@ -22,7 +22,7 @@
       "tiltGesamt": -5,
       "score": -7,
       "cotExtrem": null,
-      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; BoE-Entscheid Do knapp.",
+      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
       "istCross": false
     },
     {
@@ -33,7 +33,7 @@
       "tiltGesamt": -2,
       "score": -3,
       "cotExtrem": null,
-      "treiber": "Yen-Kurzzins fiel am wenigsten + BoJ-Erhöhung Fr + nachlassende Angst nimmt dem Dollar etwas Hafen-Vorteil; Intervention deckelt beide Seiten.",
+      "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
       "istCross": false
     },
     {
@@ -44,7 +44,7 @@
       "tiltGesamt": -12,
       "score": -13,
       "cotExtrem": null,
-      "treiber": "Risk-off ebbt ab + extreme Short-Wette wird abgebaut = Entlastung für den Aussie.",
+      "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral.",
       "istCross": false
     },
     {
@@ -55,7 +55,7 @@
       "tiltGesamt": 10,
       "score": 13,
       "cotExtrem": null,
-      "treiber": "Klarster Dollar-Long: kanadischer Kurzzins fiel am stärksten + Öl schwach; heute CAD-Inflation als Risiko.",
+      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten.",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 8,
       "score": 10,
       "cotExtrem": null,
-      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, SNB 0%.",
+      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%.",
       "istCross": false
     },
     {
@@ -77,7 +77,7 @@
       "tiltGesamt": -5,
       "score": -7,
       "cotExtrem": "erhoeht",
-      "treiber": "Risk-off-Verlierer; extreme Short-Wette (Squeeze) bremst.",
+      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst.",
       "istCross": false
     },
     {

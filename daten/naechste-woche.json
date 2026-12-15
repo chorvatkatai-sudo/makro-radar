@@ -1690,16 +1690,6 @@
     "quelle": "tradingview"
   },
   {
-    "date": "2026-12-24T21:30:00.000Z",
-    "country": "USD",
-    "title": "Fed Balance Sheet",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "6.74311 $",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
     "date": "2026-12-24T23:30:00.000Z",
     "country": "JPY",
     "title": "Tokyo CPI ex All Food and Energy MoM",

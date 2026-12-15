@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-15T06:10:59.903Z",
+  "stand": "2026-12-15T06:11:16.862Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
@@ -18,9 +18,9 @@
       "paar": "GBP/USD",
       "baseScore": -2,
       "tiltCot": -1,
-      "tiltZins": -4,
-      "tiltGesamt": -5,
-      "score": -7,
+      "tiltZins": -5,
+      "tiltGesamt": -6,
+      "score": -8,
       "cotExtrem": null,
       "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
       "istCross": false
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": -1,
       "tiltCot": -2,
-      "tiltZins": 0,
-      "tiltGesamt": -2,
-      "score": -3,
+      "tiltZins": -1,
+      "tiltGesamt": -3,
+      "score": -4,
       "cotExtrem": null,
       "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
       "istCross": false
@@ -40,9 +40,9 @@
       "paar": "AUD/USD",
       "baseScore": -1,
       "tiltCot": -4,
-      "tiltZins": -8,
-      "tiltGesamt": -12,
-      "score": -13,
+      "tiltZins": -7,
+      "tiltGesamt": -11,
+      "score": -12,
       "cotExtrem": null,
       "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral.",
       "istCross": false

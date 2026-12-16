@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-16T15:44:13.007Z",
+  "stand": "2026-12-16T17:51:26.183Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "NAHB housing market index for December 24 versus 25 estimate. Last month 25.",
+      "link": "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/",
+      "datum": "2026-12-16T15:00:18.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US October business inventories +0.7% vs +0.7% expected",
@@ -71,12 +77,6 @@
       "titel": "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
       "link": "https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/",
       "datum": "2026-12-16T07:00:21.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK inflation to offer one last test for the BOE before tomorrow",
-      "link": "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/",
-      "datum": "2026-12-16T05:06:19.000Z"
     },
     {
       "quelle": "Fed",

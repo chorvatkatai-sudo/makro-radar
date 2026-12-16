@@ -1,23 +1,23 @@
 {
-  "stand": "2026-12-15T06:11:17.205Z",
+  "stand": "2026-12-16T00:52:44.209Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
-    "faelle": 54,
-    "treffer": 30,
-    "quote": 56,
-    "schnittGerichtet": 0.057,
-    "schnittBetrag": 0.306,
-    "pWert": 0.497,
+    "faelle": 56,
+    "treffer": 32,
+    "quote": 57,
+    "schnittGerichtet": 0.063,
+    "schnittBetrag": 0.304,
+    "pWert": 0.35,
     "belastbar": false
   },
   "gesamtRoh": {
-    "faelle": 102,
-    "treffer": 57,
-    "quote": 56,
-    "schnittGerichtet": 0.058,
-    "schnittBetrag": 0.33,
-    "pWert": 0.276,
+    "faelle": 106,
+    "treffer": 61,
+    "quote": 58,
+    "schnittGerichtet": 0.062,
+    "schnittBetrag": 0.324,
+    "pWert": 0.145,
     "belastbar": false
   },
   "jeWaehrung": {
@@ -31,12 +31,12 @@
       "belastbar": false
     },
     "CAD": {
-      "faelle": 12,
-      "treffer": 10,
-      "quote": 83,
-      "schnittGerichtet": 0.198,
-      "schnittBetrag": 0.242,
-      "pWert": 0.039,
+      "faelle": 13,
+      "treffer": 11,
+      "quote": 85,
+      "schnittGerichtet": 0.189,
+      "schnittBetrag": 0.23,
+      "pWert": 0.022,
       "belastbar": true
     },
     "AUD": {
@@ -49,11 +49,11 @@
       "belastbar": false
     },
     "GBP": {
-      "faelle": 8,
-      "treffer": 4,
-      "quote": 50,
-      "schnittGerichtet": 0.006,
-      "schnittBetrag": 0.35,
+      "faelle": 9,
+      "treffer": 5,
+      "quote": 56,
+      "schnittGerichtet": 0.047,
+      "schnittBetrag": 0.352,
       "pWert": 1,
       "belastbar": false
     },
@@ -69,21 +69,21 @@
   },
   "jeKategorie": {
     "Inflation": {
-      "faelle": 24,
-      "treffer": 17,
-      "quote": 71,
-      "schnittGerichtet": 0.13,
-      "schnittBetrag": 0.28,
-      "pWert": 0.064,
-      "belastbar": false
+      "faelle": 25,
+      "treffer": 18,
+      "quote": 72,
+      "schnittGerichtet": 0.129,
+      "schnittBetrag": 0.272,
+      "pWert": 0.043,
+      "belastbar": true
     },
     "Arbeitsmarkt": {
-      "faelle": 12,
-      "treffer": 7,
-      "quote": 58,
-      "schnittGerichtet": 0.042,
-      "schnittBetrag": 0.315,
-      "pWert": 0.774,
+      "faelle": 13,
+      "treffer": 8,
+      "quote": 62,
+      "schnittGerichtet": 0.067,
+      "schnittBetrag": 0.319,
+      "pWert": 0.581,
       "belastbar": false
     },
     "Wachstum & Konsum": {
@@ -116,12 +116,12 @@
       "belastbar": false
     },
     "CAD": {
-      "faelle": 20,
-      "treffer": 15,
-      "quote": 75,
-      "schnittGerichtet": 0.16,
-      "schnittBetrag": 0.23,
-      "pWert": 0.041,
+      "faelle": 23,
+      "treffer": 18,
+      "quote": 78,
+      "schnittGerichtet": 0.15,
+      "schnittBetrag": 0.211,
+      "pWert": 0.011,
       "belastbar": true
     },
     "AUD": {
@@ -134,11 +134,11 @@
       "belastbar": false
     },
     "GBP": {
-      "faelle": 8,
-      "treffer": 4,
-      "quote": 50,
-      "schnittGerichtet": 0.006,
-      "schnittBetrag": 0.35,
+      "faelle": 9,
+      "treffer": 5,
+      "quote": 56,
+      "schnittGerichtet": 0.047,
+      "schnittBetrag": 0.352,
       "pWert": 1,
       "belastbar": false
     },
@@ -153,24 +153,6 @@
     }
   },
   "letzte": [
-    {
-      "datum": "2026-11-06",
-      "land": "CAD",
-      "titel": "Employment Change (+1 weitere)",
-      "ueberraschung": "niedriger",
-      "erwartet": "schwächer",
-      "bewegung": -0.257,
-      "wieErwartet": true
-    },
-    {
-      "datum": "2026-11-06",
-      "land": "USD",
-      "titel": "Average Hourly Earnings m/m (+2 weitere)",
-      "ueberraschung": "hoeher",
-      "erwartet": "stärker",
-      "bewegung": -0.297,
-      "wieErwartet": false
-    },
     {
       "datum": "2026-11-10",
       "land": "USD",
@@ -241,6 +223,24 @@
       "ueberraschung": "niedriger",
       "erwartet": "schwächer",
       "bewegung": -0.48,
+      "wieErwartet": true
+    },
+    {
+      "datum": "2026-12-14",
+      "land": "CAD",
+      "titel": "CPI m/m (+2 weitere)",
+      "ueberraschung": "niedriger",
+      "erwartet": "schwächer",
+      "bewegung": -0.086,
+      "wieErwartet": true
+    },
+    {
+      "datum": "2026-12-15",
+      "land": "GBP",
+      "titel": "Unemployment Rate",
+      "ueberraschung": "hoeher",
+      "erwartet": "schwächer",
+      "bewegung": -0.371,
       "wieErwartet": true
     }
   ]

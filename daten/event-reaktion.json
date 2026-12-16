@@ -1,23 +1,23 @@
 {
-  "stand": "2026-12-16T06:11:08.555Z",
+  "stand": "2026-12-16T15:44:13.490Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
-    "faelle": 56,
-    "treffer": 32,
-    "quote": 57,
-    "schnittGerichtet": 0.063,
-    "schnittBetrag": 0.304,
-    "pWert": 0.35,
+    "faelle": 57,
+    "treffer": 33,
+    "quote": 58,
+    "schnittGerichtet": 0.07,
+    "schnittBetrag": 0.307,
+    "pWert": 0.289,
     "belastbar": false
   },
   "gesamtRoh": {
-    "faelle": 106,
-    "treffer": 61,
+    "faelle": 107,
+    "treffer": 62,
     "quote": 58,
-    "schnittGerichtet": 0.062,
-    "schnittBetrag": 0.324,
-    "pWert": 0.145,
+    "schnittGerichtet": 0.066,
+    "schnittBetrag": 0.325,
+    "pWert": 0.122,
     "belastbar": false
   },
   "jeWaehrung": {
@@ -49,12 +49,12 @@
       "belastbar": false
     },
     "GBP": {
-      "faelle": 9,
-      "treffer": 5,
-      "quote": 56,
-      "schnittGerichtet": 0.047,
-      "schnittBetrag": 0.352,
-      "pWert": 1,
+      "faelle": 10,
+      "treffer": 6,
+      "quote": 60,
+      "schnittGerichtet": 0.093,
+      "schnittBetrag": 0.368,
+      "pWert": 0.754,
       "belastbar": false
     },
     "NZD": {
@@ -69,12 +69,12 @@
   },
   "jeKategorie": {
     "Inflation": {
-      "faelle": 25,
-      "treffer": 18,
-      "quote": 72,
-      "schnittGerichtet": 0.129,
-      "schnittBetrag": 0.272,
-      "pWert": 0.043,
+      "faelle": 26,
+      "treffer": 19,
+      "quote": 73,
+      "schnittGerichtet": 0.143,
+      "schnittBetrag": 0.281,
+      "pWert": 0.029,
       "belastbar": true
     },
     "Arbeitsmarkt": {
@@ -134,12 +134,12 @@
       "belastbar": false
     },
     "GBP": {
-      "faelle": 9,
-      "treffer": 5,
-      "quote": 56,
-      "schnittGerichtet": 0.047,
-      "schnittBetrag": 0.352,
-      "pWert": 1,
+      "faelle": 10,
+      "treffer": 6,
+      "quote": 60,
+      "schnittGerichtet": 0.093,
+      "schnittBetrag": 0.368,
+      "pWert": 0.754,
       "belastbar": false
     },
     "NZD": {
@@ -153,15 +153,6 @@
     }
   },
   "letzte": [
-    {
-      "datum": "2026-11-10",
-      "land": "USD",
-      "titel": "Core CPI m/m (+1 weitere)",
-      "ueberraschung": "hoeher",
-      "erwartet": "stärker",
-      "bewegung": 0.791,
-      "wieErwartet": true
-    },
     {
       "datum": "2026-11-12",
       "land": "GBP",
@@ -241,6 +232,15 @@
       "ueberraschung": "hoeher",
       "erwartet": "schwächer",
       "bewegung": -0.371,
+      "wieErwartet": true
+    },
+    {
+      "datum": "2026-12-16",
+      "land": "GBP",
+      "titel": "CPI y/y",
+      "ueberraschung": "niedriger",
+      "erwartet": "schwächer",
+      "bewegung": -0.508,
       "wieErwartet": true
     }
   ]

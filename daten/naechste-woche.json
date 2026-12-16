@@ -344,7 +344,7 @@
     "country": "USD",
     "title": "CB Consumer Confidence",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "98.2",
     "previous": "103.3",
     "actual": null,
     "quelle": "tradingview"
@@ -605,7 +605,7 @@
     "title": "MBA 5/1 ARM Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.15%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -615,7 +615,7 @@
     "title": "MBA 5/1 ARM Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.56%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -625,7 +625,7 @@
     "title": "MBA 15-Year Mortgage Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.59%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -635,7 +635,7 @@
     "title": "MBA 15-Year Mortgage Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.83%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -645,7 +645,7 @@
     "title": "MBA 15-Year Mortgage Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.97%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -655,7 +655,7 @@
     "title": "MBA Mortgage Applications",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.9%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -665,7 +665,7 @@
     "title": "MBA 30-Year Mortgage Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "7.32%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -675,7 +675,7 @@
     "title": "MBA Mortgage Market Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "200.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -685,7 +685,7 @@
     "title": "MBA Purchase Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "148.7",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -695,7 +695,7 @@
     "title": "MBA Mortgage Refinance Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "502.7",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -705,7 +705,7 @@
     "title": "MBA 5/1 ARM Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "1.1%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -784,7 +784,7 @@
     "country": "USD",
     "title": "PCE Price Index MoM",
     "impact": "Medium",
-    "forecast": "0%",
+    "forecast": "0.1%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -864,7 +864,7 @@
     "country": "USD",
     "title": "GDP Growth Rate QoQ Final",
     "impact": "High",
-    "forecast": "",
+    "forecast": "4.3%",
     "previous": "2.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -944,7 +944,7 @@
     "country": "USD",
     "title": "Durable Goods Orders MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "-0.3%",
     "previous": "0.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -954,7 +954,7 @@
     "country": "USD",
     "title": "Durable Goods Orders Ex Transp MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0.5%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -1025,7 +1025,7 @@
     "title": "EIA Cushing Crude Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.257",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1035,7 +1035,7 @@
     "title": "EIA Crude Oil Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-1.69",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1045,7 +1045,7 @@
     "title": "EIA Refinery Crude Runs Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.272",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1055,7 +1055,7 @@
     "title": "EIA Distillate Fuel Production Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.024",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1075,7 +1075,7 @@
     "title": "EIA Crude Oil Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "-2.074",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1085,7 +1085,7 @@
     "title": "EIA Distillate Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.637",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1095,7 +1095,7 @@
     "title": "EIA Gasoline Stocks Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "3.109",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1105,7 +1105,7 @@
     "title": "EIA Heating Oil Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.159",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1115,7 +1115,7 @@
     "title": "United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.001",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1125,7 +1125,7 @@
     "title": "EIA Product Imports Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.195",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1135,7 +1135,7 @@
     "title": "EIA Refinery Utilization Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.8%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1145,7 +1145,7 @@
     "title": "EIA Crude Oil Exports Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.746",
     "actual": null,
     "quelle": "tradingview"
   },

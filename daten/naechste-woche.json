@@ -1310,6 +1310,16 @@
     "quelle": "tradingview"
   },
   {
+    "date": "2026-12-24T05:00:00.000Z",
+    "country": "JPY",
+    "title": "Chain Store Sales YoY",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "1.4%",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
     "date": "2026-12-24T13:30:00.000Z",
     "country": "USD",
     "title": "USDA Beef Net Export Sales",

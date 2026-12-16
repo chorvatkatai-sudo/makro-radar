@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T00:52:43.724Z",
+  "stand": "2026-12-16T06:10:39.301Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
@@ -38,13 +38,13 @@
     },
     {
       "paar": "AUD/USD",
-      "baseScore": -1,
+      "baseScore": 0,
       "tiltCot": -4,
       "tiltZins": -5,
       "tiltGesamt": -9,
-      "score": -10,
+      "score": -9,
       "cotExtrem": null,
-      "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral.",
+      "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar.",
       "istCross": false
     },
     {

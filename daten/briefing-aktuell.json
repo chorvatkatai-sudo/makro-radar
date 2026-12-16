@@ -44,8 +44,8 @@
     },
     "AUD": {
       "stimmung": "neutral",
-      "score": -1,
-      "grund": "Chinas schwache Konjunktur bremst, aber die extreme Short-Wette wird kräftig abgebaut (Teil-Squeeze) = Waage nahe neutral."
+      "score": 0,
+      "grund": "Chinas schwache Konjunktur bremst, aber die rekord-extreme Short-Wette wird gerade in großem Stil aufgelöst (kräftiger Teil-Squeeze) = Waage, nahe neutral."
     },
     "NZD": {
       "stimmung": "neutral",
@@ -71,8 +71,8 @@
     },
     {
       "paar": "AUD/USD",
-      "score": -1,
-      "treiber": "Chinas Schwäche bremst, aber der Abbau der extremen Short-Wette (Teil-Squeeze) entlastet = nahe neutral."
+      "score": 0,
+      "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar."
     },
     {
       "paar": "USD/CAD",
@@ -204,21 +204,20 @@
     "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
   ],
   "tagesnews": {
-    "stand": "2026-12-15",
-    "wochentag": "Dienstag",
-    "tenor": "Der Dollar hält sein Hoch; Kanadas Inflation fiel überraschend stark und Chinas Wirtschaft schwächelt. Heute US-Erzeugerpreise, ab Donnerstag drei Zins-Entscheide.",
+    "stand": "2026-12-16",
+    "wochentag": "Mittwoch",
+    "tenor": "Der Dollar hält sein 21-Monats-Hoch. Heute britische Inflation und US-Einzelhandel – ab morgen drei Zins-Entscheide: Europa und Großbritannien am Donnerstag, Japan am Freitag.",
     "heute": [
-      "🇺🇸 Heute 14:30 Wien: US-Erzeugerpreise (PPI, November) – der wichtigste US-Termin der Woche. Erwartet wird ein leichtes Minus (−0,1% zum Vormonat). Kühl = passt zur zuletzt lauen Inflation; heiß = Rückenwind für den ohnehin starken Dollar.",
-      "🇨🇳 Heute früh: Chinas Wirtschaft schwächelt auf breiter Front – Industrie nur +4,6% (unter ~5% erwartet), Einzelhandel +0,5% (Autoverkäufe −20%), Investitionen fallen, kein neues Konjunkturpaket signalisiert. Das bremst die rohstoffnahen Währungen Australien- und Neuseeland-Dollar.",
-      "🇬🇧 Heute 08:00 Wien: britischer Arbeitsmarkt (Löhne + Arbeitslosenquote) – wichtig vor der knappen britischen Zins-Entscheidung am Donnerstag. (Wert bei Redaktionsschluss noch offen.)",
-      "📅 Ab Donnerstag die Doppel-Notenbank-Woche: Europa UND Großbritannien (Do), Japan Freitag früh (Erhöhung auf 1,50% erwartet)."
+      "🇬🇧 Heute 08:00 Wien: britische Inflation (November). Erwartet werden rund 3,7% im Jahr. Das ist der letzte große Hinweis vor der knappen britischen Zins-Entscheidung morgen – kühler = weniger Erhöhungsdruck, heißer = Rückenwind für eine Erhöhung.",
+      "🇺🇸 Heute 14:30 Wien: US-Einzelhandel (November) – zeigt, wie kauffreudig die US-Verbraucher im Weihnachtsgeschäft sind. Stark = stützt den ohnehin festen Dollar.",
+      "🇬🇧 Heute außerdem: erste britische Stimmungsindikatoren aus der Wirtschaft (Einkaufsmanager-Umfragen).",
+      "📅 Ab morgen der Höhepunkt: Europäische Zentralbank UND Bank von England am Donnerstag, Bank von Japan am Freitag früh (jeweils Erhöhung erwartet – beim Pfund ist es ein Münzwurf)."
     ],
     "gestern": [
-      "🇨🇦 Gestern: Kanadas Inflation fiel überraschend kräftig auf 2,4% im Jahr (von 3,1%, erwartet 2,6%) – tiefster Stand seit Juni. Hauptgrund Benzin. Auch die zähen Kern-Werte gaben nach (Median 2,0%, Trimmed 1,7%). Das macht eine Zins-Pause der kanadischen Notenbank wahrscheinlich = schwächer für den „Loonie\".",
-      "🛢️ Öl bleibt der zweite Belaster für Kanada: Sorte WTI rund 77$ (−6% über die Woche). Laue Inflation + Öl + am stärksten gefallener Kurzzins = der kanadische Dollar ist der klarste Verlierer außerhalb des Dollars.",
-      "💵 Der Dollar hält sein 21-Monats-Hoch (Dollar-Index rund 106). Die kurzen US-Zinsen gaben zwar leicht nach, aber die Falken-Notenbank + Hafen-Nachfrage halten ihn oben.",
-      "📉 Positionierung: Die rekord-extreme Wette gegen den Australien-Dollar wird gerade kräftig abgebaut (Teil-Squeeze) – das „Pulverfass\" entschärft sich. Euro- und Kiwi-Wetten gegen die Währung bleiben aber erhöht.",
-      "😬 Die Börsen-Nervosität ist leicht zurück (Angst-Kennzahl VIX wieder bei ~24,6), Gold ~3.683$ und Bitcoin ~46.400$ etwas schwächer."
+      "🇺🇸 Gestern: US-Erzeugerpreise (Großhandels-Inflation) kamen gemischt. Die Schlagzeile FIEL −0,1% im Monat (erste Senkung seit fünf Monaten, billiges Benzin −15,6%; im Jahr nur noch 5,7% statt 6,3%) – ABER die Kernrate stieg mit +0,4% doppelt so stark wie die erwarteten +0,2% = hartnäckiger Kern.",
+      "💵 Der Dollar bleibt fest auf dem 21-Monats-Hoch (Dollar-Index rund 106). Grund: Die Wetten auf eine straffe US-Notenbank sind über die Woche sogar noch gestiegen, dazu hält die Börsen-Nervosität eine Hafen-Nachfrage am Leben.",
+      "📉 Positionierung: Die rekord-extreme Wette gegen den Australien-Dollar wird gerade in großem Stil aufgelöst (das „Pulverfass“ entschärft sich kräftig). Gegen Euro und Neuseeland-Dollar bleiben die Wetten dagegen extrem hoch (Rückschlag-/Squeeze-Gefahr).",
+      "😬 Risikostimmung angespannt: Das Angst-Barometer (VIX) liegt bei rund 25, Gold ~3.720$ und Bitcoin ~44.300$ sind schwächer. Öl bleibt mit WTI rund 76$ (−7% über die Woche) billig = weiter Gegenwind für den kanadischen Dollar."
     ],
     "ausblick": [
       "⚠️ Doppel-Notenbank-Woche – drei Zins-Entscheide in zwei Tagen:",

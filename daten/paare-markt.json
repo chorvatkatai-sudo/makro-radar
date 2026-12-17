@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T23:53:55.652Z",
+  "stand": "2026-12-17T06:12:11.322Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
@@ -11,18 +11,18 @@
       "tiltGesamt": -1,
       "score": -3,
       "cotExtrem": "erhoeht",
-      "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab.",
+      "treiber": "Dollar-Hoch lastet; heute Europäische Zentralbank mit taubenhaftem Ton-Risiko trotz Erhöhung, dagegen Short-Squeeze-Puffer = kleiner Minus.",
       "istCross": false
     },
     {
       "paar": "GBP/USD",
-      "baseScore": -2,
+      "baseScore": -3,
       "tiltCot": -1,
       "tiltZins": -6,
       "tiltGesamt": -7,
-      "score": -9,
+      "score": -10,
       "cotExtrem": null,
-      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
+      "treiber": "Dollar-Stärke + kühlere britische Inflation + Pfund-Kurzzins fiel am stärksten; heute knappe Bank-von-England-Entscheidung.",
       "istCross": false
     },
     {
@@ -33,18 +33,18 @@
       "tiltGesamt": -3,
       "score": -4,
       "cotExtrem": null,
-      "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
+      "treiber": "Yen-Kurzzins-Resilienz + Erhöhung der Bank von Japan morgen + Abbau der überfüllten Yen-Long lösen den Yen vom Dollar-Block; Interventions-Deckel nahe 160.",
       "istCross": false
     },
     {
       "paar": "AUD/USD",
-      "baseScore": 0,
+      "baseScore": -1,
       "tiltCot": -3,
       "tiltZins": -5,
       "tiltGesamt": -8,
-      "score": -8,
+      "score": -9,
       "cotExtrem": null,
-      "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar.",
+      "treiber": "China-Schwäche + gefallener Kurzzins; der frühere Short-Squeeze-Puffer hat sich stark entladen.",
       "istCross": false
     },
     {
@@ -55,7 +55,7 @@
       "tiltGesamt": 10,
       "score": 13,
       "cotExtrem": null,
-      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten.",
+      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause) + billiges Öl.",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 9,
       "score": 11,
       "cotExtrem": null,
-      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%.",
+      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%; nachlassende Angst nimmt Franken-Hafen-Bid.",
       "istCross": false
     },
     {
@@ -77,16 +77,16 @@
       "tiltGesamt": -4,
       "score": -6,
       "cotExtrem": null,
-      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst.",
+      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; erhöhte Short-Wette federt ab.",
       "istCross": false
     },
     {
       "paar": "EUR/GBP",
-      "baseScore": 0,
+      "baseScore": 1,
       "tiltCot": -1,
       "tiltZins": 7,
       "tiltGesamt": 6,
-      "score": 6,
+      "score": 7,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

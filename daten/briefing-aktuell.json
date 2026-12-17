@@ -14,80 +14,80 @@
   "waehrungen": {
     "USD": {
       "stimmung": "bullisch",
-      "score": 6,
-      "grund": "21-Monats-Hoch + Falken-Fed halten den Dollar oben; die US-Kurzzinsen fielen aber leicht = umkehranfällig. Nächste Tests: US-Erzeugerpreise heute, drei Notenbanken ab Donnerstag."
+      "score": 5,
+      "grund": "21-Monats-Hoch + Falken-Fed halten den Dollar oben; ABER alle US-Kurzzinsen fielen diese Woche und das Angst-Barometer sinkt → Stärke ist flucht-/tongetrieben, nicht zinsgetrieben = umkehranfällig. Heute Nachmittag Zins-Entscheide als Zweiweg-Risiko."
     },
     "EUR": {
       "stimmung": "neutral",
       "score": -1,
-      "grund": "Dollar-Druck + mitgefallener Zins gegen Zins-Erhöhung der Europäischen Zentralbank am Donnerstag + Rekord-Short-Squeeze = Waage."
+      "grund": "Heute Europäische Zentralbank: Erhöhung auf 2,75% eingepreist, aber taubenhaftes Ton-Risiko wegen kühler Inflation (3,7%) könnte den Euro trotz Erhöhung drücken; dagegen federt die erhöhte Short-Wette (Squeeze) ab = Waage."
     },
     "GBP": {
-      "stimmung": "neutral",
-      "score": 0,
-      "grund": "Keine eigene Story; heute Arbeitsmarkt, Mittwoch Inflation, Donnerstag knappe Zins-Entscheidung der Bank von England."
+      "stimmung": "bärisch",
+      "score": -3,
+      "grund": "Kühlere Inflation (3,6%) + schwächerer Arbeitsmarkt (4,7%) + der Pfund-Kurzzins fiel diese Woche am STÄRKSTEN = klarster Zins-Gegenwind; heute knappe Bank-von-England-Entscheidung (Halten vs. Erhöhung)."
     },
     "JPY": {
       "stimmung": "neutral",
       "score": 2,
-      "grund": "Yen-Kurzzins fiel am wenigsten (relativer Rückenwind) + Zins-Erhöhung der Bank von Japan am Freitag, bleibt aber sehr schwach nahe Interventionszone."
+      "grund": "Yen-Kurzzins fiel am WENIGSTEN (relativer Rückenwind) + Erhöhung der Bank von Japan morgen + die überfüllte Long-Wette wird abgebaut (Reversal-Risiko sinkt); dagegen schwach nahe 160 mit Interventions-Deckel = löst den Yen vom Dollar-Block."
     },
     "CHF": {
       "stimmung": "neutral",
       "score": -1,
-      "grund": "Dollar gewann das Hafen-Rennen, Schweizer Notenbank hält 0%."
+      "grund": "Dollar gewann das Hafen-Rennen, Schweizer Notenbank hält 0%, und das nachlassende Angst-Barometer nimmt dem Franken etwas Hafen-Nachfrage; Franken-Kurzzins fiel kräftig."
     },
     "CAD": {
       "stimmung": "bärisch",
       "score": -3,
-      "grund": "Inflation fiel überraschend stark (2,4%, Kern weich) → Zins-Pause wahrscheinlich; dazu Öl −6% + am stärksten gefallener Kurzzins = klarster Verlierer außerhalb des Dollars."
+      "grund": "Klarster Nicht-Dollar-Verlierer: Inflation überraschend schwach (Kernmaße unter Ziel → Zins-Pause) + Öl rund 4% billiger diese Woche; Kurzzins fiel deutlich."
     },
     "AUD": {
       "stimmung": "neutral",
-      "score": 0,
-      "grund": "Chinas schwache Konjunktur bremst, aber die rekord-extreme Short-Wette wird gerade in großem Stil aufgelöst (kräftiger Teil-Squeeze) = Waage, nahe neutral."
+      "score": -1,
+      "grund": "Chinas schwache Konjunktur bremst + Kurzzins fiel kräftig; die rekord-extreme Short-Wette, die zuletzt als Puffer wirkte, wurde stark aufgelöst = weniger Squeeze-Rückenwind."
     },
     "NZD": {
       "stimmung": "neutral",
       "score": -2,
-      "grund": "Chinas Schwäche + wieder nervösere Börsen belasten; die extreme Short-Wette (Squeeze) bremst den Abwärtsdruck."
+      "grund": "Chinas Schwäche + nervösere Börsen belasten; die noch erhöhte Short-Wette (Squeeze-Puffer) federt ab = kleiner Minus-Score."
     }
   },
   "paare": [
     {
       "paar": "EUR/USD",
       "score": -2,
-      "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab."
+      "treiber": "Dollar-Hoch lastet; heute Europäische Zentralbank mit taubenhaftem Ton-Risiko trotz Erhöhung, dagegen Short-Squeeze-Puffer = kleiner Minus."
     },
     {
       "paar": "GBP/USD",
-      "score": -2,
-      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp."
+      "score": -3,
+      "treiber": "Dollar-Stärke + kühlere britische Inflation + Pfund-Kurzzins fiel am stärksten; heute knappe Bank-von-England-Entscheidung."
     },
     {
       "paar": "USD/JPY",
       "score": -1,
-      "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten."
+      "treiber": "Yen-Kurzzins-Resilienz + Erhöhung der Bank von Japan morgen + Abbau der überfüllten Yen-Long lösen den Yen vom Dollar-Block; Interventions-Deckel nahe 160."
     },
     {
       "paar": "AUD/USD",
-      "score": 0,
-      "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar."
+      "score": -1,
+      "treiber": "China-Schwäche + gefallener Kurzzins; der frühere Short-Squeeze-Puffer hat sich stark entladen."
     },
     {
       "paar": "USD/CAD",
       "score": 3,
-      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten."
+      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause) + billiges Öl."
     },
     {
       "paar": "USD/CHF",
       "score": 2,
-      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%."
+      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%; nachlassende Angst nimmt Franken-Hafen-Bid."
     },
     {
       "paar": "NZD/USD",
       "score": -2,
-      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst."
+      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; erhöhte Short-Wette federt ab."
     }
   ],
   "wochenausblick": {
@@ -204,27 +204,26 @@
     "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
   ],
   "tagesnews": {
-    "stand": "2026-12-16",
-    "wochentag": "Mittwoch",
-    "tenor": "Der Dollar hält sein 21-Monats-Hoch. Heute britische Inflation und US-Einzelhandel – ab morgen drei Zins-Entscheide: Europa und Großbritannien am Donnerstag, Japan am Freitag.",
+    "stand": "2026-12-17",
+    "wochentag": "Donnerstag",
+    "tenor": "Heute ist der große Zins-Tag: Am Nachmittag entscheiden die Notenbanken Großbritanniens und Europas, morgen früh Japan. Der Dollar steht so hoch wie seit 21 Monaten nicht mehr.",
     "heute": [
-      "🇬🇧 Heute 08:00 Wien: britische Inflation (November). Erwartet werden rund 3,7% im Jahr. Das ist der letzte große Hinweis vor der knappen britischen Zins-Entscheidung morgen – kühler = weniger Erhöhungsdruck, heißer = Rückenwind für eine Erhöhung.",
-      "🇺🇸 Heute 14:30 Wien: US-Einzelhandel (November) – zeigt, wie kauffreudig die US-Verbraucher im Weihnachtsgeschäft sind. Stark = stützt den ohnehin festen Dollar.",
-      "🇬🇧 Heute außerdem: erste britische Stimmungsindikatoren aus der Wirtschaft (Einkaufsmanager-Umfragen).",
-      "📅 Ab morgen der Höhepunkt: Europäische Zentralbank UND Bank von England am Donnerstag, Bank von Japan am Freitag früh (jeweils Erhöhung erwartet – beim Pfund ist es ein Münzwurf)."
+      "🇬🇧 14:00 Wien: Bank von England. Knapp wie ein Münzwurf – Halten bei 4,00% oder noch eine Erhöhung auf 4,25%. Die gestern kühlere Inflation (3,6%) und der etwas schwächere Arbeitsmarkt (Quote 4,7%) sprechen eher fürs Halten; das straffe Welt-Umfeld hält die Erhöhung aber im Spiel.",
+      "🇪🇺 15:15 Wien: Europäische Zentralbank. Eine Erhöhung auf 2,75% Einlagensatz gilt als so gut wie sicher (~99%). Entscheidend ist der TON: Deutet man für März eine weitere Erhöhung an (Richtung 3,00%) oder ist die Runde zu Ende? Die zuletzt kühle Euro-Inflation (3,7%) erlaubt eine vorsichtig-taubenhafte Linie – dann bekäme der Euro Gegenwind trotz Erhöhung.",
+      "🇯🇵 Vorschau morgen früh: Die Bank von Japan dürfte auf 1,50% erhöhen = das Yen-Ereignis der Woche. Der Yen ist schwach nahe 160–161 (Interventionszone) – gespaltene Abstimmung oder vorsichtiger Ton könnten die Wirkung nehmen.",
+      "💵 Der Dollar hält sein 21-Monats-Hoch (Index ~106,6), ABER: Über die Woche fielen alle Kurzzinsen und das Angst-Barometer sinkt (von 26 auf knapp 24). Die Stärke steht also auf Angst-Flucht + Falken-Fed, nicht auf frischem Zinsvorsprung = umkehranfällig, wenn die Nervosität weiter nachlässt."
     ],
     "gestern": [
-      "🇺🇸 Gestern: US-Erzeugerpreise (Großhandels-Inflation) kamen gemischt. Die Schlagzeile FIEL −0,1% im Monat (erste Senkung seit fünf Monaten, billiges Benzin −15,6%; im Jahr nur noch 5,7% statt 6,3%) – ABER die Kernrate stieg mit +0,4% doppelt so stark wie die erwarteten +0,2% = hartnäckiger Kern.",
-      "💵 Der Dollar bleibt fest auf dem 21-Monats-Hoch (Dollar-Index rund 106). Grund: Die Wetten auf eine straffe US-Notenbank sind über die Woche sogar noch gestiegen, dazu hält die Börsen-Nervosität eine Hafen-Nachfrage am Leben.",
-      "📉 Positionierung: Die rekord-extreme Wette gegen den Australien-Dollar wird gerade in großem Stil aufgelöst (das „Pulverfass“ entschärft sich kräftig). Gegen Euro und Neuseeland-Dollar bleiben die Wetten dagegen extrem hoch (Rückschlag-/Squeeze-Gefahr).",
-      "😬 Risikostimmung angespannt: Das Angst-Barometer (VIX) liegt bei rund 25, Gold ~3.720$ und Bitcoin ~44.300$ sind schwächer. Öl bleibt mit WTI rund 76$ (−7% über die Woche) billig = weiter Gegenwind für den kanadischen Dollar."
+      "🇬🇧 Gestern: Britische Inflation November 3,6% im Jahr – einen Tick KÜHLER als die erwarteten ~3,7–3,9%. Dazu stieg die Arbeitslosenquote auf 4,7%. Beides nimmt etwas Druck von der Zins-Entscheidung heute.",
+      "🇺🇸 Gestern: US-Einzelhandel November flach bei 0% (genau wie erwartet) – der US-Konsument tritt im Weihnachtsgeschäft auf der Stelle.",
+      "🇺🇸 Dienstag: US-Erzeugerpreise gemischt – Schlagzeile −0,1% im Monat (billiges Benzin), aber die Kernrate +0,4% doppelt so stark wie erwartet = hartnäckiger Preis-Kern im Hintergrund.",
+      "📉 Positionierung (Terminmärkte): Die zuletzt REKORD-extreme Wette gegen den Australien-Dollar wurde stark aufgelöst – das frühere Rückschlag-/Squeeze-Risiko dort hat sich kräftig entladen. Gegen den Euro bleibt die Short-Wette dagegen erhöht.",
+      "🛢️ Öl weiter billig (WTI ~79$, −4% über die Woche) = Gegenwind für den kanadischen Dollar; Montag kam dazu Kanadas Inflation überraschend schwach (Kernmaße 1,7–2,0% unter Ziel)."
     ],
     "ausblick": [
-      "⚠️ Doppel-Notenbank-Woche – drei Zins-Entscheide in zwei Tagen:",
-      "🇨🇦 Montag 14:30 Wien: kanadische Inflation. 🇬🇧🇺🇸 Dienstag: britischer Arbeitsmarkt (09:00) + US-Erzeugerpreise (14:30, erwartet −0,2% im Monat).",
-      "🇬🇧🇺🇸🇳🇿🇦🇺 Mittwoch: britische Inflation (erwartet 3,7% im Jahr) + US-Einzelhandel (14:30) + neuseeländisches Wachstum + Australien-Arbeitsmarkt.",
-      "🏦 Donnerstag ist der Höhepunkt: Bank von England 13:00 (knapp – Erhöhung auf 4,25% oder Halten bei 4,00%) UND Europäische Zentralbank 14:15 (Erhöhung auf 2,75% erwartet – der TON entscheidet).",
-      "🇯🇵 Freitag früh: Bank von Japan (Erhöhung auf 1,50% erwartet) = das große Yen-Ereignis der Woche."
+      "🏦 Heute Nachmittag fallen zwei der drei großen Zins-Entscheide (Großbritannien 14:00, Europa 15:15 Wien) – danach ist das meiste der Woche gelaufen.",
+      "🇯🇵 Morgen früh: Bank von Japan (Erhöhung auf 1,50% erwartet) = das Yen-Ereignis. 🇬🇧 Morgen außerdem britischer Einzelhandel (09:00 Wien).",
+      "💡 Merke: Heute ist ein reiner Ereignis-Tag – die Richtung entscheidet sich am TON der Notenbanken, nicht an einer einzelnen Zahl. Große Sprünge sind möglich, deshalb bei neuen Wetten klein bleiben."
     ]
   }
 }

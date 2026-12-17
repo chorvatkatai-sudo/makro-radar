@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-16T23:53:56.304Z",
+ "erstellt": "2026-12-17T11:23:59.791Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -2163,6 +2163,246 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Beef Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Beef Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Oil Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Oil Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Pork Net Export Sales",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Pork Gross Export Sales",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Upland Cotton Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Upland Cotton Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
    "date": "2026-12-23T15:00:00.000Z",
    "country": "USD",
    "title": "Dallas Fed Trimmed Mean PCE",
@@ -2323,16 +2563,6 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-23T15:30:00.000Z",
-   "country": "USD",
-   "title": "EIA Natural Gas Stocks Change",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
    "date": "2026-12-23T16:30:00.000Z",
    "country": "USD",
    "title": "2-Year FRN Auction Allotted at High",
@@ -2367,6 +2597,16 @@ window.MAKRO_DATA = {
    "country": "USD",
    "title": "2-Year FRN Auction Total Accepted",
    "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T17:00:00.000Z",
+   "country": "USD",
+   "title": "EIA Natural Gas Stocks Change",
+   "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": null,
@@ -2499,246 +2739,6 @@ window.MAKRO_DATA = {
    "impact": "Medium",
    "forecast": "",
    "previous": "1.4%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Beef Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Beef Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Oil Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Oil Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Pork Net Export Sales",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Pork Gross Export Sales",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Upland Cotton Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Upland Cotton Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3628,18 +3628,17 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-16T23:53:55.221Z",
+  "stand": "2026-12-17T11:23:58.724Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.59,
+    "wert": 106.27,
     "tagProzent": 0,
-    "wocheProzent": 0.87,
+    "wocheProzent": 0.72,
     "renditeDelta": false,
     "verlauf": [
-     103.49,
      103.86,
      103.9,
      103.81,
@@ -3659,20 +3658,20 @@ window.MAKRO_DATA = {
      105.51,
      105.92,
      105.72,
-     106.59,
-     106.59
+     106.62,
+     106.27,
+     106.27
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 23.77,
+    "wert": 21.96,
     "tagProzent": 0,
-    "wocheProzent": -9.38,
+    "wocheProzent": -5.55,
     "renditeDelta": false,
     "verlauf": [
-     24.56,
      28.44,
      35.89,
      26.62,
@@ -3693,19 +3692,19 @@ window.MAKRO_DATA = {
      24.61,
      25.4,
      23.77,
-     23.77
+     21.96,
+     21.96
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 78.81,
+    "wert": 79.85,
     "tagProzent": 0,
-    "wocheProzent": -3.78,
+    "wocheProzent": 3.43,
     "renditeDelta": false,
     "verlauf": [
-     86.01,
      83.26,
      83.21,
      83.98,
@@ -3725,20 +3724,20 @@ window.MAKRO_DATA = {
      77.2,
      77.52,
      76.08,
-     78.81,
-     78.81
+     78.34,
+     79.85,
+     79.85
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 84.88,
+    "wert": 86.47,
     "tagProzent": 0,
-    "wocheProzent": -5.88,
+    "wocheProzent": 2.01,
     "renditeDelta": false,
     "verlauf": [
-     93.14,
      91.95,
      91.98,
      92.57,
@@ -3758,20 +3757,20 @@ window.MAKRO_DATA = {
      84.77,
      84.78,
      83.17,
-     84.88,
-     84.88
+     86.18,
+     86.47,
+     86.47
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3682.6,
+    "wert": 3693,
     "tagProzent": 0,
-    "wocheProzent": -1.69,
+    "wocheProzent": -1.35,
     "renditeDelta": false,
     "verlauf": [
-     3864.2,
      3741.9,
      3685.5,
      3515.4,
@@ -3791,8 +3790,9 @@ window.MAKRO_DATA = {
      3743.7,
      3689.6,
      3738.1,
-     3682.6,
-     3682.6
+     3638.8,
+     3693,
+     3693
     ]
    },
    "US02Y": {
@@ -3878,12 +3878,11 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 43903.03,
+    "wert": 45701.76,
     "tagProzent": 0,
-    "wocheProzent": -7.77,
+    "wocheProzent": -3.96,
     "renditeDelta": false,
     "verlauf": [
-     60494.71,
      59866.37,
      59321.42,
      59959.48,
@@ -3903,20 +3902,20 @@ window.MAKRO_DATA = {
      47585.77,
      45696.64,
      44234.39,
-     43903.03,
-     43903.03
+     43988.54,
+     45701.76,
+     45701.76
     ]
    },
    "FEDFUT": {
     "name": "Fed-Erwartung (FF-Futures)",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.34,
-    "tagProzent": -0.01,
-    "wocheProzent": 0.27,
+    "wert": 4.53,
+    "tagProzent": 0,
+    "wocheProzent": 0.46,
     "renditeDelta": true,
     "verlauf": [
-     3.88,
      3.88,
      3.88,
      3.88,
@@ -3936,8 +3935,9 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
-     4.35,
-     4.34
+     4.07,
+     4.53,
+     4.53
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
@@ -4033,39 +4033,39 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2026-12-16",
+   "stand": "2026-12-17",
    "werte": {
     "USD": {
-     "wert": 4.711,
-     "wocheDelta": -0.095
+     "wert": 4.751,
+     "wocheDelta": -0.049
     },
     "EUR": {
-     "wert": 2.981,
-     "wocheDelta": -0.091
+     "wert": 3.03,
+     "wocheDelta": -0.026
     },
     "GBP": {
-     "wert": 4.641,
-     "wocheDelta": -0.257
+     "wert": 4.678,
+     "wocheDelta": -0.178
     },
     "JPY": {
-     "wert": 1.821,
-     "wocheDelta": -0.033
+     "wert": 1.875,
+     "wocheDelta": 0.021
     },
     "AUD": {
-     "wert": 4.512,
-     "wocheDelta": -0.223
+     "wert": 4.48,
+     "wocheDelta": -0.251
     },
     "CAD": {
-     "wert": 3.143,
-     "wocheDelta": -0.222
+     "wert": 3.172,
+     "wocheDelta": -0.189
     },
     "CHF": {
-     "wert": 0.152,
-     "wocheDelta": -0.245
+     "wert": 0.207,
+     "wocheDelta": -0.131
     },
     "NZD": {
-     "wert": 3.83,
-     "wocheDelta": -0.095
+     "wert": 3.858,
+     "wocheDelta": -0.047
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -4093,9 +4093,9 @@ window.MAKRO_DATA = {
    "paar": "GBP/USD",
    "baseScore": -2,
    "tiltCot": -1,
-   "tiltZins": -6,
-   "tiltGesamt": -7,
-   "score": -9,
+   "tiltZins": -5,
+   "tiltGesamt": -6,
+   "score": -8,
    "cotExtrem": null,
    "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
    "istCross": false
@@ -4104,9 +4104,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": -1,
    "tiltCot": -1,
-   "tiltZins": -2,
-   "tiltGesamt": -3,
-   "score": -4,
+   "tiltZins": -3,
+   "tiltGesamt": -4,
+   "score": -5,
    "cotExtrem": null,
    "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
    "istCross": false
@@ -4115,9 +4115,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/USD",
    "baseScore": 0,
    "tiltCot": -3,
-   "tiltZins": -5,
-   "tiltGesamt": -8,
-   "score": -8,
+   "tiltZins": -8,
+   "tiltGesamt": -11,
+   "score": -11,
    "cotExtrem": null,
    "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar.",
    "istCross": false
@@ -4126,9 +4126,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 3,
    "tiltCot": 5,
-   "tiltZins": 5,
-   "tiltGesamt": 10,
-   "score": 13,
+   "tiltZins": 6,
+   "tiltGesamt": 11,
+   "score": 14,
    "cotExtrem": null,
    "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten.",
    "istCross": false
@@ -4137,9 +4137,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 2,
    "tiltCot": 3,
-   "tiltZins": 6,
-   "tiltGesamt": 9,
-   "score": 11,
+   "tiltZins": 3,
+   "tiltGesamt": 6,
+   "score": 8,
    "cotExtrem": null,
    "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%.",
    "istCross": false
@@ -4159,9 +4159,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/GBP",
    "baseScore": 0,
    "tiltCot": -1,
-   "tiltZins": 7,
-   "tiltGesamt": 6,
-   "score": 6,
+   "tiltZins": 6,
+   "tiltGesamt": 5,
+   "score": 5,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -4181,9 +4181,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/NZD",
    "baseScore": 1,
    "tiltCot": 1,
-   "tiltZins": -5,
-   "tiltGesamt": -4,
-   "score": -3,
+   "tiltZins": -8,
+   "tiltGesamt": -7,
+   "score": -6,
    "cotExtrem": null,
    "treiber": "",
    "istCross": true
@@ -4192,16 +4192,16 @@ window.MAKRO_DATA = {
    "paar": "EUR/CHF",
    "baseScore": 0,
    "tiltCot": 2,
-   "tiltZins": 6,
-   "tiltGesamt": 8,
-   "score": 8,
+   "tiltZins": 4,
+   "tiltGesamt": 6,
+   "score": 6,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-16T23:53:55.663Z",
+  "stand": "2026-12-17T11:23:59.120Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 104,
   "gewertet": 48,
@@ -4317,7 +4317,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-16T23:53:56.303Z",
+  "stand": "2026-12-17T11:23:59.791Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4565,13 +4565,55 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-16T23:53:55.650Z",
+  "stand": "2026-12-17T11:23:59.110Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "Eurozone inflation eases as wage growth picks up ahead of ECB decision",
+    "link": "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/",
+    "datum": "2026-12-17T10:00:24.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "German business confidence edges higher in December but the outlook remains uncertain",
+    "link": "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
+    "datum": "2026-12-17T09:00:40.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "French business confidence improves slightly but remains subdued in December",
+    "link": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
+    "datum": "2026-12-17T07:45:40.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "What are the main events for today?",
+    "link": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
+    "datum": "2026-12-17T07:37:18.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive Asia-Pacific market news: chip shares rebound",
+    "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+    "datum": "2026-12-17T04:31:06.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
+    "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+    "datum": "2026-12-17T01:07:32.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
+    "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+    "datum": "2026-12-17T00:31:23.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "NZ GDP miss: kiwi falls and a former Labour candidate blames government policy",
@@ -4601,48 +4643,6 @@ window.MAKRO_DATA = {
     "titel": "RBC cardholder data shows an acceleration in Canadian consumer spending",
     "link": "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
     "datum": "2026-12-16T17:58:52.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
-    "link": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/",
-    "datum": "2026-12-16T17:18:54.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "NAHB housing market index for December 24 versus 25 estimate. Last month 25.",
-    "link": "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/",
-    "datum": "2026-12-16T15:00:18.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US October business inventories +0.7% vs +0.7% expected",
-    "link": "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/",
-    "datum": "2026-12-16T15:00:05.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US December S&P Global flash services PMI 51.7 vs 54.4 expected",
-    "link": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/",
-    "datum": "2026-12-16T14:45:07.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US November industrial production -0.1% vs +0.1% expected",
-    "link": "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/",
-    "datum": "2026-12-16T14:20:39.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US November advance retail sales +0.0% vs +0.0% expected",
-    "link": "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/",
-    "datum": "2026-12-16T13:30:06.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
-    "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/",
-    "datum": "2026-12-16T12:16:27.000Z"
    },
    {
     "quelle": "Fed",

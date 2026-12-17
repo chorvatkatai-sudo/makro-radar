@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-17T11:23:59.110Z",
+  "stand": "2026-12-17T14:04:42.423Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/",
+      "datum": "2026-12-17T12:44:20.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Eurozone inflation eases as wage growth picks up ahead of ECB decision",
@@ -71,12 +77,6 @@
       "titel": "New Zealand GDP preview: a 0.5% rise may still fall short of the RBNZ's estimate",
       "link": "https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/",
       "datum": "2026-12-16T21:14:45.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "RBC cardholder data shows an acceleration in Canadian consumer spending",
-      "link": "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
-      "datum": "2026-12-16T17:58:52.000Z"
     },
     {
       "quelle": "Fed",

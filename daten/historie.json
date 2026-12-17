@@ -28298,8 +28298,8 @@
       "impact": "High",
       "prognose": "2.90%",
       "vorher": "2.65%",
-      "actual": null,
-      "notiz": null
+      "actual": "2.9%",
+      "notiz": "auto:TV rate (2026-12-17)"
     },
     "2026-12-17T08:15:00-05:00|EUR|Monetary Policy Statement": {
       "datum": "2026-12-17T08:15:00-05:00",
@@ -28698,6 +28698,16 @@
       "impact": "Low",
       "prognose": "",
       "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-17T09:35:00-05:00|CAD|NHPI m/m": {
+      "datum": "2026-12-17T09:35:00-05:00",
+      "land": "CAD",
+      "titel": "NHPI m/m",
+      "impact": "Low",
+      "prognose": "-0.1%",
+      "vorher": "-0.2%",
       "actual": null,
       "notiz": null
     }

@@ -1555,7 +1555,7 @@
     "title": "Jobless Claims 4-week Average",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "187",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1565,7 +1565,7 @@
     "title": "Initial Jobless Claims",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "181",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1575,7 +1575,7 @@
     "title": "Continuing Jobless Claims",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1683",
     "actual": null,
     "quelle": "tradingview"
   },

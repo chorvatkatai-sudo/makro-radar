@@ -16,9 +16,9 @@
       "bank": "BOE",
       "satz": 4,
       "anzeige": "4,00%",
-      "naechste": "Do 17.12.2026",
-      "erwartung": "Stand 6.11.: Die Bank von England erhöhte am 5.11. wie erwartet auf 4,00% (erste Erhöhung seit 2023; Auslöser war die auf 3,5% gesprungene Inflation). Entscheidend bleibt der Ausblick: Der Markt hatte für die Folgemonate rund vier weitere Erhöhungen eingepreist — das wirkt zu viel; ein vorsichtiger Ton würde das Pfund dämpfen.",
-      "richtung": "halten"
+      "naechste": "Mi 4.2.2027",
+      "erwartung": "Stand 17.12.: Die Bank von England HIELT überraschend bei 4,00% – in einer hauchdünnen 5:4-Abstimmung (vier Mitglieder wollten auf 4,25% erhöhen). Der Markt hatte zu rund 75–80% eine Erhöhung erwartet → das Pfund fiel auf ein 8-Monats-Tief. Die Bank sieht die Inflation bis Mitte 2027 Richtung 4% steigen; eine weitere Erhöhung im Februar bleibt möglich (falkenhafter Halt).",
+      "richtung": "rauf"
     },
     {
       "code": "USD",
@@ -41,11 +41,11 @@
     {
       "code": "EUR",
       "bank": "EZB",
-      "satz": 2.5,
-      "anzeige": "2,50%",
-      "naechste": "Do 17.12.2026, 14:15 Wien",
-      "erwartung": "Stand 11.12.: Zinsen bei 2,50% (Einlagensatz) / Entscheid Do 17.12. Der Markt preist jetzt eine Erhöhung um 0,25 Pp auf 2,75% ein (Hauptsatz 2,90%). ABER: Die Euro-Inflation kühlte im November auf 3,7% ab (Kern nur 2,4%) – das ist ein echtes Argument für ein Halten oder eine sehr vorsichtige Erhöhung, der Ton könnte taubenhaft werden. Dazu die Nachfolge (Lagarde geht Feb 2027). Größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr.",
-      "richtung": "rauf"
+      "satz": 2.75,
+      "anzeige": "2,75%",
+      "naechste": "Anf. Februar 2027 (Lagardes letzte Sitzung)",
+      "erwartung": "Stand 17.12.: Die EZB erhöhte wie erwartet auf 2,75% Einlagensatz (Hauptsatz 2,90%) – die dritte Erhöhung 2026. Sie sieht die Inflation 2027 heißer (Prognose 3,1%), legte sich aber NICHT auf weitere Schritte fest. Februar 2027 ist Lagardes letzte Sitzung. Die rekord-große Spekulanten-Short-Wette gegen den Euro löst sich auf = Squeeze-Gefahr.",
+      "richtung": "halten"
     },
     {
       "code": "CAD",
@@ -53,16 +53,16 @@
       "satz": 2.5,
       "anzeige": "2,50%",
       "naechste": "Ende Jan 2027",
-      "erwartung": "Stand 10.12.: Die Bank von Kanada hielt am 9.12. wie erwartet bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagierte kaum; das gefallene Öl bleibt der Hauptgegenwind.",
+      "erwartung": "Stand 15.12.: Die Bank von Kanada steht bei 2,50%. Die Inflation stürzte im November auf 2,4% (von 3,1%, unter Konsens 2,6%), der Kern-Trim fiel auf 1,7% = weit unter Ziel. Das verschafft Spielraum zum Senken; das erholte Öl (+4% die Woche) ist der Gegenpunkt.",
       "richtung": "halten"
     },
     {
       "code": "JPY",
       "bank": "BOJ",
-      "satz": 1.25,
-      "anzeige": "1,25%",
-      "naechste": "Fr 18.12.2026, ~04:00 Wien",
-      "erwartung": "Stand 11.12.: Zins bei 1,25% (höchster seit 1995) / Entscheid Fr 18.12. Der Markt erwartet eine Erhöhung um 0,25 Pp auf 1,50% – die heiße Japan-Inflation (Kern 2,6% erwartet) stützt den Schritt. Wie im Oktober könnte eine gespaltene Abstimmung oder ein vorsichtiger Ton die Wirkung nehmen. Die überfüllte Spekulanten-Long-Wette auf den Yen wird gerade abgebaut (von z+1,9 auf z+1,36) = Squeeze-Gefahr. Der Carry-Nachteil hält den Yen bislang schwach (~160,8).",
+      "satz": 1.5,
+      "anzeige": "1,50%",
+      "naechste": "Ende Januar 2027",
+      "erwartung": "Stand 18.12.: Die Bank von Japan erhöhte wie erwartet auf 1,50% (höchster Stand seit 1995) – 7:2-Abstimmung, dritte Erhöhung 2026. Chef Ueda stellte weitere Schritte in Aussicht (März 2027 möglich). Weil voll eingepreist, blieb der Yen schwach (~161, Zinsnachteil + Interventionszone).",
       "richtung": "rauf"
     },
     {

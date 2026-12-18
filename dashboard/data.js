@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-18T13:43:28.724Z",
+ "erstellt": "2026-12-18T14:12:33.101Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -342,7 +342,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": null
+   "actual": "0.4%"
   },
   {
    "title": "PPI m/m",
@@ -351,7 +351,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "-0.1%",
    "previous": "0.3%",
-   "actual": null
+   "actual": "-0.1%"
   },
   {
    "title": "Empire State Manufacturing Index",
@@ -2935,209 +2935,180 @@ window.MAKRO_DATA = {
   }
  ],
  "briefing": {
-  "datum": "2026-12-11",
+  "datum": "2026-12-18",
   "typ": "freitag",
-  "titel": "Fed erhöht UND droht mit mehr für 2027 → Börsen-Panik, Dollar flüchtet auf 21-Monats-Hoch; nächste Woche Doppel-Notenbank (EZB + Bank von England Do, Bank von Japan Fr)",
+  "titel": "Zins-Doppelwoche durch: EZB + Japan erhöhen, England hält überraschend — Dollar klettert mit Zins-Rückenwind weiter",
   "lage": [
-   "Diese Woche war Notenbank-Woche – und sie endete mit einem Knall. Die US-Notenbank erhöhte den Zins wie erwartet auf 4,00–4,25%, kündigte aber überraschend ZWEI weitere Erhöhungen für 2027 an (einige wollen sogar drei).",
-   "Am Tag darauf kam die US-Inflation: die Kernrate +0,2% im Monat (genau wie erwartet), aber mit 2,9% im Jahr weiter zäh über dem 2%-Ziel. Die Schlagzeile fiel auf 3,7% (billiges Benzin drückte).",
-   "Die laue Zahl beruhigte die Börsen NICHT – im Gegenteil: Weil die Notenbank mehr Erhöhungen angedroht hat, bekamen die Aktienmärkte Angst vor „höher für länger“. Sie stürzten rund 3% ab, das Angst-Barometer sprang um gut 20% nach oben.",
-   "In der Panik floh das Geld in den Dollar – er sprang auf ein 21-Monats-Hoch (knapp 105,7). Diesmal war der Dollar der sichere Hafen: Gold fiel MIT (−2,9%), Bitcoin brach weiter ein (rund 46.000$).",
-   "Wichtige Nuance: Über die ganze Woche fielen die US-Kurzzinsen sogar leicht (sie waren vor der Fed-Sitzung zurückgekommen). Die Dollar-Stärke steht also auf Panik-Flucht UND straffer Fed – NICHT auf einem frischen Zinsvorsprung. Das macht sie umkehranfällig, wenn die Angst nachlässt.",
-   "Die anderen Notenbanken hielten alle still: Australien (4,85%), Kanada (2,50%) und die Schweiz (0%) ließen die Zinsen unverändert; die Schweizer klangen bei der Inflation nur etwas wachsamer.",
-   "Verlierer der Woche sind die Risiko-Währungen (Aussie, Kiwi) und vor allem der Kanada-Dollar (sein Kurzzins fiel am stärksten, dazu billiges Öl −3%). Der Yen bekommt durch die Risiko-Angst etwas Hafen-Auftrieb, bleibt aber nahe der Interventionszone (~160,8) schwach."
+   "Die große Zins-Doppelwoche ist durch: Die Europäische Zentralbank und die Bank von Japan erhöhten beide, die Bank von England hielt dagegen überraschend still (4,00%) – die weltweite Zinswende läuft weiter, nur England macht eine Pause.",
+   "Der Dollar kletterte noch weiter auf ein Mehr-Monats-Hoch (Dollar-Index rund 106) – getrieben vom Falken-Schock der US-Notenbank aus der Vorwoche; der Markt preist jetzt noch höhere US-Zinsen ein (die Fed-Wetten sprangen über die Woche kräftig nach oben).",
+   "Wichtig: Diese Dollar-Stärke steht jetzt auf einem Zins-Bein (die langen US-Renditen stiegen) – nicht mehr nur auf Panik wie letzte Woche. Und obwohl das Angst-Barometer deutlich fiel (von 26 auf 21), hielt der Dollar sein Hoch = weniger umkehranfällig als vorige Woche.",
+   "Die Inflation kühlte fast überall: Großbritannien hielt bei 3,6%, Kanada stürzte auf 2,4% (von 3,1%), die US-Erzeugerpreise fielen −0,1%. ABER der US-Kern der Erzeugerpreise lief heiß (+0,4%) = der Kern klebt weiter.",
+   "Klarer Wochenverlierer war das Pfund: Der zaghafte Halt der Bank von England (gegen eine Markt-Wette von rund 75–80% auf eine Erhöhung) schickte es auf ein 8-Monats-Tief, und der britische 2-Jahres-Zins fiel über die Woche am stärksten.",
+   "Öl erholte sich rund 4% (Rückenwind für den kanadischen Dollar), doch die eingebrochene kanadische Inflation lässt der Bank von Kanada Spielraum zum Senken → der Loonie bleibt zwiespältig.",
+   "Die zuletzt rekord-extreme Spekulanten-Wette gegen den Australien-Dollar wurde stark aufgelöst (das „Pulverfass\" ist weitgehend entschärft); gegen Euro und Neuseeland-Dollar bleiben die Short-Wetten erhöht."
   ],
   "waehrungen": {
    "USD": {
     "stimmung": "bullisch",
     "score": 6,
-    "grund": "Achte Gewinnwoche in Folge, Fed wirkt straffer als alle anderen Notenbanken; aber heute leicht nachgegeben, Angst-Barometer fällt (weniger Hafen-Bid) + überkauft = kein größerer Score."
+    "grund": "Dollar-Index auf Mehr-Monats-Hoch (rund 106), achte Gewinnwoche in Folge. Die Falken-Fed treibt (Fed-Wetten +0,46 Pp über die Woche, lange Renditen rauf) = jetzt mit Zins-Bein, nicht nur Panik. Gedeckelt, weil der kurze US-Zins flach blieb und das Angst-Barometer fiel (weniger Hafen-Bid)."
    },
    "EUR": {
     "stimmung": "neutral",
     "score": 2,
-    "grund": "EZB erhöhte auf 2,75% + Euro gewann gegen Dollar und Pfund + 2J-Zins stieg; aber Lagarde ohne Vorab-Festlegung + Rekord-Short federt = Waage."
+    "grund": "Die EZB erhöhte auf 2,75% und sieht die Inflation 2027 heißer – mild stützend. Dazu löst sich die größte je gemessene Spekulanten-Short-Wette auf (Squeeze-Potenzial). Gegen den Dollar bleibt der Zinsnachteil aber bestehen."
    },
    "GBP": {
     "stimmung": "bärisch",
     "score": -5,
-    "grund": "Bank von England erhöhte überraschend NICHT (5:4-Halt), Pfund auf 8-Monats-Tief, GBP-2J fiel am stärksten, Markt sieht Ende der Erhöhungen = klarster benennbarer Wochen-Verlierer."
+    "grund": "Klarer Verlierer: Die Bank von England hielt überraschend (gegen die Markt-Wette auf eine Erhöhung, 5:4-Abstimmung), der britische 2-Jahres-Zins fiel am stärksten, das Pfund rutschte auf ein 8-Monats-Tief."
    },
    "JPY": {
     "stimmung": "neutral",
     "score": 1,
-    "grund": "BoJ erhöhte auf 1,50% + signalisiert mehr für 2027, aber voll eingepreist → Yen kaum bewegt, 4. Verlustwoche, Carry/Zinsvorsprung-USA dominiert; Interventions-Wache bei ~170."
+    "grund": "Die Bank von Japan erhöhte auf 1,50% (höchster Stand seit 1995) und stellte weitere Schritte in Aussicht = langsam stützend. Kurzfristig bleibt der Yen aber schwach (~161, Zinsnachteil, Interventionszone); die überfüllte Long-Wette wird abgebaut."
    },
    "CHF": {
-    "stimmung": "neutral",
-    "score": -2,
-    "grund": "Dollar gewann das Hafen-Rennen, CHF-2J fiel, Risk-on kehrt zurück (VIX fällt) = nimmt Franken-Bid."
+    "stimmung": "bärisch",
+    "score": -3,
+    "grund": "Die Schweizer Notenbank steht bei 0%, der Franken-2-Jahres-Zins fiel, und der Dollar gewann das Hafen-Rennen. Das sinkende Angst-Barometer nimmt dem Franken zusätzlich Hafen-Nachfrage."
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": -2,
-    "grund": "Öl erholte sich (+4,6% Rückenwind) GEGEN kühlere kanadische Inflation (BoC entspannt) + CAD-2J fiel = unterm Strich leicht negativ."
+    "score": -1,
+    "grund": "Zwiespältig: Öl erholte sich +4% (Rückenwind), aber die Inflation stürzte auf 2,4% (Bank von Kanada kann senken) und der kanadische 2-Jahres-Zins fiel. Netto leicht weich."
    },
    "AUD": {
     "stimmung": "neutral",
-    "score": 0,
-    "grund": "Jobs an der Oberfläche ok (Quote 4,8%), darunter brüchig + AUD-2J fiel am stärksten; dagegen ist die Rekord-Short-Wette weitgehend aufgelöst + Risk-on hilft = Waage."
+    "score": 1,
+    "grund": "Die rekord-extreme Short-Wette hat sich stark aufgelöst (der Squeeze zündete und stützte) und die Risikofreude kehrt zurück (Angst fällt). Gegenwind: Der australische 2-Jahres-Zins fiel und der Arbeitsmarkt war unter der Oberfläche brüchig (Vollzeit −42.000)."
    },
    "NZD": {
     "stimmung": "neutral",
-    "score": -1,
-    "grund": "Risk-on + extreme Short-Wette (Squeeze-Puffer) gegen schwaches Zins-Momentum = nahe null."
+    "score": 0,
+    "grund": "Neuseeland-Dollar zwischen den Stühlen: Die Short-Wette wird gedeckt und die Risikofreude hilft, aber als Risiko-Währung in einem dollar-starken Umfeld ohne eigenen Treiber = neutral."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
-    "score": 1,
-    "treiber": "EZB erhöhte, Euro gewann leicht gegen den Dollar – bucht sich vorsichtig gegen den Dollar-Block."
+    "score": -3,
+    "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker."
    },
    {
     "paar": "GBP/USD",
     "score": -5,
-    "treiber": "Überraschungs-Halt der Bank von England → Pfund auf 8-Monats-Tief, eigene Schwäche-Story."
+    "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief."
    },
    {
     "paar": "USD/JPY",
-    "score": -1,
-    "treiber": "BoJ-Erhöhung gibt dem Yen etwas Boden, aber schwacher Yen/Carry deckelt; Interventions-Risiko bei ~170."
+    "score": 3,
+    "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten."
    },
    {
     "paar": "AUD/USD",
-    "score": 0,
-    "treiber": "Jobs gemischt, Short-Squeeze weitgehend durch, Risk-on hilft = bewusst neutral."
+    "score": -3,
+    "treiber": "Dollar-Stärke vs. Aussie-Short-Squeeze; der australische Zins fiel, Jobs darunter brüchig."
    },
    {
     "paar": "USD/CAD",
-    "score": 2,
-    "treiber": "Fester Dollar + kühlere kanadische Inflation gegen Öl-Erholung = leicht pro-Dollar."
+    "score": 4,
+    "treiber": "Dollar-stark + kanadische Inflation kollabierte (Senkungs-Spielraum); gedeckelt durch Öl +4% (Loonie-Rückenwind) = Spannung."
    },
    {
     "paar": "USD/CHF",
-    "score": 2,
-    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel."
+    "score": 4,
+    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%."
    },
    {
     "paar": "NZD/USD",
-    "score": -1,
-    "treiber": "Fester Dollar gegen extreme Short-Wette (Squeeze-Puffer) = klein."
+    "score": -3,
+    "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber."
    }
   ],
   "wochenausblick": {
    "text": [
-    "Nächste Woche ist WIEDER Doppel-Notenbank-Woche in Europa: Donnerstag 17.12. entscheiden die Europäische Zentralbank UND die Bank von England, Freitag 18.12. folgt die Bank von Japan.",
-    "Der Markt erwartet, dass die EZB um 0,25 Punkte erhöht (Einlagensatz auf 2,75%) – trotz der zuletzt kühleren Inflation (3,7%). Der Ton/Ausblick entscheidet: Eine sehr vorsichtige („taubenhafte“) Erhöhung oder ein überraschendes Halten würde den Euro dämpfen.",
-    "Die Bank von England hält voraussichtlich bei 4,00%. Die Bank von Japan dürfte auf 1,50% erhöhen – das könnte den sehr schwachen Yen stützen (Achtung: viele wetten schon auf einen stärkeren Yen, ein Squeeze ist möglich).",
-    "Dazu die UK-Inflation (Mi, erwartet 3,9%) als Pfund-Test, die US-Erzeugerpreise (Di) und der US-Einzelhandel (Mi) als Konjunktur-Checks, sowie die Kanada-Inflation (Mo).",
-    "Grundstimmung: Solange die Börsen-Angst anhält, bleibt der Dollar als Hafen gefragt. Lässt die Angst nach, ist die Dollar-Rally umkehranfällig – frische Zinsen stützen sie nicht."
+    "🎄 Weihnachtswoche (21.–25.12.) = dünn und ruhig. Donnerstag/Freitag (Heiligabend/1. Feiertag) sind viele Börsen geschlossen oder stark verkürzt.",
+    "Der Höhepunkt ist auf Mittwoch 23.12. vorgezogen: An EINEM Tag kommen die US-Kern-Teuerung (PCE – der Lieblings-Inflationswert der US-Notenbank), das endgültige US-Wachstum Q3, die Auftragseingänge langlebiger Güter und die Konsumausgaben.",
+    "KEIN Zinsentscheid – die nächste US-Notenbanksitzung ist erst Ende Januar. Der Dollar bleibt die Leitwährung, solange die Fed straffer wirkt als die übrigen Notenbanken; genau beobachten, ob die leichte Erholung von Pfund und Euro trägt."
    ],
    "termine": [
     {
-     "tag": "Mo 14.12.",
-     "land": "CAD",
-     "titel": "Kanada-Inflation November (14:30 Wien)",
-     "warum": "Zeigt, ob die Bank von Kanada entspannt bleiben kann; zuletzt 3,1% im Jahr."
-    },
-    {
-     "tag": "Di 15.12.",
+     "tag": "Mi 23.12.",
      "land": "USD",
-     "titel": "US-Erzeugerpreise (PPI) November (14:30 Wien)",
-     "warum": "Vorstufe der Inflation – Konsens −0,1% im Monat; bestätigt oder dämpft die Fed-Falken."
+     "titel": "US-Kern-Teuerung PCE November (14:30 Wien)",
+     "warum": "Der Lieblings-Inflationswert der US-Notenbank – direkt nach dem Falken-Schock besonders wichtig. Konsens +0,2% im Monat."
     },
     {
-     "tag": "Mi 16.12.",
-     "land": "GBP",
-     "titel": "UK-Inflation November (08:00 Wien)",
-     "warum": "Pfund-Event; Konsens 3,9% (Energie-Basiseffekt). Heiß = mehr Druck auf die Bank von England."
-    },
-    {
-     "tag": "Mi 16.12.",
+     "tag": "Mi 23.12.",
      "land": "USD",
-     "titel": "US-Einzelhandel November (14:30 Wien)",
-     "warum": "Konsum-Check der größten Volkswirtschaft; wichtig nach der Börsen-Panik."
+     "titel": "US-Wachstum Q3, endgültige Schätzung (14:30 Wien)",
+     "warum": "Letzte Schätzung des starken Q3-Wachstums (+4,3% aufs Jahr); endgültige Zahlen bewegen meist wenig."
     },
     {
-     "tag": "Do 17.12.",
-     "land": "EUR",
-     "titel": "EZB-Zinsentscheid (14:15 Wien) + Pressekonferenz (14:45)",
-     "warum": "Markt erwartet Erhöhung auf 2,75% Einlagensatz; der Ton zum weiteren Pfad bewegt den Euro."
+     "tag": "Mi 23.12.",
+     "land": "USD",
+     "titel": "US-Auftragseingänge langlebige Güter November (14:30 Wien)",
+     "warum": "Stimmungsbild der Industrie-Investitionen; sehr schwankungsanfällig. Konsens −0,4%."
     },
     {
-     "tag": "Do 17.12.",
-     "land": "GBP",
-     "titel": "Bank von England — Zinsentscheid (13:00 Wien)",
-     "warum": "Halten bei 4,00% erwartet; der Ausblick für 2027 zählt mehr als der Beschluss."
+     "tag": "Mi 23.12.",
+     "land": "USD",
+     "titel": "US-Konsumausgaben/-Einkommen November (14:30 Wien)",
+     "warum": "Zeigt, ob der US-Verbraucher trotz hoher Zinsen weiter ausgibt. Konsens +0,3%."
     },
     {
-     "tag": "Do 17.12.",
-     "land": "JPY",
-     "titel": "Japan-Inflation November (00:30 Wien)",
-     "warum": "Kernrate erwartet 2,6% (heiß) – stützt eine Erhöhung der Bank von Japan am Freitag."
-    },
-    {
-     "tag": "Fr 18.12.",
-     "land": "JPY",
-     "titel": "Bank von Japan — Zinsentscheid (~04:00 Wien)",
-     "warum": "Erhöhung auf 1,50% erwartet = Yen-Event; könnte den schwachen Yen stützen (Squeeze-Gefahr)."
+     "tag": "Do 24.12.",
+     "land": "All",
+     "titel": "Heiligabend – viele Börsen verkürzt oder geschlossen",
+     "warum": "Dünne Liquidität, kaum Impulse bis ins neue Jahr."
     }
    ]
   },
   "prognosen": [
    {
-    "event": "Europäische Zentralbank — Zinsentscheid",
-    "termin": "Donnerstag 17.12., 14:15 Wiener Zeit (Pressekonferenz 14:45)",
-    "prognoseMarkt": "Konsens: Erhöhung um 0,25 Pp auf 2,75% Einlagensatz (Hauptsatz 2,90%). Die Erhöhung ist eingepreist; entscheidend ist der Ton zum weiteren Pfad.",
-    "meineEinschaetzung": "Ich erwarte die eingepreiste Erhöhung. ABER: Die Euro-Inflation kühlte zuletzt auf 3,7% (Kern nur 2,4%) – das ist ein echtes Argument für ein Halten oder eine sehr vorsichtige Erhöhung, der Ton könnte also taubenhaft ausfallen. Dazu die Nachfolge-Unsicherheit (Lagarde geht Feb 2027). Kleine Wette mit viel Unsicherheit im Ton.",
-    "richtung": "wie_erwartet",
-    "wennHoeher": "Falkiger Ton / klares Signal für weitere Erhöhungen → Euro fester, EUR/USD höher.",
-    "wennNiedriger": "Überraschendes Halten oder taubenhafte Erhöhung → Euro schwächer; die Rekord-Short-Wette könnte sich aber in einem Squeeze entladen."
+    "event": "US-Kern-Teuerung (PCE) November, im Monat",
+    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: +0,2% im Monat (nach +0,3% im Vormonat).",
+    "meineEinschaetzung": "Ich neige leicht zu einem Tick ÜBER dem Konsens. Konkreter Grund: Der Kern der US-Erzeugerpreise kam diese Woche heiß (+0,4%), und einige dieser Dienstleistungs-Preise (z.B. Gesundheit/Finanzen) fließen direkt in die PCE-Teuerung ein; der Vormonat lag zudem bei +0,3% (zäh). Gegenargument: Die Kern-Verbraucherpreise landeten letzte Woche exakt bei +0,2%. Kleine, unsichere Wette.",
+    "richtung": "hoeher",
+    "wennHoeher": "+0,3% oder mehr → bestätigt die Falken-Fed, Dollar fester, Aktien nervöser.",
+    "wennNiedriger": "+0,1% → Entspannung, der Dollar könnte etwas Luft ablassen."
    },
    {
-    "event": "Bank von England — Zinsentscheid",
-    "termin": "Donnerstag 17.12., 13:00 Wiener Zeit",
-    "prognoseMarkt": "Konsens: Halten bei 4,00%.",
-    "meineEinschaetzung": "Ich erwarte das Halten. Kein eigener Treiber beim Pfund; es steht unter der allgemeinen Dollar-Stärke. Der Ausblick (wie viele Erhöhungen 2027?) bewegt mehr als der Beschluss selbst.",
+    "event": "US-Wachstum Q3, endgültige Schätzung (aufs Jahr)",
+    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: +4,3% aufs Jahr (unveränderte, endgültige Schätzung).",
+    "meineEinschaetzung": "Endgültige (dritte) Schätzungen bewegen sich selten stark. Ich erwarte sie auf der Linie. (Mahnung aus dem November: Eine ZWEITE Schätzung kann springen – die dritte ist aber meist stabil.)",
     "richtung": "wie_erwartet",
-    "wennHoeher": "Überraschende Erhöhung oder sehr falkiger Ton → Pfund fester.",
-    "wennNiedriger": "Taubenhafter Ton → Pfund schwächer."
+    "wennHoeher": "Aufwärtsrevision → Dollar fester, bestätigt die starke Konjunktur.",
+    "wennNiedriger": "Abwärtsrevision → leichter Dollar-Dämpfer, aber geringe Marktwirkung so kurz vor Weihnachten."
    },
    {
-    "event": "Bank von Japan — Zinsentscheid",
-    "termin": "Freitag 18.12., ~04:00 Wiener Zeit",
-    "prognoseMarkt": "Konsens: Erhöhung um 0,25 Pp auf 1,50% (höchster Stand seit 1995). Die heiße Japan-Inflation (Kern 2,6% erwartet) stützt den Schritt.",
-    "meineEinschaetzung": "Ich erwarte die eingepreiste Erhöhung. Fundamental yen-stützend, aber wie schon im Oktober kann eine gespaltene Abstimmung oder ein vorsichtiger Ton die Wirkung nehmen (der Yen blieb damals schwach). Achtung Squeeze: Die überfüllte Spekulanten-Long-Wette auf den Yen wird gerade abgebaut.",
+    "event": "US-Auftragseingänge langlebige Güter November, im Monat",
+    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: −0,4% im Monat (nach +0,2%).",
+    "meineEinschaetzung": "Sehr schwankungsanfälliger Wert (oft von Großaufträgen bei Flugzeugen verzerrt). Ich erwarte in etwa die eingepreiste Normalisierung nach dem Vormonat. Keine starke Überzeugung.",
     "richtung": "wie_erwartet",
-    "wennHoeher": "Erhöhung + klares Signal für weitere Schritte → Yen deutlich fester, USD/JPY runter (dämpft die Interventionsgefahr).",
-    "wennNiedriger": "Überraschendes Halten oder sehr vorsichtiger Ton → Yen schwach nahe der Interventionszone."
+    "wennHoeher": "Weniger Rückgang oder Plus → Industrie robuster als gedacht, leicht Dollar-positiv.",
+    "wennNiedriger": "Deutlicher Rückgang → Investitionsschwäche, leicht Dollar-negativ."
    },
    {
-    "event": "UK-Inflation November (Jahresrate)",
-    "termin": "Mittwoch 16.12., 08:00 Wiener Zeit",
-    "prognoseMarkt": "Konsens: 3,9% im Jahr (nach 3,6% im Oktober; Energie-Basiseffekt treibt).",
-    "meineEinschaetzung": "Ich neige leicht zu NIEDRIGER als 3,9%. Benennbarer Grund: Die Schlagzeilen-Inflation kam zuletzt mehrfach einen Tick kühler als erwartet (Euro-Raum 3,7% statt 3,9%, USA 3,7% statt 3,9%) – die Energie-Basiseffekte werden gerade überschätzt. Gegenrisiko ist die klebrige UK-Dienstleistungsinflation. Kleine Wette.",
-    "richtung": "niedriger",
-    "wennHoeher": "Über 3,9% → Pfund fester (mehr Druck auf die Bank von England), auch wenn die Dollar-Stärke überlagern kann.",
-    "wennNiedriger": "Unter 3,9% → Pfund schwächer, Bank von England entspannter."
-   },
-   {
-    "event": "US-Erzeugerpreise (PPI) November, im Monat",
-    "termin": "Dienstag 15.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: −0,1% im Monat (Kern +0,2%).",
-    "meineEinschaetzung": "Ich erwarte in etwa die eingepreiste Abkühlung – das passt zur lauen Verbraucher-Inflation (Kern +0,2%, Schlagzeile −0,1%). Billiges Öl drückt die Schlagzeile, die Kernrate bleibt der zähe Teil.",
+    "event": "US-Konsumausgaben November, im Monat",
+    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: +0,3% im Monat.",
+    "meineEinschaetzung": "Der robuste Einzelhandels-Kern dieser Woche (Kontrollgruppe +0,7%) spricht für einen soliden Verbraucher – aber das ist im +0,3%-Konsens wohl schon eingefangen. Ich erwarte den Wert auf der Linie.",
     "richtung": "wie_erwartet",
-    "wennHoeher": "Heißer als erwartet → bestätigt die Fed-Falken, Dollar fester.",
-    "wennNiedriger": "Kühler als erwartet → leiser Hoffnungsschimmer für 2027, dämpft die Fed-Angst etwas."
+    "wennHoeher": "+0,4% oder mehr → starker Verbraucher stützt die Falken-Fed, Dollar fester.",
+    "wennNiedriger": "+0,1–0,2% → Konsum lässt nach, leicht Dollar-negativ."
    }
   ],
   "lehren": [
-   "Prognose-Bilanz Vorwoche (7.–11.12.): 4/4 getroffen — Fed `wie_erwartet` (Erhöhung) ✓, US-Kern-Inflation `wie_erwartet` (+0,2% EXAKT = strikter Treffer) ✓, RBA `wie_erwartet` (Halten) ✓, Bank von Kanada `wie_erwartet` (Halten) ✓. ABER: 3 davon sind Zinsentscheide (fast geschenkt). Der einzige echte Daten-Call (Kern-Inflation) landete exakt → bestätigt: `wie_erwartet` funktioniert, wenn es einen echten Punktwert gibt.",
-   "Lehre der Woche: In einem Falken-Regime kann sogar eine LAUE/wie-erwartete Inflation Risk-off auslösen. Die Fed hatte am Vortag zwei weitere Erhöhungen für 2027 angedroht – da reichte die zähe Kernrate (2,9%), damit die Börsen „höher für länger“ fürchten und rund 3% abstürzen. Der Markt handelt den künftigen Pfad, nicht den einzelnen Wert.",
-   "Der Dollar-Ausbruch (21-Monats-Hoch) ist Hafen- UND Falken-getrieben, ABER der Wochen-Kurzzins fiel (er war vor der Fed zurückgekommen). Dollar-Stärke ohne frischen Zinsvorsprung ist umkehranfällig, sobald die Panik nachlässt – wie schon in der Dash-for-Cash-Woche vom 20.11.",
-   "Klumpen bewusst: 6/7 Paare dollar-stark = im Kern eine Dollar/Risk-off-Wette. Gelöst, wo es paar-eigene Gründe gibt: USD/JPY klein (Yen-Hafen-Bid + Erhöhung der Bank von Japan + Interventionsdeckel), USD/CHF klein (Franken ist selbst Hafen), USD/CAD der klarste (kanadischer Kurzzins fiel am stärksten + Öl runter), AUD/NZD durch Extrem-Shorts gepolstert.",
-   "Track-Record unverändert bei ~Münzwurf (wochenWette 10/21 = 48%, Zufallsband, KEIN belegter Vorsprung). Deshalb Scores bewusst klein – USD nur +8 trotz 21-Monats-Hoch, weil fluchtgetrieben und damit umkehranfällig."
+   "Prognose-Bilanz Vorwoche (14.–18.12.): 5/5 getroffen — EZB `wie_erwartet` (Erhöhung 2,75%) ✓, Bank von England `wie_erwartet` (Halten 4,00%, trotz ~75–80% Markt-Wette auf eine Erhöhung = der stärkste Call) ✓, Bank von Japan `wie_erwartet` (Erhöhung 1,50%) ✓, UK-Inflation `niedriger` (3,6% unter Konsens ~3,7–3,9%) ✓, US-Erzeugerpreise `wie_erwartet` (−0,1% exakt) ✓. EHRLICH: 3 davon Zinsentscheide (EZB/Japan fast geschenkt), die 2 echten Daten-Calls (UK-Inflation niedriger + US-PPI exakt) trafen beide — gute Zahlen-Woche, aber der Gesamt-Track bleibt Münzwurf.",
+   "LEHRE Inflation (2. Woche in Folge): Die Schlagzeilen-Teuerung kam fast überall KÜHLER als Konsens (Großbritannien 3,6%, Kanada 2,4%, US-Erzeugerpreise −0,1%) — aber der KERN klebt (US-Kern-Erzeugerpreise +0,4% heiß, UK-Dienstleistungen 3,7%). Schlagzeile und Kern immer getrennt beurteilen: Energie-Basiseffekte drücken die Schlagzeile, der Kern bleibt zäh.",
+   "LEHRE Dollar: Letzte Woche stand die Dollar-Stärke auf Panik-Flucht (umkehranfällig). Diese Woche FIEL die Angst (Barometer von 26 auf 21), der Dollar stieg TROTZDEM weiter — jetzt mit Zins-Bein (Fed-Wetten +0,46 Pp, lange Renditen rauf). Die Falken-Fed trägt den Dollar inzwischen fundamentaler, nicht mehr nur über Angst = etwas belastbarer als vorige Woche.",
+   "Klumpen-Hinweis beachtet: 6/7 Paare dollar-stark, aber bewusst 3 vom Block gelöst — GBP durch eigene Schwäche (überraschender Halt der Bank von England), CAD durch die Öl-Spannung (Öl +4% vs. Inflations-Kollaps), JPY durch die BoJ-Erhöhung + Interventions-Cap.",
+   "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
    "stand": "2026-12-18",
@@ -3567,9 +3538,9 @@ window.MAKRO_DATA = {
     "bank": "BOE",
     "satz": 4,
     "anzeige": "4,00%",
-    "naechste": "Do 17.12.2026",
-    "erwartung": "Stand 6.11.: Die Bank von England erhöhte am 5.11. wie erwartet auf 4,00% (erste Erhöhung seit 2023; Auslöser war die auf 3,5% gesprungene Inflation). Entscheidend bleibt der Ausblick: Der Markt hatte für die Folgemonate rund vier weitere Erhöhungen eingepreist — das wirkt zu viel; ein vorsichtiger Ton würde das Pfund dämpfen.",
-    "richtung": "halten"
+    "naechste": "Mi 4.2.2027",
+    "erwartung": "Stand 17.12.: Die Bank von England HIELT überraschend bei 4,00% – in einer hauchdünnen 5:4-Abstimmung (vier Mitglieder wollten auf 4,25% erhöhen). Der Markt hatte zu rund 75–80% eine Erhöhung erwartet → das Pfund fiel auf ein 8-Monats-Tief. Die Bank sieht die Inflation bis Mitte 2027 Richtung 4% steigen; eine weitere Erhöhung im Februar bleibt möglich (falkenhafter Halt).",
+    "richtung": "rauf"
    },
    {
     "code": "USD",
@@ -3592,11 +3563,11 @@ window.MAKRO_DATA = {
    {
     "code": "EUR",
     "bank": "EZB",
-    "satz": 2.5,
-    "anzeige": "2,50%",
-    "naechste": "Do 17.12.2026, 14:15 Wien",
-    "erwartung": "Stand 11.12.: Zinsen bei 2,50% (Einlagensatz) / Entscheid Do 17.12. Der Markt preist jetzt eine Erhöhung um 0,25 Pp auf 2,75% ein (Hauptsatz 2,90%). ABER: Die Euro-Inflation kühlte im November auf 3,7% ab (Kern nur 2,4%) – das ist ein echtes Argument für ein Halten oder eine sehr vorsichtige Erhöhung, der Ton könnte taubenhaft werden. Dazu die Nachfolge (Lagarde geht Feb 2027). Größte je gemessene Spekulanten-Short-Wette gegen den Euro = Squeeze-Gefahr.",
-    "richtung": "rauf"
+    "satz": 2.75,
+    "anzeige": "2,75%",
+    "naechste": "Anf. Februar 2027 (Lagardes letzte Sitzung)",
+    "erwartung": "Stand 17.12.: Die EZB erhöhte wie erwartet auf 2,75% Einlagensatz (Hauptsatz 2,90%) – die dritte Erhöhung 2026. Sie sieht die Inflation 2027 heißer (Prognose 3,1%), legte sich aber NICHT auf weitere Schritte fest. Februar 2027 ist Lagardes letzte Sitzung. Die rekord-große Spekulanten-Short-Wette gegen den Euro löst sich auf = Squeeze-Gefahr.",
+    "richtung": "halten"
    },
    {
     "code": "CAD",
@@ -3604,16 +3575,16 @@ window.MAKRO_DATA = {
     "satz": 2.5,
     "anzeige": "2,50%",
     "naechste": "Ende Jan 2027",
-    "erwartung": "Stand 10.12.: Die Bank von Kanada hielt am 9.12. wie erwartet bei 2,50% (nach dem starken Arbeitsmarkt zuletzt). Der kanadische Dollar reagierte kaum; das gefallene Öl bleibt der Hauptgegenwind.",
+    "erwartung": "Stand 15.12.: Die Bank von Kanada steht bei 2,50%. Die Inflation stürzte im November auf 2,4% (von 3,1%, unter Konsens 2,6%), der Kern-Trim fiel auf 1,7% = weit unter Ziel. Das verschafft Spielraum zum Senken; das erholte Öl (+4% die Woche) ist der Gegenpunkt.",
     "richtung": "halten"
    },
    {
     "code": "JPY",
     "bank": "BOJ",
-    "satz": 1.25,
-    "anzeige": "1,25%",
-    "naechste": "Fr 18.12.2026, ~04:00 Wien",
-    "erwartung": "Stand 11.12.: Zins bei 1,25% (höchster seit 1995) / Entscheid Fr 18.12. Der Markt erwartet eine Erhöhung um 0,25 Pp auf 1,50% – die heiße Japan-Inflation (Kern 2,6% erwartet) stützt den Schritt. Wie im Oktober könnte eine gespaltene Abstimmung oder ein vorsichtiger Ton die Wirkung nehmen. Die überfüllte Spekulanten-Long-Wette auf den Yen wird gerade abgebaut (von z+1,9 auf z+1,36) = Squeeze-Gefahr. Der Carry-Nachteil hält den Yen bislang schwach (~160,8).",
+    "satz": 1.5,
+    "anzeige": "1,50%",
+    "naechste": "Ende Januar 2027",
+    "erwartung": "Stand 18.12.: Die Bank von Japan erhöhte wie erwartet auf 1,50% (höchster Stand seit 1995) – 7:2-Abstimmung, dritte Erhöhung 2026. Chef Ueda stellte weitere Schritte in Aussicht (März 2027 möglich). Weil voll eingepreist, blieb der Yen schwach (~161, Zinsnachteil + Interventionszone).",
     "richtung": "rauf"
    },
    {
@@ -4080,13 +4051,13 @@ window.MAKRO_DATA = {
  "paareMarkt": [
   {
    "paar": "EUR/USD",
-   "baseScore": 1,
+   "baseScore": -3,
    "tiltCot": -1,
    "tiltZins": 0,
    "tiltGesamt": -1,
-   "score": 0,
+   "score": -4,
    "cotExtrem": "erhoeht",
-   "treiber": "EZB erhöhte, Euro gewann leicht gegen den Dollar – bucht sich vorsichtig gegen den Dollar-Block.",
+   "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
    "istCross": false
   },
   {
@@ -4097,62 +4068,62 @@ window.MAKRO_DATA = {
    "tiltGesamt": -9,
    "score": -14,
    "cotExtrem": null,
-   "treiber": "Überraschungs-Halt der Bank von England → Pfund auf 8-Monats-Tief, eigene Schwäche-Story.",
+   "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief.",
    "istCross": false
   },
   {
    "paar": "USD/JPY",
-   "baseScore": -1,
+   "baseScore": 3,
    "tiltCot": -1,
    "tiltZins": -2,
    "tiltGesamt": -3,
-   "score": -4,
+   "score": 0,
    "cotExtrem": null,
-   "treiber": "BoJ-Erhöhung gibt dem Yen etwas Boden, aber schwacher Yen/Carry deckelt; Interventions-Risiko bei ~170.",
+   "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
    "istCross": false
   },
   {
    "paar": "AUD/USD",
-   "baseScore": 0,
+   "baseScore": -3,
    "tiltCot": -3,
    "tiltZins": -5,
    "tiltGesamt": -8,
-   "score": -8,
+   "score": -11,
    "cotExtrem": null,
-   "treiber": "Jobs gemischt, Short-Squeeze weitgehend durch, Risk-on hilft = bewusst neutral.",
+   "treiber": "Dollar-Stärke vs. Aussie-Short-Squeeze; der australische Zins fiel, Jobs darunter brüchig.",
    "istCross": false
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 2,
+   "baseScore": 4,
    "tiltCot": 5,
    "tiltZins": 4,
    "tiltGesamt": 9,
-   "score": 11,
+   "score": 13,
    "cotExtrem": null,
-   "treiber": "Fester Dollar + kühlere kanadische Inflation gegen Öl-Erholung = leicht pro-Dollar.",
+   "treiber": "Dollar-stark + kanadische Inflation kollabierte (Senkungs-Spielraum); gedeckelt durch Öl +4% (Loonie-Rückenwind) = Spannung.",
    "istCross": false
   },
   {
    "paar": "USD/CHF",
-   "baseScore": 2,
+   "baseScore": 4,
    "tiltCot": 3,
    "tiltZins": 4,
    "tiltGesamt": 7,
-   "score": 9,
+   "score": 11,
    "cotExtrem": null,
-   "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel.",
+   "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
    "istCross": false
   },
   {
    "paar": "NZD/USD",
-   "baseScore": -1,
+   "baseScore": -3,
    "tiltCot": -4,
    "tiltZins": 1,
    "tiltGesamt": -3,
-   "score": -4,
+   "score": -6,
    "cotExtrem": null,
-   "treiber": "Fester Dollar gegen extreme Short-Wette (Squeeze-Puffer) = klein.",
+   "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
    "istCross": false
   },
   {
@@ -4190,24 +4161,24 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/CHF",
-   "baseScore": 2,
+   "baseScore": 3,
    "tiltCot": 2,
    "tiltZins": 4,
    "tiltGesamt": 6,
-   "score": 8,
+   "score": 9,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-18T13:43:28.591Z",
+  "stand": "2026-12-18T14:12:33.101Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
-  "gefunden": 104,
-  "gewertet": 48,
-  "nichtWertbar": 56,
+  "gefunden": 108,
+  "gewertet": 49,
+  "nichtWertbar": 59,
   "treffer": 23,
-  "quote": 48,
+  "quote": 47,
   "zinsentscheide": {
    "treffer": 12,
    "gesamt": 13,
@@ -4215,15 +4186,15 @@ window.MAKRO_DATA = {
   },
   "datenPrognosen": {
    "treffer": 11,
-   "gesamt": 35,
+   "gesamt": 36,
    "quote": 31,
-   "pWert": 0.041
+   "pWert": 0.029
   },
   "richtungBeiAbweichung": {
    "treffer": 9,
-   "gesamt": 27,
-   "quote": 33,
-   "pWert": 0.122
+   "gesamt": 28,
+   "quote": 32,
+   "pWert": 0.087
   },
   "richtungsCalls": {
    "treffer": 9,
@@ -4233,8 +4204,8 @@ window.MAKRO_DATA = {
   },
   "exakt": {
    "treffer": 10,
-   "gesamt": 27,
-   "quote": 37
+   "gesamt": 28,
+   "quote": 36
   },
   "textdeutung": {
    "treffer": 13,
@@ -4242,15 +4213,6 @@ window.MAKRO_DATA = {
    "quote": 62
   },
   "letzte": [
-   {
-    "event": "US-Einzelhandel Oktober (im Monat)",
-    "datum": "2026-11-17",
-    "richtung": "hoeher",
-    "tatsaechlich": "hoeher",
-    "konsens": "0.1%",
-    "ist": "0.2%",
-    "treffer": true
-   },
    {
     "event": "Kanadas Verbraucherpreise CPI Oktober (im Jahr)",
     "datum": "2026-11-16",
@@ -4313,6 +4275,15 @@ window.MAKRO_DATA = {
     "konsens": "3.7%",
     "ist": "3.6%",
     "treffer": true
+   },
+   {
+    "event": "US-Erzeugerpreise (PPI) November, im Monat",
+    "datum": "2026-12-15",
+    "richtung": "wie_erwartet",
+    "tatsaechlich": "hoeher",
+    "konsens": "0.2%",
+    "ist": "0.4%",
+    "treffer": false
    }
   ]
  },
@@ -4684,11 +4655,11 @@ window.MAKRO_DATA = {
  },
  "momentum": {
   "USD": {
-   "ueber": 22,
+   "ueber": 23,
    "unter": 25,
-   "gleich": 31,
-   "gesamt": 78,
-   "score": -3
+   "gleich": 32,
+   "gesamt": 80,
+   "score": -2
   },
   "CAD": {
    "ueber": 6,
@@ -4745,7 +4716,7 @@ window.MAKRO_DATA = {
   "treffer": 98,
   "gesamt": 210,
   "quote": 47,
-  "wochenErfasst": 25,
+  "wochenErfasst": 26,
   "proPaar": {
    "USD/JPY": {
     "treffer": 8,
@@ -5402,6 +5373,26 @@ window.MAKRO_DATA = {
    "notiz": "auto:TV cpiYoY (2026-12-16)"
   },
   {
+   "datum": "2026-12-15T08:30:00-05:00",
+   "land": "USD",
+   "titel": "Core PPI m/m",
+   "impact": "High",
+   "prognose": "0.2%",
+   "vorher": "0.3%",
+   "actual": "0.4%",
+   "notiz": null
+  },
+  {
+   "datum": "2026-12-15T08:30:00-05:00",
+   "land": "USD",
+   "titel": "PPI m/m",
+   "impact": "High",
+   "prognose": "-0.1%",
+   "vorher": "0.3%",
+   "actual": "-0.1%",
+   "notiz": null
+  },
+  {
    "datum": "2026-12-15T02:00:00-05:00",
    "land": "GBP",
    "titel": "Unemployment Rate",
@@ -5910,26 +5901,6 @@ window.MAKRO_DATA = {
    "vorher": "3.1%",
    "actual": "3.5%",
    "notiz": "auto:TV cpiYoY (2026-10-21)"
-  },
-  {
-   "datum": "2026-10-19T08:30:00-04:00",
-   "land": "CAD",
-   "titel": "CPI m/m",
-   "impact": "High",
-   "prognose": "0.2%",
-   "vorher": "-0.1%",
-   "actual": "0.1%",
-   "notiz": null
-  },
-  {
-   "datum": "2026-10-19T08:30:00-04:00",
-   "land": "CAD",
-   "titel": "Median CPI y/y",
-   "impact": "High",
-   "prognose": "2.0%",
-   "vorher": "2.0%",
-   "actual": "1.9",
-   "notiz": null
   }
  ],
  "anzahlGespeichert": 2873

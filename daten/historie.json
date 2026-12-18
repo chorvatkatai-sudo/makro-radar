@@ -27718,7 +27718,7 @@
       "impact": "High",
       "prognose": "0.2%",
       "vorher": "0.3%",
-      "actual": null,
+      "actual": "0.4%",
       "notiz": null
     },
     "2026-12-15T08:30:00-05:00|USD|PPI m/m": {
@@ -27728,7 +27728,7 @@
       "impact": "High",
       "prognose": "-0.1%",
       "vorher": "0.3%",
-      "actual": null,
+      "actual": "-0.1%",
       "notiz": null
     },
     "2026-12-15T08:30:00-05:00|USD|Empire State Manufacturing Index": {

@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-18T17:57:25.984Z",
+ "erstellt": "2026-12-18T18:42:55.018Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -2649,7 +2649,7 @@ window.MAKRO_DATA = {
    "title": "Baker Hughes Gas Rig Count",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "126",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2659,7 +2659,7 @@ window.MAKRO_DATA = {
    "title": "Baker Hughes Oil Rig Count",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "476",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3599,15 +3599,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-18T17:57:07.937Z",
+  "stand": "2026-12-18T18:42:53.633Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.29,
+    "wert": 106.26,
     "tagProzent": 0,
-    "wocheProzent": 0.35,
+    "wocheProzent": 0.32,
     "renditeDelta": false,
     "verlauf": [
      103.9,
@@ -3630,17 +3630,17 @@ window.MAKRO_DATA = {
      105.72,
      106.62,
      106.05,
-     106.29,
-     106.29
+     106.26,
+     106.26
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 18.28,
+    "wert": 18.09,
     "tagProzent": 0,
-    "wocheProzent": -25.72,
+    "wocheProzent": -26.49,
     "renditeDelta": false,
     "verlauf": [
      35.89,
@@ -3663,17 +3663,17 @@ window.MAKRO_DATA = {
      25.4,
      23.77,
      20.38,
-     18.28,
-     18.28
+     18.09,
+     18.09
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 81.2,
+    "wert": 81.32,
     "tagProzent": 0,
-    "wocheProzent": 4.75,
+    "wocheProzent": 4.9,
     "renditeDelta": false,
     "verlauf": [
      83.21,
@@ -3696,17 +3696,17 @@ window.MAKRO_DATA = {
      76.08,
      78.34,
      81.51,
-     81.2,
-     81.2
+     81.32,
+     81.32
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 88.14,
+    "wert": 88.27,
     "tagProzent": 0,
-    "wocheProzent": 3.96,
+    "wocheProzent": 4.12,
     "renditeDelta": false,
     "verlauf": [
      91.98,
@@ -3729,17 +3729,17 @@ window.MAKRO_DATA = {
      83.17,
      86.18,
      89.66,
-     88.14,
-     88.14
+     88.27,
+     88.27
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3672.9,
+    "wert": 3674.3,
     "tagProzent": 0,
-    "wocheProzent": -0.45,
+    "wocheProzent": -0.41,
     "renditeDelta": false,
     "verlauf": [
      3685.5,
@@ -3762,8 +3762,8 @@ window.MAKRO_DATA = {
      3738.1,
      3638.8,
      3734.6,
-     3672.9,
-     3672.9
+     3674.3,
+     3674.3
     ]
    },
    "US02Y": {
@@ -3783,7 +3783,7 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.979,
+    "wert": 4.981,
     "tagProzent": 0,
     "wocheProzent": 0.12,
     "renditeDelta": true,
@@ -3808,8 +3808,8 @@ window.MAKRO_DATA = {
      4.839,
      4.895,
      4.971,
-     4.979,
-     4.979
+     4.981,
+     4.981
     ]
    },
    "US30Y": {
@@ -3849,9 +3849,9 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 45661.34,
+    "wert": 45797.11,
     "tagProzent": 0,
-    "wocheProzent": -0.08,
+    "wocheProzent": 0.22,
     "renditeDelta": false,
     "verlauf": [
      59321.42,
@@ -3874,8 +3874,8 @@ window.MAKRO_DATA = {
      44234.39,
      43988.54,
      44772.54,
-     45661.34,
-     45661.34
+     45797.11,
+     45797.11
     ]
    },
    "FEDFUT": {
@@ -4007,28 +4007,28 @@ window.MAKRO_DATA = {
    "stand": "2026-12-18",
    "werte": {
     "USD": {
-     "wert": 4.809,
-     "wocheDelta": -0.017
+     "wert": 4.815,
+     "wocheDelta": -0.011
     },
     "EUR": {
-     "wert": 3.066,
-     "wocheDelta": 0.018
+     "wert": 3.049,
+     "wocheDelta": 0.001
     },
     "GBP": {
-     "wert": 4.654,
-     "wocheDelta": -0.215
+     "wert": 4.652,
+     "wocheDelta": -0.217
     },
     "JPY": {
-     "wert": 1.893,
-     "wocheDelta": 0.052
+     "wert": 1.861,
+     "wocheDelta": 0.02
     },
     "AUD": {
      "wert": 4.552,
      "wocheDelta": -0.13
     },
     "CAD": {
-     "wert": 3.249,
-     "wocheDelta": -0.102
+     "wert": 3.257,
+     "wocheDelta": -0.094
     },
     "CHF": {
      "wert": 0.227,
@@ -4053,9 +4053,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/USD",
    "baseScore": -3,
    "tiltCot": -1,
-   "tiltZins": 1,
-   "tiltGesamt": 0,
-   "score": -3,
+   "tiltZins": 0,
+   "tiltGesamt": -1,
+   "score": -4,
    "cotExtrem": "erhoeht",
    "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
    "istCross": false
@@ -4075,9 +4075,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": -1,
-   "tiltZins": -3,
-   "tiltGesamt": -4,
-   "score": -1,
+   "tiltZins": -1,
+   "tiltGesamt": -2,
+   "score": 1,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
    "istCross": false
@@ -4141,9 +4141,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 1,
    "tiltCot": -2,
-   "tiltZins": -1,
-   "tiltGesamt": -3,
-   "score": -2,
+   "tiltZins": 0,
+   "tiltGesamt": -2,
+   "score": -1,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -4163,16 +4163,16 @@ window.MAKRO_DATA = {
    "paar": "EUR/CHF",
    "baseScore": 3,
    "tiltCot": 2,
-   "tiltZins": 5,
-   "tiltGesamt": 7,
-   "score": 10,
+   "tiltZins": 4,
+   "tiltGesamt": 6,
+   "score": 9,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-18T17:57:08.322Z",
+  "stand": "2026-12-18T18:42:54.449Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 49,
@@ -4288,7 +4288,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-18T17:57:25.983Z",
+  "stand": "2026-12-18T18:42:55.017Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4536,7 +4536,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-18T17:57:08.308Z",
+  "stand": "2026-12-18T18:42:54.109Z",
   "quellen": [
    "ForexLive",
    "FXStreet",

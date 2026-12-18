@@ -1465,7 +1465,7 @@
     "title": "Baker Hughes Gas Rig Count",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "126",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1475,7 +1475,7 @@
     "title": "Baker Hughes Oil Rig Count",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "476",
     "actual": null,
     "quelle": "tradingview"
   },

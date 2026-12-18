@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-18T17:57:08.310Z",
+  "stand": "2026-12-18T18:42:54.213Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -7,9 +7,9 @@
       "paar": "EUR/USD",
       "baseScore": -3,
       "tiltCot": -1,
-      "tiltZins": 1,
-      "tiltGesamt": 0,
-      "score": -3,
+      "tiltZins": 0,
+      "tiltGesamt": -1,
+      "score": -4,
       "cotExtrem": "erhoeht",
       "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
       "istCross": false
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": 3,
       "tiltCot": -1,
-      "tiltZins": -3,
-      "tiltGesamt": -4,
-      "score": -1,
+      "tiltZins": -1,
+      "tiltGesamt": -2,
+      "score": 1,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
       "istCross": false
@@ -95,9 +95,9 @@
       "paar": "EUR/JPY",
       "baseScore": 1,
       "tiltCot": -2,
-      "tiltZins": -1,
-      "tiltGesamt": -3,
-      "score": -2,
+      "tiltZins": 0,
+      "tiltGesamt": -2,
+      "score": -1,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -117,9 +117,9 @@
       "paar": "EUR/CHF",
       "baseScore": 3,
       "tiltCot": 2,
-      "tiltZins": 5,
-      "tiltGesamt": 7,
-      "score": 10,
+      "tiltZins": 4,
+      "tiltGesamt": 6,
+      "score": 9,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

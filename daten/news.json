@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-18T06:11:51.274Z",
+  "stand": "2026-12-18T13:43:28.580Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
+      "datum": "2026-12-18T12:39:39.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+      "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
+      "datum": "2026-12-18T10:55:10.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-110/",
+      "datum": "2026-12-18T07:32:32.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
+      "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
+      "datum": "2026-12-18T07:02:46.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Germany consumer sentiment worsens as Christmas spending fails to deliver",
+      "link": "https://investinglive.com/news/germany-consumer-sentiment-worsens-as-christmas-spending-fails-to-deliver/",
+      "datum": "2026-12-18T07:02:43.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
@@ -65,36 +95,6 @@
       "titel": "US House votes to override Trump's Epstein files veto (update: Senate too)",
       "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
       "datum": "2026-12-17T15:38:32.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US November pending home sales -0.6% vs -0.1% expected",
-      "link": "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
-      "datum": "2026-12-17T15:01:17.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
-      "link": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
-      "datum": "2026-12-17T13:31:01.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Canada November PPI -2.9% vs -0.1% expected",
-      "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
-      "datum": "2026-12-17T13:30:35.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US initial claims for the current week 181K vs 195K estimate",
-      "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
-      "datum": "2026-12-17T13:30:22.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US November import price index +0.8% m/m vs -0.4% expected",
-      "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
-      "datum": "2026-12-17T13:30:15.000Z"
     },
     {
       "quelle": "Fed",

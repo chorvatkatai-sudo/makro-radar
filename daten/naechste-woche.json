@@ -104,7 +104,7 @@
     "country": "EUR",
     "title": "Consumer Confidence Flash",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "-16.6",
     "previous": "-16.9",
     "actual": null,
     "quelle": "tradingview"
@@ -274,7 +274,7 @@
     "country": "GBP",
     "title": "GDP Growth Rate QoQ Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "0.7%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -284,7 +284,7 @@
     "country": "GBP",
     "title": "GDP Growth Rate YoY Final",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "1.9%",
     "previous": "1.4%",
     "actual": null,
     "quelle": "tradingview"
@@ -354,7 +354,7 @@
     "country": "USD",
     "title": "CB Consumer Confidence",
     "impact": "Medium",
-    "forecast": "98.2",
+    "forecast": "98.3",
     "previous": "103.3",
     "actual": null,
     "quelle": "tradingview"
@@ -754,7 +754,7 @@
     "country": "USD",
     "title": "Personal Spending MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "0.3%",
     "previous": "0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -814,7 +814,7 @@
     "country": "USD",
     "title": "PCE Price Index YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "3.7%",
     "previous": "3.8%",
     "actual": null,
     "quelle": "tradingview"
@@ -824,7 +824,7 @@
     "country": "USD",
     "title": "Personal Income MoM",
     "impact": "High",
-    "forecast": "",
+    "forecast": "0.3%",
     "previous": "0.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -834,7 +834,7 @@
     "country": "CAD",
     "title": "Monthly GDP MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0.2%",
     "previous": "-0.3%",
     "actual": null,
     "quelle": "tradingview"
@@ -954,7 +954,7 @@
     "country": "USD",
     "title": "Durable Goods Orders MoM",
     "impact": "High",
-    "forecast": "-0.3%",
+    "forecast": "-0.4%",
     "previous": "0.2%",
     "actual": null,
     "quelle": "tradingview"
@@ -974,7 +974,7 @@
     "country": "USD",
     "title": "Non Defense Goods Orders Ex Air",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "0.8%",
     "previous": "1.2%",
     "actual": null,
     "quelle": "tradingview"

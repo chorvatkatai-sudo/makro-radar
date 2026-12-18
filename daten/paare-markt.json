@@ -1,28 +1,28 @@
 {
-  "stand": "2026-12-17T18:10:34.808Z",
+  "stand": "2026-12-18T06:11:16.633Z",
   "ausBriefing": "2026-12-11",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": -2,
+      "baseScore": 1,
       "tiltCot": -1,
       "tiltZins": 0,
       "tiltGesamt": -1,
-      "score": -3,
+      "score": 0,
       "cotExtrem": "erhoeht",
-      "treiber": "Dollar-Stärke lastet, aber vom Hoch zurück; Zins-Erhöhung der EZB Do + Rekord-Short federn ab.",
+      "treiber": "EZB erhöhte, Euro gewann leicht gegen den Dollar – bucht sich vorsichtig gegen den Dollar-Block.",
       "istCross": false
     },
     {
       "paar": "GBP/USD",
-      "baseScore": -2,
+      "baseScore": -5,
       "tiltCot": -1,
       "tiltZins": -7,
       "tiltGesamt": -8,
-      "score": -10,
+      "score": -13,
       "cotExtrem": null,
-      "treiber": "Pfund ohne eigenen Treiber unter der Dollar-Stärke; Arbeitsmarkt heute, Bank-von-England-Entscheid Do knapp.",
+      "treiber": "Überraschungs-Halt der Bank von England → Pfund auf 8-Monats-Tief, eigene Schwäche-Story.",
       "istCross": false
     },
     {
@@ -33,7 +33,7 @@
       "tiltGesamt": -3,
       "score": -4,
       "cotExtrem": null,
-      "treiber": "Yen-Kurzzins fiel am wenigsten + Zins-Erhöhung der Bank von Japan Fr; Intervention deckelt beide Seiten.",
+      "treiber": "BoJ-Erhöhung gibt dem Yen etwas Boden, aber schwacher Yen/Carry deckelt; Interventions-Risiko bei ~170.",
       "istCross": false
     },
     {
@@ -44,18 +44,18 @@
       "tiltGesamt": -11,
       "score": -11,
       "cotExtrem": null,
-      "treiber": "Chinas Schwäche bremst, aber der kräftige Abbau der extremen Short-Wette (Teil-Squeeze) hält den Australier nahe neutral gegen den festen Dollar.",
+      "treiber": "Jobs gemischt, Short-Squeeze weitgehend durch, Risk-on hilft = bewusst neutral.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 3,
+      "baseScore": 2,
       "tiltCot": 5,
       "tiltZins": 6,
       "tiltGesamt": 11,
-      "score": 14,
+      "score": 13,
       "cotExtrem": null,
-      "treiber": "Klarster Dollar-Long: Kanadas Inflation überraschend weich (Zins-Pause wahrscheinlich) + Öl schwach + Kurzzins fiel am stärksten.",
+      "treiber": "Fester Dollar + kühlere kanadische Inflation gegen Öl-Erholung = leicht pro-Dollar.",
       "istCross": false
     },
     {
@@ -66,38 +66,38 @@
       "tiltGesamt": 7,
       "score": 9,
       "cotExtrem": null,
-      "treiber": "Dollar gewann das Hafen-Rennen gegen den Franken, Schweizer Notenbank 0%.",
+      "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel.",
       "istCross": false
     },
     {
       "paar": "NZD/USD",
-      "baseScore": -2,
+      "baseScore": -1,
       "tiltCot": -4,
       "tiltZins": -2,
       "tiltGesamt": -6,
-      "score": -8,
+      "score": -7,
       "cotExtrem": null,
-      "treiber": "China-Schwäche + nervösere Börsen = Verlierer; extreme Short-Wette (Squeeze) bremst.",
+      "treiber": "Fester Dollar gegen extreme Short-Wette (Squeeze-Puffer) = klein.",
       "istCross": false
     },
     {
       "paar": "EUR/GBP",
-      "baseScore": 0,
+      "baseScore": 4,
       "tiltCot": -1,
       "tiltZins": 7,
       "tiltGesamt": 6,
-      "score": 6,
+      "score": 10,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": -1,
+      "baseScore": 1,
       "tiltCot": -2,
       "tiltZins": 0,
       "tiltGesamt": -2,
-      "score": -3,
+      "score": -1,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 0,
+      "baseScore": 2,
       "tiltCot": 2,
       "tiltZins": 5,
       "tiltGesamt": 7,
-      "score": 7,
+      "score": 9,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

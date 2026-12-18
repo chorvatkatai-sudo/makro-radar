@@ -28198,7 +28198,7 @@
       "impact": "High",
       "prognose": "21.5K",
       "vorher": "-43.5K",
-      "actual": null,
+      "actual": "18K",
       "notiz": null
     },
     "2026-12-16T19:30:00-05:00|AUD|Unemployment Rate": {
@@ -28208,7 +28208,7 @@
       "impact": "High",
       "prognose": "4.9%",
       "vorher": "4.9%",
-      "actual": null,
+      "actual": "4.8%",
       "notiz": null
     },
     "2026-12-17T03:00:00-05:00|CHF|SECO Economic Forecasts": {
@@ -28288,7 +28288,7 @@
       "impact": "High",
       "prognose": "4.25%",
       "vorher": "4.00%",
-      "actual": null,
+      "actual": "4.00%",
       "notiz": null
     },
     "2026-12-17T08:15:00-05:00|EUR|Main Refinancing Rate": {
@@ -28498,7 +28498,7 @@
       "impact": "High",
       "prognose": "<1.50%",
       "vorher": "<1.25%",
-      "actual": null,
+      "actual": "1.50%",
       "notiz": null
     },
     "2026-12-17T22:30:00-05:00|JPY|Monetary Policy Statement": {

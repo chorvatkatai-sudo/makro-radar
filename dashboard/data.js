@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-18T14:12:33.101Z",
+ "erstellt": "2026-12-18T17:57:25.984Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -1488,7 +1488,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "title": "Public Sector Net Borrowing Ex Banks",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "10.5 £",
    "previous": "17.036 £",
    "actual": null,
    "quelle": "tradingview"
@@ -2404,6 +2404,36 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "Jobless Claims 4-week Average",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "187",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "Initial Jobless Claims",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "181",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-23T13:30:00.000Z",
+   "country": "USD",
+   "title": "Continuing Jobless Claims",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1683",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
    "date": "2026-12-23T15:00:00.000Z",
    "country": "USD",
    "title": "Dallas Fed Trimmed Mean PCE",
@@ -2740,36 +2770,6 @@ window.MAKRO_DATA = {
    "impact": "Medium",
    "forecast": "",
    "previous": "1.4%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "Jobless Claims 4-week Average",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "187",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "Initial Jobless Claims",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "181",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-24T13:30:00.000Z",
-   "country": "USD",
-   "title": "Continuing Jobless Claims",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1683",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3599,15 +3599,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-18T13:43:28.062Z",
+  "stand": "2026-12-18T17:57:07.937Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.18,
+    "wert": 106.29,
     "tagProzent": 0,
-    "wocheProzent": 0.25,
+    "wocheProzent": 0.35,
     "renditeDelta": false,
     "verlauf": [
      103.9,
@@ -3630,17 +3630,17 @@ window.MAKRO_DATA = {
      105.72,
      106.62,
      106.05,
-     106.18,
-     106.18
+     106.29,
+     106.29
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 20.77,
+    "wert": 18.28,
     "tagProzent": 0,
-    "wocheProzent": -15.6,
+    "wocheProzent": -25.72,
     "renditeDelta": false,
     "verlauf": [
      35.89,
@@ -3663,17 +3663,17 @@ window.MAKRO_DATA = {
      25.4,
      23.77,
      20.38,
-     20.77,
-     20.77
+     18.28,
+     18.28
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 80.59,
+    "wert": 81.2,
     "tagProzent": 0,
-    "wocheProzent": 3.96,
+    "wocheProzent": 4.75,
     "renditeDelta": false,
     "verlauf": [
      83.21,
@@ -3696,17 +3696,17 @@ window.MAKRO_DATA = {
      76.08,
      78.34,
      81.51,
-     80.59,
-     80.59
+     81.2,
+     81.2
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 87.67,
+    "wert": 88.14,
     "tagProzent": 0,
-    "wocheProzent": 3.41,
+    "wocheProzent": 3.96,
     "renditeDelta": false,
     "verlauf": [
      91.98,
@@ -3729,17 +3729,17 @@ window.MAKRO_DATA = {
      83.17,
      86.18,
      89.66,
-     87.67,
-     87.67
+     88.14,
+     88.14
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3662.6,
+    "wert": 3672.9,
     "tagProzent": 0,
-    "wocheProzent": -0.73,
+    "wocheProzent": -0.45,
     "renditeDelta": false,
     "verlauf": [
      3685.5,
@@ -3762,8 +3762,8 @@ window.MAKRO_DATA = {
      3738.1,
      3638.8,
      3734.6,
-     3662.6,
-     3662.6
+     3672.9,
+     3672.9
     ]
    },
    "US02Y": {
@@ -3783,7 +3783,7 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.975,
+    "wert": 4.979,
     "tagProzent": 0,
     "wocheProzent": 0.12,
     "renditeDelta": true,
@@ -3808,15 +3808,15 @@ window.MAKRO_DATA = {
      4.839,
      4.895,
      4.971,
-     4.975,
-     4.975
+     4.979,
+     4.979
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.372,
+    "wert": 5.375,
     "tagProzent": 0,
     "wocheProzent": 0.13,
     "renditeDelta": true,
@@ -3841,17 +3841,17 @@ window.MAKRO_DATA = {
      5.243,
      5.298,
      5.364,
-     5.372,
-     5.372
+     5.375,
+     5.375
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 43890.01,
+    "wert": 45661.34,
     "tagProzent": 0,
-    "wocheProzent": -3.95,
+    "wocheProzent": -0.08,
     "renditeDelta": false,
     "verlauf": [
      59321.42,
@@ -3874,8 +3874,8 @@ window.MAKRO_DATA = {
      44234.39,
      43988.54,
      44772.54,
-     43890.01,
-     43890.01
+     45661.34,
+     45661.34
     ]
    },
    "FEDFUT": {
@@ -3883,7 +3883,7 @@ window.MAKRO_DATA = {
     "einheit": "%",
     "typ": "rendite",
     "wert": 4.53,
-    "tagProzent": 0,
+    "tagProzent": -0.01,
     "wocheProzent": 0.46,
     "renditeDelta": true,
     "verlauf": [
@@ -3907,13 +3907,13 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
-     4.53,
+     4.54,
      4.53
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
   },
-  "kurve2s10s": 0.15,
+  "kurve2s10s": 0.16,
   "cot": {
    "stand": "2026-12-14",
    "waehrungen": {
@@ -4007,32 +4007,32 @@ window.MAKRO_DATA = {
    "stand": "2026-12-18",
    "werte": {
     "USD": {
-     "wert": 4.813,
-     "wocheDelta": -0.013
+     "wert": 4.809,
+     "wocheDelta": -0.017
     },
     "EUR": {
-     "wert": 3.052,
-     "wocheDelta": 0.004
+     "wert": 3.066,
+     "wocheDelta": 0.018
     },
     "GBP": {
-     "wert": 4.653,
-     "wocheDelta": -0.216
+     "wert": 4.654,
+     "wocheDelta": -0.215
     },
     "JPY": {
-     "wert": 1.869,
-     "wocheDelta": 0.028
+     "wert": 1.893,
+     "wocheDelta": 0.052
     },
     "AUD": {
      "wert": 4.552,
      "wocheDelta": -0.13
     },
     "CAD": {
-     "wert": 3.236,
-     "wocheDelta": -0.115
+     "wert": 3.249,
+     "wocheDelta": -0.102
     },
     "CHF": {
-     "wert": 0.224,
-     "wocheDelta": -0.101
+     "wert": 0.227,
+     "wocheDelta": -0.098
     },
     "NZD": {
      "wert": 3.91,
@@ -4053,9 +4053,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/USD",
    "baseScore": -3,
    "tiltCot": -1,
-   "tiltZins": 0,
-   "tiltGesamt": -1,
-   "score": -4,
+   "tiltZins": 1,
+   "tiltGesamt": 0,
+   "score": -3,
    "cotExtrem": "erhoeht",
    "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
    "istCross": false
@@ -4075,9 +4075,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": -1,
-   "tiltZins": -2,
-   "tiltGesamt": -3,
-   "score": 0,
+   "tiltZins": -3,
+   "tiltGesamt": -4,
+   "score": -1,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
    "istCross": false
@@ -4097,9 +4097,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 4,
    "tiltCot": 5,
-   "tiltZins": 4,
-   "tiltGesamt": 9,
-   "score": 13,
+   "tiltZins": 3,
+   "tiltGesamt": 8,
+   "score": 12,
    "cotExtrem": null,
    "treiber": "Dollar-stark + kanadische Inflation kollabierte (Senkungs-Spielraum); gedeckelt durch Öl +4% (Loonie-Rückenwind) = Spannung.",
    "istCross": false
@@ -4108,9 +4108,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 4,
    "tiltCot": 3,
-   "tiltZins": 4,
-   "tiltGesamt": 7,
-   "score": 11,
+   "tiltZins": 3,
+   "tiltGesamt": 6,
+   "score": 10,
    "cotExtrem": null,
    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
    "istCross": false
@@ -4141,9 +4141,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 1,
    "tiltCot": -2,
-   "tiltZins": 0,
-   "tiltGesamt": -2,
-   "score": -1,
+   "tiltZins": -1,
+   "tiltGesamt": -3,
+   "score": -2,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -4163,16 +4163,16 @@ window.MAKRO_DATA = {
    "paar": "EUR/CHF",
    "baseScore": 3,
    "tiltCot": 2,
-   "tiltZins": 4,
-   "tiltGesamt": 6,
-   "score": 9,
+   "tiltZins": 5,
+   "tiltGesamt": 7,
+   "score": 10,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-18T14:12:33.101Z",
+  "stand": "2026-12-18T17:57:08.322Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 49,
@@ -4288,35 +4288,35 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-18T13:43:28.723Z",
+  "stand": "2026-12-18T17:57:25.983Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
-   "faelle": 58,
-   "treffer": 33,
-   "quote": 57,
-   "schnittGerichtet": 0.067,
+   "faelle": 59,
+   "treffer": 34,
+   "quote": 58,
+   "schnittGerichtet": 0.071,
    "schnittBetrag": 0.304,
-   "pWert": 0.358,
+   "pWert": 0.298,
    "belastbar": false
   },
   "gesamtRoh": {
-   "faelle": 110,
-   "treffer": 63,
-   "quote": 57,
-   "schnittGerichtet": 0.064,
+   "faelle": 111,
+   "treffer": 64,
+   "quote": 58,
+   "schnittGerichtet": 0.066,
    "schnittBetrag": 0.329,
-   "pWert": 0.152,
+   "pWert": 0.128,
    "belastbar": false
   },
   "jeWaehrung": {
    "USD": {
-    "faelle": 18,
-    "treffer": 8,
-    "quote": 44,
-    "schnittGerichtet": -0.003,
-    "schnittBetrag": 0.297,
-    "pWert": 0.815,
+    "faelle": 19,
+    "treffer": 9,
+    "quote": 47,
+    "schnittGerichtet": 0.013,
+    "schnittBetrag": 0.298,
+    "pWert": 1,
     "belastbar": false
    },
    "CAD": {
@@ -4358,12 +4358,12 @@ window.MAKRO_DATA = {
   },
   "jeKategorie": {
    "Inflation": {
-    "faelle": 26,
-    "treffer": 19,
-    "quote": 73,
-    "schnittGerichtet": 0.143,
-    "schnittBetrag": 0.281,
-    "pWert": 0.029,
+    "faelle": 27,
+    "treffer": 20,
+    "quote": 74,
+    "schnittGerichtet": 0.149,
+    "schnittBetrag": 0.282,
+    "pWert": 0.019,
     "belastbar": true
    },
    "Arbeitsmarkt": {
@@ -4396,11 +4396,11 @@ window.MAKRO_DATA = {
   },
   "jeWaehrungRoh": {
    "USD": {
-    "faelle": 44,
-    "treffer": 22,
-    "quote": 50,
-    "schnittGerichtet": 0.012,
-    "schnittBetrag": 0.317,
+    "faelle": 45,
+    "treffer": 23,
+    "quote": 51,
+    "schnittGerichtet": 0.018,
+    "schnittBetrag": 0.316,
     "pWert": 1,
     "belastbar": false
    },
@@ -4442,15 +4442,6 @@ window.MAKRO_DATA = {
    }
   },
   "letzte": [
-   {
-    "datum": "2026-11-16",
-    "land": "CAD",
-    "titel": "CPI m/m (+1 weitere)",
-    "ueberraschung": "niedriger",
-    "erwartet": "schwächer",
-    "bewegung": -0.036,
-    "wieErwartet": true
-   },
    {
     "datum": "2026-11-17",
     "land": "USD",
@@ -4515,6 +4506,15 @@ window.MAKRO_DATA = {
     "wieErwartet": true
    },
    {
+    "datum": "2026-12-15",
+    "land": "USD",
+    "titel": "Core PPI m/m",
+    "ueberraschung": "hoeher",
+    "erwartet": "stärker",
+    "bewegung": 0.3,
+    "wieErwartet": true
+   },
+   {
     "datum": "2026-12-16",
     "land": "GBP",
     "titel": "CPI y/y",
@@ -4536,13 +4536,25 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-18T13:43:28.580Z",
+  "stand": "2026-12-18T17:57:08.308Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
+    "link": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
+    "datum": "2026-12-18T15:00:08.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Canada October retail sales -1.0% vs -1.5% expected",
+    "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
+    "datum": "2026-12-18T13:30:11.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
@@ -4610,12 +4622,6 @@ window.MAKRO_DATA = {
     "datum": "2026-12-17T20:30:00.000Z"
    },
    {
-    "quelle": "ForexLive",
-    "titel": "European stocks rally as the ECB hikes and the Bank of England holds",
-    "link": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
-    "datum": "2026-12-17T17:14:10.000Z"
-   },
-   {
     "quelle": "Fed",
     "titel": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -4626,12 +4632,6 @@ window.MAKRO_DATA = {
     "titel": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
     "datum": "2026-12-17T16:00:00.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US House votes to override Trump's Epstein files veto (update: Senate too)",
-    "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
-    "datum": "2026-12-17T15:38:32.000Z"
    },
    {
     "quelle": "Fed",

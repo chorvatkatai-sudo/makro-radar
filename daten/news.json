@@ -1,11 +1,47 @@
 {
-  "stand": "2026-12-17T18:10:34.805Z",
+  "stand": "2026-12-18T06:11:51.274Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
+      "datum": "2026-12-18T04:18:22.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
+      "link": "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/",
+      "datum": "2026-12-18T02:52:05.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
+      "link": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
+      "datum": "2026-12-17T23:32:35.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
+      "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
+      "datum": "2026-12-17T21:53:42.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
+      "datum": "2026-12-17T21:48:55.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "datum": "2026-12-17T20:30:00.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "European stocks rally as the ECB hikes and the Bank of England holds",
@@ -26,7 +62,7 @@
     },
     {
       "quelle": "ForexLive",
-      "titel": "US House votes to override Trump's Epstein files veto",
+      "titel": "US House votes to override Trump's Epstein files veto (update: Senate too)",
       "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
       "datum": "2026-12-17T15:38:32.000Z"
     },
@@ -50,12 +86,6 @@
     },
     {
       "quelle": "ForexLive",
-      "titel": "US November housing starts 1.191m vs 1.254m expected",
-      "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
-      "datum": "2026-12-17T13:30:28.000Z"
-    },
-    {
-      "quelle": "ForexLive",
       "titel": "US initial claims for the current week 181K vs 195K estimate",
       "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
       "datum": "2026-12-17T13:30:22.000Z"
@@ -65,30 +95,6 @@
       "titel": "US November import price index +0.8% m/m vs -0.4% expected",
       "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
       "datum": "2026-12-17T13:30:15.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/",
-      "datum": "2026-12-17T12:44:20.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Eurozone inflation eases as wage growth picks up ahead of ECB decision",
-      "link": "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/",
-      "datum": "2026-12-17T10:00:24.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "German business confidence edges higher in December but the outlook remains uncertain",
-      "link": "https://investinglive.com/news/german-business-confidence-edges-higher-in-december-but-the-outlook-remains-uncertain/",
-      "datum": "2026-12-17T09:00:40.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "French business confidence improves slightly but remains subdued in December",
-      "link": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
-      "datum": "2026-12-17T07:45:40.000Z"
     },
     {
       "quelle": "Fed",
@@ -106,12 +112,6 @@
       "quelle": "Fed",
       "titel": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "datum": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "datum": "2026-12-09T19:00:00.000Z"
     }
   ]

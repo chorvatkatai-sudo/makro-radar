@@ -1684,7 +1684,7 @@
     "country": "JPY",
     "title": "Tokyo Core CPI YoY",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "3.2%",
     "previous": "2.9%",
     "actual": null,
     "quelle": "tradingview"
@@ -1704,7 +1704,7 @@
     "country": "JPY",
     "title": "Jobs/applications ratio",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "1.19",
     "previous": "1.19",
     "actual": null,
     "quelle": "tradingview"
@@ -1714,7 +1714,7 @@
     "country": "JPY",
     "title": "Unemployment Rate",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "2.4%",
     "previous": "2.4%",
     "actual": null,
     "quelle": "tradingview"
@@ -1744,7 +1744,7 @@
     "country": "JPY",
     "title": "Housing Starts YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0.4%",
     "previous": "-10%",
     "actual": null,
     "quelle": "tradingview"

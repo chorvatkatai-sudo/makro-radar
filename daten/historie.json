@@ -28710,6 +28710,26 @@
       "vorher": "-0.2%",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-17T21:53:00-05:00|JPY|BOJ Policy Rate": {
+      "datum": "2026-12-17T21:53:00-05:00",
+      "land": "JPY",
+      "titel": "BOJ Policy Rate",
+      "impact": "High",
+      "prognose": "<1.50%",
+      "vorher": "<1.25%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-17T21:53:00-05:00|JPY|Monetary Policy Statement": {
+      "datum": "2026-12-17T21:53:00-05:00",
+      "land": "JPY",
+      "titel": "Monetary Policy Statement",
+      "impact": "High",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

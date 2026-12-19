@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-18T22:40:32.847Z",
+ "erstellt": "2026-12-19T06:08:30.341Z",
  "wochenStart": "2026-12-13",
  "events": [
   {
@@ -3111,26 +3111,24 @@ window.MAKRO_DATA = {
    "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
-   "stand": "2026-12-18",
-   "wochentag": "Freitag",
-   "tenor": "Japan hob heute früh die Zinsen auf ein 31-Jahres-Hoch, doch der Dollar bleibt König. Die Überraschung war gestern die Bank von England: Sie erhöhte NICHT – das Pfund fiel auf ein 8-Monats-Tief.",
+   "stand": "2026-12-19",
+   "wochentag": "Samstag",
+   "tenor": "Wochenende – die Börsen ruhen. Die Zins-Doppelwoche ist durch: Europas und Japans Notenbank erhöhten, England hielt überraschend. Der Dollar blieb König und steuert auf die achte Gewinnwoche.",
    "heute": [
-    "🇯🇵 Heute früh: Die Bank von Japan hat die Zinsen wie erwartet auf 1,50% erhöht (31-Jahres-Hoch, Abstimmung 7:2) und weitere Erhöhungen für 2027 in Aussicht gestellt. Weil der Schritt voll eingepreist war, bewegte sich der Yen kaum (weiter schwach bei rund 161 je Dollar).",
-    "💵 Der Dollar steuert auf die ACHTE Gewinnwoche in Folge zu (längste Serie seit Juli 2023, +7% im Jahr 2026). Heute gab er vom 21-Monats-Hoch leicht nach (Dollar-Index rund 106). Grund für die Stärke: Die US-Notenbank wirkt straffer als alle anderen – die Wetten auf eine straffe Fed stiegen über die Woche weiter (nächste Fed erst Ende Januar).",
-    "🇬🇧 Heute außerdem: britische Einzelhandelsumsätze – der letzte Datenpunkt einer turbulenten Pfund-Woche.",
-    "🎄 Damit ist die Zins-Doppelwoche durch. Nächste Woche ist Weihnachten = dünn und ruhig."
+    "🗓️ Samstag – Devisenmärkte geschlossen, keine neuen Kurse oder Daten. Ruhiger Wochenausklang nach einer turbulenten Notenbank-Woche.",
+    "💵 Unverändert zum Freitag: Der Dollar steht nahe seinem 21-Monats-Hoch (Dollar-Index rund 106) und hat die Woche fester beendet – auf Kurs für die achte Gewinnwoche in Folge.",
+    "😌 Das Angst-Barometer (VIX) fiel über die Woche deutlich (von rund 26 auf 17) – die Nerven an den Börsen haben sich spürbar beruhigt, trotzdem hielt der Dollar. Das macht seine Stärke belastbarer als in den Panik-Wochen davor."
    ],
    "gestern": [
-    "🇬🇧 Gestern die große Überraschung: Die Bank von England erhöhte NICHT, sondern HIELT bei 4,00% – und das in einer hauchdünnen 5:4-Abstimmung (vier wollten erhöhen). Der Markt hatte zu rund 75% eine Erhöhung erwartet. Das Pfund stürzte kurz auf das tiefste Niveau seit April 2025 (~1,27 je Dollar), erholte sich dann aber auf knapp 1,28. Nächster Zins-Termin erst 4. Februar – viele lesen den Halt als Ende der britischen Zinserhöhungen.",
-    "🇪🇺 Gestern ebenfalls: Die Europäische Zentralbank erhöhte wie erwartet auf 2,75% (dritte Erhöhung 2026, Lagardes letzte Sitzung). Sie sieht die Inflation 2027 heißer, legte sich aber NICHT auf weitere Schritte fest. Der Euro gewann gegen Dollar UND Pfund (weil die EZB erhöhte, die Bank von England aber hielt).",
-    "🇬🇧 Mittwoch: Britische Inflation kam mit 3,6% im Jahr eine Spur KÜHLER als die erwarteten 3,7% – mit ein Grund, warum die Erhöhung am Donnerstag ausblieb.",
-    "🇦🇺 Australien-Arbeitsmarkt: Arbeitslosenquote sank auf 4,8%, +18.000 Stellen – ABER darunter brüchig (Vollzeit −42.000, nur Teilzeit +60.000). Die Notenbank dürfte weiter stillhalten.",
-    "📉 Positionierung: Die rekord-extreme Wette gegen den Australien-Dollar wurde zum großen Teil aufgelöst (das „Pulverfass“ ist weitgehend entschärft). Gegen Euro und Neuseeland-Dollar bleiben die Wetten hoch. Öl erholte sich über die Woche (+4,6%), das Angst-Barometer (VIX) fiel von rund 26 auf 21 = Nerven beruhigen sich etwas."
+    "🇯🇵 Freitag früh: Die Bank von Japan erhöhte wie erwartet auf 1,50% (höchster Stand seit 31 Jahren) und stellte weitere Schritte für 2027 in Aussicht. Weil voll eingepreist, blieb der Yen schwach (rund 161 je Dollar).",
+    "🇬🇧 Die große Überraschung der Woche war die Bank von England am Donnerstag: Sie erhöhte NICHT, sondern hielt bei 4,00% – hauchdünn 5:4. Der Markt hatte zu rund 75% eine Erhöhung erwartet. Das Pfund fiel auf ein 8-Monats-Tief.",
+    "🇪🇺 Die Europäische Zentralbank erhöhte wie erwartet auf 2,75% (Lagardes letzte Sitzung). Der Euro gewann gegen Dollar und Pfund.",
+    "📊 Inflation kam fast überall eine Spur kühler (Großbritannien 3,6%, Kanada 2,4%, US-Erzeugerpreise −0,1%), aber der Kern bleibt zäh. Öl erholte sich über die Woche (+4,6%)."
    ],
    "ausblick": [
-    "🎄 Nächste Woche ist Weihnachtswoche – dünn und ruhig, mehrere Börsen Donnerstag/Freitag geschlossen.",
-    "🇺🇸 Aus den USA kommen vor den Feiertagen noch einzelne Konjunkturdaten (u.a. Verbrauchervertrauen, Auftragseingänge), aber KEIN Zinsentscheid – die nächste US-Notenbanksitzung ist erst Ende Januar.",
-    "💡 Nach der Zins-Doppelwoche dürfte der Markt zur Ruhe kommen. Der Dollar bleibt die Leitwährung, solange die US-Notenbank straffer wirkt als die übrigen – genau beobachten, ob die leichte Erholung von Pfund und Euro trägt."
+    "🎄 Nächste Woche ist Weihnachtswoche – dünn und ruhig. Mehrere Börsen sind Donnerstag (Heiligabend) verkürzt und Freitag (Weihnachten) geschlossen.",
+    "🇺🇸 Einziges echtes Ereignis: Mittwoch (23.12.) kommen die US-Kern-Preise für den privaten Konsum (der Lieblings-Inflationswert der US-Notenbank) plus Wirtschaftswachstum und Auftragseingänge – alles wegen der Feiertage vorgezogen. KEIN Zinsentscheid (nächste US-Notenbank erst Ende Januar).",
+    "💡 Nach der Zins-Doppelwoche dürfte der Markt zur Ruhe kommen. Beobachten, ob die leichte Erholung von Pfund und Euro trägt oder der Dollar weiter die Leitwährung bleibt."
    ]
   }
  },
@@ -4172,7 +4170,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-18T22:40:32.616Z",
+  "stand": "2026-12-19T06:08:30.341Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 49,

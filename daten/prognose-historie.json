@@ -2788,7 +2788,76 @@
         }
       },
       "mitMarktOverlay": true,
-      "auswertung": null
+      "auswertung": {
+        "treffer": 10,
+        "gesamt": 11,
+        "quote": 91,
+        "details": {
+          "EUR/USD": {
+            "score": -5,
+            "moveProzent": -0.46,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "GBP/USD": {
+            "score": -5,
+            "moveProzent": -0.6,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/JPY": {
+            "score": -7,
+            "moveProzent": -0.23,
+            "treffer": true,
+            "basisTreffer": false
+          },
+          "AUD/USD": {
+            "score": -4,
+            "moveProzent": -0.25,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/CAD": {
+            "score": 11,
+            "moveProzent": 0.12,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/CHF": {
+            "score": 3,
+            "moveProzent": 0.33,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "NZD/USD": {
+            "score": -4,
+            "moveProzent": -0.2,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "EUR/GBP": {
+            "score": -2,
+            "moveProzent": 0.13,
+            "treffer": false
+          },
+          "EUR/JPY": {
+            "score": -10,
+            "moveProzent": -0.69,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "AUD/NZD": {
+            "score": -2,
+            "moveProzent": -0.06,
+            "treffer": true
+          },
+          "EUR/CHF": {
+            "score": -2,
+            "moveProzent": -0.14,
+            "treffer": true
+          }
+        }
+      }
     },
     {
       "woche": "2026-12-21",

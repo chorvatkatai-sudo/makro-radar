@@ -28730,6 +28730,496 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-20T19:30:00-05:00|AUD|Private Sector Credit m/m": {
+      "datum": "2026-12-20T19:30:00-05:00",
+      "land": "AUD",
+      "titel": "Private Sector Credit m/m",
+      "impact": "Low",
+      "prognose": "0.4%",
+      "vorher": "0.4%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-20T20:00:00-05:00|CNY|1-y Loan Prime Rate": {
+      "datum": "2026-12-20T20:00:00-05:00",
+      "land": "CNY",
+      "titel": "1-y Loan Prime Rate",
+      "impact": "Low",
+      "prognose": "3.00%",
+      "vorher": "3.00%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-20T20:00:00-05:00|CNY|5-y Loan Prime Rate": {
+      "datum": "2026-12-20T20:00:00-05:00",
+      "land": "CNY",
+      "titel": "5-y Loan Prime Rate",
+      "impact": "Low",
+      "prognose": "3.50%",
+      "vorher": "3.50%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-20T21:00:00-05:00|NZD|Credit Card Spending y/y": {
+      "datum": "2026-12-20T21:00:00-05:00",
+      "land": "NZD",
+      "titel": "Credit Card Spending y/y",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "5.0%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-21T02:02:00-05:00|CNY|Foreign Direct Investment ytd/y": {
+      "datum": "2026-12-21T02:02:00-05:00",
+      "land": "CNY",
+      "titel": "Foreign Direct Investment ytd/y",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "-2.4%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-21T06:00:00-05:00|EUR|German Buba Monthly Report": {
+      "datum": "2026-12-21T06:00:00-05:00",
+      "land": "EUR",
+      "titel": "German Buba Monthly Report",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-21T06:00:00-05:00|GBP|CBI Realized Sales": {
+      "datum": "2026-12-21T06:00:00-05:00",
+      "land": "GBP",
+      "titel": "CBI Realized Sales",
+      "impact": "Low",
+      "prognose": "8",
+      "vorher": "9",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-21T10:00:00-05:00|EUR|Consumer Confidence": {
+      "datum": "2026-12-21T10:00:00-05:00",
+      "land": "EUR",
+      "titel": "Consumer Confidence",
+      "impact": "Low",
+      "prognose": "-17",
+      "vorher": "-17",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-21T19:30:00-05:00|AUD|Monetary Policy Meeting Minutes": {
+      "datum": "2026-12-21T19:30:00-05:00",
+      "land": "AUD",
+      "titel": "Monetary Policy Meeting Minutes",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T02:00:00-05:00|GBP|Current Account": {
+      "datum": "2026-12-22T02:00:00-05:00",
+      "land": "GBP",
+      "titel": "Current Account",
+      "impact": "Low",
+      "prognose": "-20.1B",
+      "vorher": "-19.9B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T02:00:00-05:00|GBP|Final GDP q/q": {
+      "datum": "2026-12-22T02:00:00-05:00",
+      "land": "GBP",
+      "titel": "Final GDP q/q",
+      "impact": "Low",
+      "prognose": "0.7%",
+      "vorher": "0.7%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T02:00:00-05:00|GBP|Public Sector Net Borrowing": {
+      "datum": "2026-12-22T02:00:00-05:00",
+      "land": "GBP",
+      "titel": "Public Sector Net Borrowing",
+      "impact": "Low",
+      "prognose": "10.9B",
+      "vorher": "17.0B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T02:00:00-05:00|GBP|Revised Business Investment q/q": {
+      "datum": "2026-12-22T02:00:00-05:00",
+      "land": "GBP",
+      "titel": "Revised Business Investment q/q",
+      "impact": "Low",
+      "prognose": "0.4%",
+      "vorher": "0.4%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T08:15:00-05:00|USD|ADP Weekly Employment Change": {
+      "datum": "2026-12-22T08:15:00-05:00",
+      "land": "USD",
+      "titel": "ADP Weekly Employment Change",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "1.3K",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T08:30:00-05:00|CAD|NHPI m/m": {
+      "datum": "2026-12-22T08:30:00-05:00",
+      "land": "CAD",
+      "titel": "NHPI m/m",
+      "impact": "Low",
+      "prognose": "-0.1%",
+      "vorher": "-0.2%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T09:00:00-05:00|CNY|CB Leading Index m/m": {
+      "datum": "2026-12-22T09:00:00-05:00",
+      "land": "CNY",
+      "titel": "CB Leading Index m/m",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "-0.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T10:00:00-05:00|USD|CB Consumer Confidence": {
+      "datum": "2026-12-22T10:00:00-05:00",
+      "land": "USD",
+      "titel": "CB Consumer Confidence",
+      "impact": "Medium",
+      "prognose": "101.6",
+      "vorher": "103.3",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T10:00:00-05:00|USD|Richmond Manufacturing Index": {
+      "datum": "2026-12-22T10:00:00-05:00",
+      "land": "USD",
+      "titel": "Richmond Manufacturing Index",
+      "impact": "Low",
+      "prognose": "4",
+      "vorher": "3",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T16:30:00-05:00|USD|API Weekly Statistical Bulletin": {
+      "datum": "2026-12-22T16:30:00-05:00",
+      "land": "USD",
+      "titel": "API Weekly Statistical Bulletin",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-22T18:50:00-05:00|JPY|Monetary Policy Meeting Minutes": {
+      "datum": "2026-12-22T18:50:00-05:00",
+      "land": "JPY",
+      "titel": "Monetary Policy Meeting Minutes",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T04:00:00-05:00|CHF|UBS Economic Expectations": {
+      "datum": "2026-12-23T04:00:00-05:00",
+      "land": "CHF",
+      "titel": "UBS Economic Expectations",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "2.3",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|CAD|GDP m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "CAD",
+      "titel": "GDP m/m",
+      "impact": "High",
+      "prognose": "0.2%",
+      "vorher": "-0.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Core PCE Price Index m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Core PCE Price Index m/m",
+      "impact": "High",
+      "prognose": "0.2%",
+      "vorher": "0.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Final GDP q/q": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Final GDP q/q",
+      "impact": "High",
+      "prognose": "4.3%",
+      "vorher": "4.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Final GDP Price Index q/q": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Final GDP Price Index q/q",
+      "impact": "Medium",
+      "prognose": "1.9%",
+      "vorher": "1.9%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Core Durable Goods Orders m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Core Durable Goods Orders m/m",
+      "impact": "Low",
+      "prognose": "0.4%",
+      "vorher": "0.5%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Durable Goods Orders m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Durable Goods Orders m/m",
+      "impact": "Low",
+      "prognose": "-0.5%",
+      "vorher": "0.2%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Personal Income m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Personal Income m/m",
+      "impact": "Low",
+      "prognose": "0.3%",
+      "vorher": "0.7%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Personal Spending m/m": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Personal Spending m/m",
+      "impact": "Low",
+      "prognose": "0.3%",
+      "vorher": "0.3%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T10:00:00-05:00|USD|New Home Sales": {
+      "datum": "2026-12-23T10:00:00-05:00",
+      "land": "USD",
+      "titel": "New Home Sales",
+      "impact": "Low",
+      "prognose": "655K",
+      "vorher": "701K",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T10:30:00-05:00|USD|Crude Oil Inventories": {
+      "datum": "2026-12-23T10:30:00-05:00",
+      "land": "USD",
+      "titel": "Crude Oil Inventories",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "-2.1M",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T12:00:00-05:00|USD|Natural Gas Storage": {
+      "datum": "2026-12-23T12:00:00-05:00",
+      "land": "USD",
+      "titel": "Natural Gas Storage",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "-55B",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T13:30:00-05:00|CAD|BOC Summary of Deliberations": {
+      "datum": "2026-12-23T13:30:00-05:00",
+      "land": "CAD",
+      "titel": "BOC Summary of Deliberations",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T18:50:00-05:00|JPY|SPPI y/y": {
+      "datum": "2026-12-23T18:50:00-05:00",
+      "land": "JPY",
+      "titel": "SPPI y/y",
+      "impact": "Low",
+      "prognose": "4.0%",
+      "vorher": "4.2%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks": {
+      "datum": "2026-12-23T20:05:00-05:00",
+      "land": "JPY",
+      "titel": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T02:02:00-05:00|EUR|German Bank Holiday": {
+      "datum": "2026-12-24T02:02:00-05:00",
+      "land": "EUR",
+      "titel": "German Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T08:30:00-05:00|USD|Unemployment Claims": {
+      "datum": "2026-12-24T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Unemployment Claims",
+      "impact": "Low",
+      "prognose": "190K",
+      "vorher": "181K",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T15:00:00-05:00|NZD|Bank Holiday": {
+      "datum": "2026-12-24T15:00:00-05:00",
+      "land": "NZD",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T16:00:00-05:00|AUD|Bank Holiday": {
+      "datum": "2026-12-24T16:00:00-05:00",
+      "land": "AUD",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T18:30:00-05:00|JPY|Tokyo Core CPI y/y": {
+      "datum": "2026-12-24T18:30:00-05:00",
+      "land": "JPY",
+      "titel": "Tokyo Core CPI y/y",
+      "impact": "Medium",
+      "prognose": "3.2%",
+      "vorher": "2.9%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-24T18:30:00-05:00|JPY|Unemployment Rate": {
+      "datum": "2026-12-24T18:30:00-05:00",
+      "land": "JPY",
+      "titel": "Unemployment Rate",
+      "impact": "Low",
+      "prognose": "2.4%",
+      "vorher": "2.4%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T00:00:00-05:00|JPY|Housing Starts y/y": {
+      "datum": "2026-12-25T00:00:00-05:00",
+      "land": "JPY",
+      "titel": "Housing Starts y/y",
+      "impact": "Low",
+      "prognose": "0.5%",
+      "vorher": "-10.0%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T02:00:00-05:00|CHF|Bank Holiday": {
+      "datum": "2026-12-25T02:00:00-05:00",
+      "land": "CHF",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T02:01:00-05:00|EUR|French Bank Holiday": {
+      "datum": "2026-12-25T02:01:00-05:00",
+      "land": "EUR",
+      "titel": "French Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T02:02:00-05:00|EUR|German Bank Holiday": {
+      "datum": "2026-12-25T02:02:00-05:00",
+      "land": "EUR",
+      "titel": "German Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T02:03:00-05:00|EUR|Italian Bank Holiday": {
+      "datum": "2026-12-25T02:03:00-05:00",
+      "land": "EUR",
+      "titel": "Italian Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T03:00:00-05:00|GBP|Bank Holiday": {
+      "datum": "2026-12-25T03:00:00-05:00",
+      "land": "GBP",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T08:00:00-05:00|CAD|Bank Holiday": {
+      "datum": "2026-12-25T08:00:00-05:00",
+      "land": "CAD",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-25T08:00:00-05:00|USD|Bank Holiday": {
+      "datum": "2026-12-25T08:00:00-05:00",
+      "land": "USD",
+      "titel": "Bank Holiday",
+      "impact": "Holiday",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

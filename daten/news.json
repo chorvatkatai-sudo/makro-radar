@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-18T22:40:32.592Z",
+  "stand": "2026-12-20T10:31:55.811Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
+      "datum": "2026-12-18T22:03:53.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
@@ -71,12 +77,6 @@
       "titel": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
       "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
       "datum": "2026-12-17T21:53:42.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
-      "datum": "2026-12-17T21:48:55.000Z"
     },
     {
       "quelle": "Fed",

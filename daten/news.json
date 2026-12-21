@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-20T10:31:55.811Z",
+  "stand": "2026-12-21T06:10:25.625Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Asian stocks rallied",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+      "datum": "2026-12-21T04:34:43.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
+      "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
+      "datum": "2026-12-21T00:41:59.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
+      "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+      "datum": "2026-12-20T22:11:05.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
+      "link": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/",
+      "datum": "2026-12-20T21:39:24.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
+      "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
+      "datum": "2026-12-20T21:28:00.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
@@ -47,36 +77,6 @@
       "titel": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
       "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
       "datum": "2026-12-18T07:02:46.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Germany consumer sentiment worsens as Christmas spending fails to deliver",
-      "link": "https://investinglive.com/news/germany-consumer-sentiment-worsens-as-christmas-spending-fails-to-deliver/",
-      "datum": "2026-12-18T07:02:43.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
-      "datum": "2026-12-18T04:18:22.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
-      "link": "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/",
-      "datum": "2026-12-18T02:52:05.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
-      "link": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
-      "datum": "2026-12-17T23:32:35.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
-      "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
-      "datum": "2026-12-17T21:53:42.000Z"
     },
     {
       "quelle": "Fed",

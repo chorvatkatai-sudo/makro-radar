@@ -135,7 +135,7 @@
     "title": "USDA Corn Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "984.184",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -145,7 +145,7 @@
     "title": "USDA Soybean Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1161.695",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -155,7 +155,7 @@
     "title": "USDA Wheat Export Inspections",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "431.977",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -544,7 +544,7 @@
     "country": "CHF",
     "title": "KOF Leading Indicators",
     "impact": "Medium",
-    "forecast": "106",
+    "forecast": "105.5",
     "previous": "106.1",
     "actual": null,
     "quelle": "tradingview"
@@ -574,7 +574,7 @@
     "country": "EUR",
     "title": "M3 Money Supply Annual Growth",
     "impact": "Medium",
-    "forecast": "3.5%",
+    "forecast": "3.4%",
     "previous": "3.6%",
     "actual": null,
     "quelle": "tradingview"

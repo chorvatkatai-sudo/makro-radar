@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-21T06:10:25.625Z",
+  "stand": "2026-12-21T12:30:54.392Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "UK retail sales slide in December as Christmas cheer fades for retailers",
+      "link": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
+      "datum": "2026-12-21T11:12:27.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Market radar: The three market risks that aren't taking a Christmas break",
+      "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
+      "datum": "2026-12-21T10:05:20.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Asian stocks rallied",
@@ -65,18 +77,6 @@
       "titel": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
       "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
       "datum": "2026-12-18T10:55:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-110/",
-      "datum": "2026-12-18T07:32:32.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
-      "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
-      "datum": "2026-12-18T07:02:46.000Z"
     },
     {
       "quelle": "Fed",

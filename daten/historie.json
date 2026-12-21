@@ -29230,6 +29230,16 @@
       "vorher": "-2.4%",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-22T00:00:00-05:00|JPY|BOJ Core CPI y/y": {
+      "datum": "2026-12-22T00:00:00-05:00",
+      "land": "JPY",
+      "titel": "BOJ Core CPI y/y",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "2.3%",
+      "actual": null,
+      "notiz": null
     }
   }
 }

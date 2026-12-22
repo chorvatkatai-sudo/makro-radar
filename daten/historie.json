@@ -28996,7 +28996,7 @@
       "land": "USD",
       "titel": "Durable Goods Orders m/m",
       "impact": "Low",
-      "prognose": "-0.5%",
+      "prognose": "-0.7%",
       "vorher": "0.2%",
       "actual": null,
       "notiz": null
@@ -29036,7 +29036,7 @@
       "land": "USD",
       "titel": "Crude Oil Inventories",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-0.9M",
       "vorher": "-2.1M",
       "actual": null,
       "notiz": null
@@ -29046,7 +29046,7 @@
       "land": "USD",
       "titel": "Natural Gas Storage",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-100B",
       "vorher": "-55B",
       "actual": null,
       "notiz": null
@@ -29248,6 +29248,16 @@
       "impact": "Low",
       "prognose": "",
       "vorher": "-2.4%",
+      "actual": null,
+      "notiz": null
+    },
+    "2026-12-23T02:00:00-05:00|EUR|German Import Prices m/m": {
+      "datum": "2026-12-23T02:00:00-05:00",
+      "land": "EUR",
+      "titel": "German Import Prices m/m",
+      "impact": "Low",
+      "prognose": "-0.4%",
+      "vorher": "1.8%",
       "actual": null,
       "notiz": null
     }

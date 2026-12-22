@@ -1,11 +1,35 @@
 {
-  "stand": "2026-12-22T14:52:36.018Z",
+  "stand": "2026-12-22T19:46:21.243Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
+      "link": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/",
+      "datum": "2026-12-22T18:05:10.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
+      "link": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
+      "datum": "2026-12-22T18:01:05.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Richmond Fed December composite Index +4 vs +3 prior",
+      "link": "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/",
+      "datum": "2026-12-22T15:01:04.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US December consumer confidence 92.2 vs 102.0 expected",
+      "link": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+      "datum": "2026-12-22T15:00:11.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
@@ -59,30 +83,6 @@
       "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "datum": "2026-12-21T21:00:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "OpenAI's Skydive is sparking a re-think on AI demand",
-      "link": "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/",
-      "datum": "2026-12-21T14:44:25.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
-      "datum": "2026-12-21T13:13:17.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK retail sales slide in December as Christmas cheer fades for retailers",
-      "link": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
-      "datum": "2026-12-21T11:12:27.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Market radar: The three market risks that aren't taking a Christmas break",
-      "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
-      "datum": "2026-12-21T10:05:20.000Z"
     },
     {
       "quelle": "Fed",

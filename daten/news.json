@@ -1,11 +1,59 @@
 {
-  "stand": "2026-12-21T16:44:50.931Z",
+  "stand": "2026-12-22T12:21:24.426Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "UK Q3 GDP revised lower but services resilience keeps growth on track",
+      "link": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
+      "datum": "2026-12-22T07:00:10.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+      "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
+      "datum": "2026-12-22T06:46:22.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK GDP the only item on the menu today as European markets wind down for Christmas",
+      "link": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
+      "datum": "2026-12-22T05:08:28.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Korean chip shares slide",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
+      "datum": "2026-12-22T04:32:24.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
+      "link": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
+      "datum": "2026-12-22T02:08:02.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US chip bill puts ASML in the firing line: four ways China could hit back",
+      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
+      "datum": "2026-12-22T00:28:43.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
+      "datum": "2026-12-21T21:45:39.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "datum": "2026-12-21T21:00:00.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "OpenAI's Skydive is sparking a re-think on AI demand",
@@ -37,48 +85,6 @@
       "datum": "2026-12-21T04:34:43.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
-      "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
-      "datum": "2026-12-21T00:41:59.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-      "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
-      "datum": "2026-12-20T22:11:05.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
-      "link": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/",
-      "datum": "2026-12-20T21:39:24.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
-      "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
-      "datum": "2026-12-20T21:28:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
-      "datum": "2026-12-18T22:03:53.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US UMich final December consumer sentiment 56.4 vs 55.7 expected",
-      "link": "https://investinglive.com/news/us-umich-final-december-consumer-sentiment-vs-55-7-expected/",
-      "datum": "2026-12-18T15:00:08.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Canada October retail sales -1.0% vs -1.5% expected",
-      "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
-      "datum": "2026-12-18T13:30:11.000Z"
-    },
-    {
       "quelle": "Fed",
       "titel": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -107,12 +113,6 @@
       "titel": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
       "datum": "2026-12-10T16:45:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "datum": "2026-12-09T19:00:00.000Z"
     }
   ]
 }

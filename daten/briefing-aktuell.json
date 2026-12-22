@@ -15,7 +15,7 @@
     "USD": {
       "stimmung": "bullisch",
       "score": 6,
-      "grund": "Dollar-Index auf Mehr-Monats-Hoch (rund 106), achte Gewinnwoche in Folge. Die Falken-Fed treibt (Fed-Wetten +0,46 Pp über die Woche, lange Renditen rauf) = jetzt mit Zins-Bein, nicht nur Panik. Gedeckelt, weil der kurze US-Zins flach blieb und das Angst-Barometer fiel (weniger Hafen-Bid)."
+      "grund": "Dollar-Index nahe Mehr-Monats-Hoch (~106), steuert auf achte Gewinnwoche. NEU: Auch der kurze US-Zins stieg diese Woche wieder (2J +0,14 Pp) = jetzt echtes Zins-Bein, nicht nur Panik; das Angst-Barometer fiel weiter auf ~17. Gedeckelt durch die bereits lange Rally + dünnen Weihnachtshandel."
     },
     "EUR": {
       "stimmung": "neutral",
@@ -39,13 +39,13 @@
     },
     "CAD": {
       "stimmung": "neutral",
-      "score": -1,
-      "grund": "Zwiespältig: Öl erholte sich +4% (Rückenwind), aber die Inflation stürzte auf 2,4% (Bank von Kanada kann senken) und der kanadische 2-Jahres-Zins fiel. Netto leicht weich."
+      "score": 0,
+      "grund": "Öl sprang +6% (WTI ~81$) + kanadischer Kurzzins stieg diese Woche am stärksten = eigener Rückenwind, löst den Loonie aus dem Dollar-Sog. Gegengewicht: kollabierte Inflation (2,4%) lässt der Notenbank Senkungs-Spielraum = ausgeglichen."
     },
     "AUD": {
       "stimmung": "neutral",
-      "score": 1,
-      "grund": "Die rekord-extreme Short-Wette hat sich stark aufgelöst (der Squeeze zündete und stützte) und die Risikofreude kehrt zurück (Angst fällt). Gegenwind: Der australische 2-Jahres-Zins fiel und der Arbeitsmarkt war unter der Oberfläche brüchig (Vollzeit −42.000)."
+      "score": 0,
+      "grund": "Australischer Kurzzins fiel diese Woche am stärksten + Großspekulanten bauen die Short-Wette wieder auf (Squeeze ist verpufft) vs. ruhiger, risikofreudiger Markt = per saldo neutral."
     },
     "NZD": {
       "stimmung": "neutral",
@@ -67,17 +67,17 @@
     {
       "paar": "USD/JPY",
       "score": 3,
-      "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten."
+      "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten."
     },
     {
       "paar": "AUD/USD",
       "score": -3,
-      "treiber": "Dollar-Stärke vs. Aussie-Short-Squeeze; der australische Zins fiel, Jobs darunter brüchig."
+      "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf."
     },
     {
       "paar": "USD/CAD",
-      "score": 4,
-      "treiber": "Dollar-stark + kanadische Inflation kollabierte (Senkungs-Spielraum); gedeckelt durch Öl +4% (Loonie-Rückenwind) = Spannung."
+      "score": 3,
+      "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger) geben dem Loonie einen eigenen Rückenwind = bewusst gedämpft. Spannung: kollabierte Inflation lässt Senkungs-Spielraum."
     },
     {
       "paar": "USD/CHF",
@@ -175,20 +175,19 @@
     "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
-    "stand": "2026-12-21",
-    "wochentag": "Montag",
-    "tenor": "Ruhiger Start in die Weihnachtswoche: Der Dollar bleibt stark nahe seinem Mehr-Monats-Hoch, die Börsen sind entspannt. Einziger echter Test ist die US-Inflation am Mittwoch, dann Weihnachtspause.",
+    "stand": "2026-12-22",
+    "wochentag": "Dienstag",
+    "tenor": "Dünne Weihnachtswoche, kaum Termine: Der Dollar hält sein Mehr-Monats-Hoch, jetzt getragen vom Zinsvorteil statt von Angst. Einziger echter Test ist die US-Inflation morgen Mittwoch.",
     "heute": [
-      "🗓️ Montag – Börsen wieder offen, aber ruhiger Start in die Weihnachtswoche. Kein wichtiger Termin heute (nur das Protokoll der australischen Notenbank und europäisches Verbrauchervertrauen – beides klein).",
-      "💵 Der Dollar bleibt König: Der Dollar-Index steht bei rund 106 (nahe Mehr-Monats-Hoch) und steuert auf die achte Gewinnwoche in Folge zu. Die Zinswette auf die US-Notenbank ist über die Woche sogar noch gestiegen.",
-      "😌 Das Angst-Barometer (VIX) ist weiter auf rund 17 gefallen (von 26 vor drei Wochen) – die Nerven an den Börsen sind völlig beruhigt. Dass der Dollar trotzdem stark bleibt, zeigt: Er steht jetzt auf dem Zinsvorteil, nicht mehr auf Panik.",
-      "📅 Der einzige echte Höhepunkt der Woche ist Mittwoch (23.12.): US-Kern-Inflation (Kern-PCE, erwartet +0,2%) plus US-Wachstum und kanadisches Wachstum – alles vorgezogen, weil Donnerstag/Freitag die US-Börsen über Weihnachten schließen."
+      "🗓️ Dienstag – Börsen offen, aber extrem ruhig und dünn gehandelt (Weihnachtswoche). Kein wichtiger Termin heute. Achtung: Bei so dünnem Handel können schon kleine Nachrichten übertrieben große Ausschläge auslösen.",
+      "💵 Der Dollar bleibt nahe seinem Mehr-Monats-Hoch (Dollar-Index rund 106). Neu und wichtig: Diese Woche sind auch die kurzfristigen US-Zinsen wieder gestiegen – der Dollar steht jetzt auf einem echten Zins-Bein, nicht mehr nur auf der Flucht in Sicherheit. Das macht ihn belastbarer als vor einer Woche.",
+      "🛢️ Öl ist kräftig gestiegen (rund +6% über die Woche, auf etwa 81$). Das gibt dem kanadischen Dollar Rückenwind – zumal auch der kanadische Kurzzins diese Woche am stärksten zulegte. Der Loonie löst sich damit ein Stück aus dem Dollar-Sog.",
+      "📅 Morgen (Mittwoch 23.12., 14:30 Wien) kommt die US-Kern-Inflation (Kern-PCE, erwartet +0,2%) – der Lieblings-Inflationswert der US-Notenbank und das einzige echte Highlight der Woche, dazu US- und Kanada-Wachstum. Danach schließen die US-Börsen über Weihnachten."
     ],
     "gestern": [
-      "🗓️ Wochenende: Märkte ruhten. Rückblick auf eine Notenbank-Doppelwoche mit einem Knall.",
-      "🇬🇧 Größte Überraschung: Die Bank von England hielt am Donnerstag überraschend bei 4,00% (hauchdünn 5:4), obwohl der Markt zu rund 75% eine Erhöhung erwartet hatte → Pfund auf 8-Monats-Tief. Die kurzfristigen britischen Zinsen fielen in der Woche am stärksten.",
-      "🇪🇺🇯🇵 Europas und Japans Notenbanken erhöhten wie erwartet (Europäische Zentralbank 2,75%, Japan 1,50% = höchster Stand seit 31 Jahren). Der Yen blieb schwach (rund 161 je Dollar).",
-      "💹 Der Dollar kletterte die Woche über weiter (+0,5%). Gold blieb flach/weich (rund 3.678$), Bitcoin erholte sich (+5% auf rund 46.300$), Öl zog an (+4%)."
+      "🗓️ Montag: ruhiger Auftakt in die Weihnachtswoche, kaum Bewegung. Die Nerven an den Börsen sind völlig beruhigt – das Angst-Barometer fiel weiter auf rund 17 (vor drei Wochen noch 26).",
+      "📈 Die langfristigen US-Zinsen kletterten über die Marke von 5% (10-Jahres-Rendite rund 5,01%). Gold blieb schwach (rund 3.645$), Bitcoin erholte sich auf rund 45.000$.",
+      "🇬🇧 Nachwirkung der Vorwoche: Das Pfund bleibt der Verlierer, seit die Bank von England überraschend die Zinsen hielt (4,00%). Die kurzfristigen britischen Zinsen fallen weiter."
     ],
     "ausblick": [
       "🎄 Wir sind mitten in der Weihnachtswoche – dünn und ruhig. Donnerstag (Heiligabend) sind viele Börsen verkürzt, Freitag (Weihnachten) geschlossen.",

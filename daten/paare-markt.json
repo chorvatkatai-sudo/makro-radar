@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21T16:44:50.934Z",
+  "stand": "2026-12-22T06:09:53.048Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -33,7 +33,7 @@
       "tiltGesamt": 3,
       "score": 6,
       "cotExtrem": null,
-      "treiber": "Dollar-Zins-Vorsprung vs. BoJ-Erhöhung auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
+      "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
       "istCross": false
     },
     {
@@ -44,18 +44,18 @@
       "tiltGesamt": -13,
       "score": -16,
       "cotExtrem": null,
-      "treiber": "Dollar-Stärke vs. Aussie-Short-Squeeze; der australische Zins fiel, Jobs darunter brüchig.",
+      "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 4,
+      "baseScore": 3,
       "tiltCot": 5,
       "tiltZins": 0,
       "tiltGesamt": 5,
-      "score": 9,
+      "score": 8,
       "cotExtrem": null,
-      "treiber": "Dollar-stark + kanadische Inflation kollabierte (Senkungs-Spielraum); gedeckelt durch Öl +4% (Loonie-Rückenwind) = Spannung.",
+      "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger) geben dem Loonie einen eigenen Rückenwind = bewusst gedämpft. Spannung: kollabierte Inflation lässt Senkungs-Spielraum.",
       "istCross": false
     },
     {
@@ -104,11 +104,11 @@
     },
     {
       "paar": "AUD/NZD",
-      "baseScore": 1,
+      "baseScore": 0,
       "tiltCot": 1,
       "tiltZins": -6,
       "tiltGesamt": -5,
-      "score": -4,
+      "score": -5,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true

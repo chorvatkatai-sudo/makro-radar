@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-22T12:21:24.426Z",
+  "stand": "2026-12-22T14:52:36.018Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
+      "link": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
+      "datum": "2026-12-22T13:49:19.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "UK Q3 GDP revised lower but services resilience keeps growth on track",
@@ -77,12 +83,6 @@
       "titel": "Market radar: The three market risks that aren't taking a Christmas break",
       "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
       "datum": "2026-12-21T10:05:20.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Asian stocks rallied",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
-      "datum": "2026-12-21T04:34:43.000Z"
     },
     {
       "quelle": "Fed",

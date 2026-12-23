@@ -29270,6 +29270,16 @@
       "vorher": "-2.4%",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-23T08:30:00-05:00|USD|Unemployment Claims": {
+      "datum": "2026-12-23T08:30:00-05:00",
+      "land": "USD",
+      "titel": "Unemployment Claims",
+      "impact": "Low",
+      "prognose": "190K",
+      "vorher": "181K",
+      "actual": null,
+      "notiz": null
     }
   }
 }

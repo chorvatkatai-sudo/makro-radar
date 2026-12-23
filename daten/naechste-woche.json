@@ -605,7 +605,7 @@
     "title": "MBA 5/1 ARM Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.39%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -615,7 +615,7 @@
     "title": "MBA 5/1 ARM Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.68%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -625,7 +625,7 @@
     "title": "MBA 15-Year Mortgage Contract Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.66%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -635,7 +635,7 @@
     "title": "MBA 15-Year Mortgage Effective Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "6.91%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -645,7 +645,7 @@
     "title": "MBA 15-Year Mortgage Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.99%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -655,7 +655,7 @@
     "title": "MBA Mortgage Applications",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-6%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -665,7 +665,7 @@
     "title": "MBA 30-Year Mortgage Rate",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "7.3%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -675,7 +675,7 @@
     "title": "MBA Mortgage Market Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "188.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -685,7 +685,7 @@
     "title": "MBA Purchase Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "139.9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -695,7 +695,7 @@
     "title": "MBA Mortgage Refinance Index",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "477.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -705,7 +705,7 @@
     "title": "MBA 5/1 ARM Points",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "0.8%",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -935,7 +935,7 @@
     "title": "USDA Beef Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "9.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -945,7 +945,7 @@
     "title": "USDA Beef Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "14.2",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -955,7 +955,7 @@
     "title": "USDA Corn Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -965,7 +965,7 @@
     "title": "USDA Corn Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2038.1",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -975,7 +975,7 @@
     "title": "USDA Soybean Meal Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -985,7 +985,7 @@
     "title": "USDA Soybean Meal Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "455.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -995,7 +995,7 @@
     "title": "USDA Soybean Meal Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "455.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1005,7 +1005,7 @@
     "title": "USDA Corn Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2038.1",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1015,7 +1015,7 @@
     "title": "USDA Corn Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2092.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1025,7 +1025,7 @@
     "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1035,7 +1035,7 @@
     "title": "USDA Soybean Oil Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2.2",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1045,7 +1045,7 @@
     "title": "USDA Soybean Oil Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "2.2",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1055,7 +1055,7 @@
     "title": "USDA Pork Net Export Sales",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "-28",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1065,7 +1065,7 @@
     "title": "USDA Pork Gross Export Sales",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "27.3",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1075,7 +1075,7 @@
     "title": "USDA Soybean Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "9",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1085,7 +1085,7 @@
     "title": "USDA Soybean Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "421.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1095,7 +1095,7 @@
     "title": "USDA Soybean Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "455.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1105,7 +1105,7 @@
     "title": "USDA Soybean Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "430.6",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1115,7 +1115,7 @@
     "title": "USDA Upland Cotton Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "55.7",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1125,7 +1125,7 @@
     "title": "USDA Upland Cotton Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "109.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1135,7 +1135,7 @@
     "title": "USDA Wheat Net Export Sales Next Year",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "34",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1145,7 +1145,7 @@
     "title": "USDA Wheat Net Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "458.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1155,7 +1155,7 @@
     "title": "USDA Wheat Gross Export Sales",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "461.4",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1165,7 +1165,7 @@
     "title": "USDA Wheat Net Export Sales Total",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "492.8",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1175,7 +1175,7 @@
     "title": "Jobless Claims 4-week Average",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "184.5",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1185,7 +1185,7 @@
     "title": "Initial Jobless Claims",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "181",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1195,7 +1195,7 @@
     "title": "Continuing Jobless Claims",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1652",
     "actual": null,
     "quelle": "tradingview"
   },

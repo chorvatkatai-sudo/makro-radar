@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-23T11:57:03.230Z",
+  "stand": "2026-12-23T14:43:45.608Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US November core PCE price index 3.4% y/y vs 3.4% expected",
+      "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+      "datum": "2026-12-23T13:32:52.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Canada October GDP +0.2% vs +0.2% expected",
+      "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
+      "datum": "2026-12-23T13:32:32.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+      "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+      "datum": "2026-12-23T13:32:01.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US Initial jobless claims 181K vs 190K estimate",
+      "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
+      "datum": "2026-12-23T13:30:14.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+      "datum": "2026-12-23T12:37:12.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
@@ -47,36 +77,6 @@
       "titel": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
       "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
       "datum": "2026-12-22T22:10:36.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
-      "link": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/",
-      "datum": "2026-12-22T18:05:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
-      "link": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
-      "datum": "2026-12-22T18:01:05.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Richmond Fed December composite Index +4 vs +3 prior",
-      "link": "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/",
-      "datum": "2026-12-22T15:01:04.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US December consumer confidence 92.2 vs 102.0 expected",
-      "link": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
-      "datum": "2026-12-22T15:00:11.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
-      "link": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
-      "datum": "2026-12-22T13:49:19.000Z"
     },
     {
       "quelle": "Fed",

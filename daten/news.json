@@ -1,11 +1,47 @@
 {
-  "stand": "2026-12-23T01:10:14.975Z",
+  "stand": "2026-12-23T11:57:03.230Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
+      "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
+      "datum": "2026-12-23T08:52:11.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
+      "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
+      "datum": "2026-12-23T08:00:13.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "German import prices ease in November but underlying price pressures remain sticky",
+      "link": "https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/",
+      "datum": "2026-12-23T07:00:20.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US PCE inflation is the final data hurdle before markets call it a year",
+      "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
+      "datum": "2026-12-23T04:49:41.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
+      "datum": "2026-12-23T04:12:49.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
+      "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
+      "datum": "2026-12-23T02:59:27.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
@@ -41,42 +77,6 @@
       "titel": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
       "link": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
       "datum": "2026-12-22T13:49:19.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK Q3 GDP revised lower but services resilience keeps growth on track",
-      "link": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
-      "datum": "2026-12-22T07:00:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
-      "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
-      "datum": "2026-12-22T06:46:22.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK GDP the only item on the menu today as European markets wind down for Christmas",
-      "link": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
-      "datum": "2026-12-22T05:08:28.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Korean chip shares slide",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
-      "datum": "2026-12-22T04:32:24.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
-      "link": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
-      "datum": "2026-12-22T02:08:02.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US chip bill puts ASML in the firing line: four ways China could hit back",
-      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
-      "datum": "2026-12-22T00:28:43.000Z"
     },
     {
       "quelle": "Fed",

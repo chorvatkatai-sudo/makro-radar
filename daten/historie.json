@@ -29260,6 +29260,16 @@
       "vorher": "1.8%",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-24T02:02:00-05:00|CNY|Foreign Direct Investment ytd/y": {
+      "datum": "2026-12-24T02:02:00-05:00",
+      "land": "CNY",
+      "titel": "Foreign Direct Investment ytd/y",
+      "impact": "Low",
+      "prognose": "",
+      "vorher": "-2.4%",
+      "actual": null,
+      "notiz": null
     }
   }
 }

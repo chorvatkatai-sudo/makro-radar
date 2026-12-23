@@ -1,13 +1,13 @@
 {
-  "stand": "2026-12-23T14:43:44.946Z",
+  "stand": "2026-12-23T19:25:28.080Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
       "einheit": "",
       "typ": "index",
-      "wert": 106.39,
+      "wert": 106.35,
       "tagProzent": 0,
-      "wocheProzent": -0.22,
+      "wocheProzent": -0.25,
       "renditeDelta": false,
       "verlauf": [
         104.32,
@@ -30,17 +30,17 @@
         106.05,
         106.29,
         106.16,
-        106.39,
-        106.39
+        106.35,
+        106.35
       ]
     },
     "VIX": {
       "name": "VIX (Angst-Barometer)",
       "einheit": "",
       "typ": "index",
-      "wert": 17.36,
+      "wert": 15.81,
       "tagProzent": 0,
-      "wocheProzent": -26.97,
+      "wocheProzent": -33.49,
       "renditeDelta": false,
       "verlauf": [
         26.36,
@@ -63,17 +63,17 @@
         20.38,
         17.39,
         17,
-        17.36,
-        17.36
+        15.81,
+        15.81
       ]
     },
     "WTI": {
       "name": "Öl WTI",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 81.21,
+      "wert": 80.85,
       "tagProzent": 0,
-      "wocheProzent": -0.37,
+      "wocheProzent": -0.81,
       "renditeDelta": false,
       "verlauf": [
         82.05,
@@ -96,17 +96,17 @@
         81.25,
         81.94,
         84.34,
-        81.21,
-        81.21
+        80.85,
+        80.85
       ]
     },
     "Brent": {
       "name": "Öl Brent",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 88.23,
+      "wert": 88.18,
       "tagProzent": 0,
-      "wocheProzent": -1.59,
+      "wocheProzent": -1.65,
       "renditeDelta": false,
       "verlauf": [
         91.4,
@@ -129,17 +129,17 @@
         90.02,
         90.61,
         93.9,
-        88.23,
-        88.23
+        88.18,
+        88.18
       ]
     },
     "Gold": {
       "name": "Gold",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 3601.6,
+      "wert": 3622.2,
       "tagProzent": 0,
-      "wocheProzent": -3.56,
+      "wocheProzent": -3.01,
       "renditeDelta": false,
       "verlauf": [
         3561.9,
@@ -162,8 +162,8 @@
         3677.9,
         3635.9,
         3607.3,
-        3601.6,
-        3601.6
+        3622.2,
+        3622.2
       ]
     },
     "US02Y": {
@@ -183,9 +183,9 @@
       "name": "US-Rendite 10 Jahre",
       "einheit": "%",
       "typ": "rendite",
-      "wert": 5.016,
+      "wert": 5.028,
       "tagProzent": 0,
-      "wocheProzent": 0.12,
+      "wocheProzent": 0.13,
       "renditeDelta": true,
       "verlauf": [
         4.918,
@@ -208,17 +208,17 @@
         4.971,
         4.979,
         5.01,
-        5.016,
-        5.016
+        5.028,
+        5.028
       ]
     },
     "US30Y": {
       "name": "US-Rendite 30 Jahre",
       "einheit": "%",
       "typ": "rendite",
-      "wert": 5.404,
+      "wert": 5.428,
       "tagProzent": 0,
-      "wocheProzent": 0.11,
+      "wocheProzent": 0.13,
       "renditeDelta": true,
       "verlauf": [
         5.294,
@@ -241,17 +241,17 @@
         5.364,
         5.372,
         5.399,
-        5.404,
-        5.404
+        5.428,
+        5.428
       ]
     },
     "BTC": {
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 46458.96,
+      "wert": 47010.02,
       "tagProzent": 0,
-      "wocheProzent": -1.25,
+      "wocheProzent": -0.08,
       "renditeDelta": false,
       "verlauf": [
         52760.89,
@@ -274,8 +274,8 @@
         46406.33,
         44984.32,
         47983.52,
-        46458.96,
-        46458.96
+        47010.02,
+        47010.02
       ]
     },
     "FEDFUT": {
@@ -313,7 +313,7 @@
       "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
     }
   },
-  "kurve2s10s": 0.2,
+  "kurve2s10s": 0.21,
   "cot": {
     "stand": "2026-12-16",
     "waehrungen": {
@@ -407,28 +407,28 @@
     "stand": "2026-12-23",
     "werte": {
       "USD": {
-        "wert": 4.872,
-        "wocheDelta": 0.111
+        "wert": 4.863,
+        "wocheDelta": 0.102
       },
       "EUR": {
-        "wert": 3.095,
-        "wocheDelta": 0.063
+        "wert": 3.086,
+        "wocheDelta": 0.054
       },
       "GBP": {
-        "wert": 4.67,
-        "wocheDelta": -0.067
+        "wert": 4.664,
+        "wocheDelta": -0.073
       },
       "JPY": {
-        "wert": 1.893,
-        "wocheDelta": 0.09
+        "wert": 1.884,
+        "wocheDelta": 0.081
       },
       "AUD": {
-        "wert": 4.58,
-        "wocheDelta": -0.036
+        "wert": 4.603,
+        "wocheDelta": -0.013
       },
       "CAD": {
-        "wert": 3.282,
-        "wocheDelta": 0.106
+        "wert": 3.28,
+        "wocheDelta": 0.104
       },
       "CHF": {
         "wert": 0.263,

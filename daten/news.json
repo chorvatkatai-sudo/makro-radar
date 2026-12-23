@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-23T14:43:45.608Z",
+  "stand": "2026-12-23T19:25:28.607Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+      "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/",
+      "datum": "2026-12-23T18:13:09.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US November new home sales 562K vs 650K expected",
+      "link": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+      "datum": "2026-12-23T15:00:18.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US November core PCE price index 3.4% y/y vs 3.4% expected",
@@ -65,18 +77,6 @@
       "titel": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
       "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
       "datum": "2026-12-23T04:12:49.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
-      "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
-      "datum": "2026-12-23T02:59:27.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
-      "datum": "2026-12-22T22:10:36.000Z"
     },
     {
       "quelle": "Fed",

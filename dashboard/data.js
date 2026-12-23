@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-22T19:46:21.624Z",
+ "erstellt": "2026-12-23T01:10:15.123Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -929,7 +929,7 @@ window.MAKRO_DATA = {
    "title": "API Cushing Number",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "1.734",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -939,7 +939,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Oil Stock Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "2.484",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -949,7 +949,7 @@ window.MAKRO_DATA = {
    "title": "API Distillate Stocks",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "3.798",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -959,7 +959,7 @@ window.MAKRO_DATA = {
    "title": "API Gasoline Stocks",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "4.056",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -969,7 +969,7 @@ window.MAKRO_DATA = {
    "title": "API Heating Oil",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.223",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -979,7 +979,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Imports",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.556",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -989,7 +989,7 @@ window.MAKRO_DATA = {
    "title": "API Product Imports",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.246",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -999,7 +999,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Runs",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.06",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2457,15 +2457,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-22T19:46:20.839Z",
+  "stand": "2026-12-23T01:10:14.670Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.12,
+    "wert": 106.15,
     "tagProzent": 0,
-    "wocheProzent": -0.47,
+    "wocheProzent": -0.44,
     "renditeDelta": false,
     "verlauf": [
      104.32,
@@ -2488,17 +2488,17 @@ window.MAKRO_DATA = {
      106.05,
      106.29,
      106.16,
-     106.12,
-     106.12
+     106.15,
+     106.15
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 17.47,
+    "wert": 17.35,
     "tagProzent": 0,
-    "wocheProzent": -26.5,
+    "wocheProzent": -27.01,
     "renditeDelta": false,
     "verlauf": [
      26.36,
@@ -2521,20 +2521,19 @@ window.MAKRO_DATA = {
      20.38,
      17.39,
      17,
-     17.47,
-     17.47
+     17.35,
+     17.35
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 84.48,
+    "wert": 84.37,
     "tagProzent": 0,
-    "wocheProzent": 7.84,
+    "wocheProzent": 3.51,
     "renditeDelta": false,
     "verlauf": [
-     80.17,
      82.05,
      83.68,
      83.08,
@@ -2554,17 +2553,18 @@ window.MAKRO_DATA = {
      81.51,
      81.25,
      81.94,
-     84.48,
-     84.48
+     84.34,
+     84.37,
+     84.37
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 91.38,
+    "wert": 91.35,
     "tagProzent": 0,
-    "wocheProzent": 6.03,
+    "wocheProzent": 6,
     "renditeDelta": false,
     "verlauf": [
      89.37,
@@ -2587,20 +2587,19 @@ window.MAKRO_DATA = {
      89.66,
      90.02,
      90.61,
-     91.38,
-     91.38
+     91.35,
+     91.35
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3612.3,
+    "wert": 3618.8,
     "tagProzent": 0,
-    "wocheProzent": -0.73,
+    "wocheProzent": -3.1,
     "renditeDelta": false,
     "verlauf": [
-     3651.4,
      3561.9,
      3535.8,
      3639.6,
@@ -2620,8 +2619,9 @@ window.MAKRO_DATA = {
      3734.6,
      3677.9,
      3635.9,
-     3612.3,
-     3612.3
+     3607.3,
+     3618.8,
+     3618.8
     ]
    },
    "US02Y": {
@@ -2641,7 +2641,7 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.013,
+    "wert": 5.011,
     "tagProzent": 0,
     "wocheProzent": 0.12,
     "renditeDelta": true,
@@ -2666,15 +2666,15 @@ window.MAKRO_DATA = {
      4.971,
      4.979,
      5.01,
-     5.013,
-     5.013
+     5.011,
+     5.011
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.412,
+    "wert": 5.41,
     "tagProzent": 0,
     "wocheProzent": 0.11,
     "renditeDelta": true,
@@ -2699,17 +2699,17 @@ window.MAKRO_DATA = {
      5.364,
      5.372,
      5.399,
-     5.412,
-     5.412
+     5.41,
+     5.41
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 45282.88,
+    "wert": 47317.67,
     "tagProzent": 0,
-    "wocheProzent": -0.92,
+    "wocheProzent": 3.53,
     "renditeDelta": false,
     "verlauf": [
      58867.99,
@@ -2732,17 +2732,17 @@ window.MAKRO_DATA = {
      47046.84,
      46406.33,
      44984.32,
-     45282.88,
-     45282.88
+     47317.67,
+     47317.67
     ]
    },
    "FEDFUT": {
     "name": "Fed-Erwartung (FF-Futures)",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.34,
-    "tagProzent": -0.01,
-    "wocheProzent": 0.27,
+    "wert": 4.35,
+    "tagProzent": 0,
+    "wocheProzent": 0.28,
     "renditeDelta": true,
     "verlauf": [
      3.88,
@@ -2766,7 +2766,7 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.35,
-     4.34
+     4.35
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
@@ -2862,11 +2862,11 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2026-12-22",
+   "stand": "2026-12-23",
    "werte": {
     "USD": {
-     "wert": 4.843,
-     "wocheDelta": 0.082
+     "wert": 4.854,
+     "wocheDelta": 0.093
     },
     "EUR": {
      "wert": 3.069,
@@ -2877,24 +2877,24 @@ window.MAKRO_DATA = {
      "wocheDelta": -0.086
     },
     "JPY": {
-     "wert": 1.873,
-     "wocheDelta": 0.07
+     "wert": 1.878,
+     "wocheDelta": 0.075
     },
     "AUD": {
-     "wert": 4.589,
-     "wocheDelta": -0.027
+     "wert": 4.61,
+     "wocheDelta": -0.006
     },
     "CAD": {
-     "wert": 3.282,
-     "wocheDelta": 0.106
+     "wert": 3.28,
+     "wocheDelta": 0.104
     },
     "CHF": {
      "wert": 0.228,
      "wocheDelta": 0.005
     },
     "NZD": {
-     "wert": 3.93,
-     "wocheDelta": 0.062
+     "wert": 3.945,
+     "wocheDelta": 0.077
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -2966,9 +2966,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 4,
    "tiltCot": 4,
-   "tiltZins": 3,
-   "tiltGesamt": 7,
-   "score": 11,
+   "tiltZins": 4,
+   "tiltGesamt": 8,
+   "score": 12,
    "cotExtrem": null,
    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
    "istCross": false
@@ -2999,9 +2999,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 1,
    "tiltCot": -2,
-   "tiltZins": -1,
-   "tiltGesamt": -3,
-   "score": -2,
+   "tiltZins": -2,
+   "tiltGesamt": -4,
+   "score": -3,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -3010,9 +3010,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/NZD",
    "baseScore": 0,
    "tiltCot": 1,
-   "tiltZins": -4,
-   "tiltGesamt": -3,
-   "score": -3,
+   "tiltZins": -3,
+   "tiltGesamt": -2,
+   "score": -2,
    "cotExtrem": null,
    "treiber": "",
    "istCross": true
@@ -3030,7 +3030,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-22T19:46:21.257Z",
+  "stand": "2026-12-23T01:10:14.985Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 49,
@@ -3146,7 +3146,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-22T19:46:21.623Z",
+  "stand": "2026-12-23T01:10:15.123Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -3394,13 +3394,19 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-22T19:46:21.243Z",
+  "stand": "2026-12-23T01:10:14.975Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
+    "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
+    "datum": "2026-12-22T22:10:36.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
@@ -3466,12 +3472,6 @@ window.MAKRO_DATA = {
     "titel": "US chip bill puts ASML in the firing line: four ways China could hit back",
     "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
     "datum": "2026-12-22T00:28:43.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
-    "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
-    "datum": "2026-12-21T21:45:39.000Z"
    },
    {
     "quelle": "Fed",

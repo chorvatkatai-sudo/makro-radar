@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-23T01:10:14.978Z",
+  "stand": "2026-12-23T06:08:58.084Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -49,13 +49,13 @@
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 3,
+      "baseScore": 2,
       "tiltCot": 5,
       "tiltZins": 0,
       "tiltGesamt": 5,
-      "score": 8,
+      "score": 7,
       "cotExtrem": null,
-      "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger) geben dem Loonie einen eigenen Rückenwind = bewusst gedämpft. Spannung: kollabierte Inflation lässt Senkungs-Spielraum.",
+      "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
       "istCross": false
     },
     {

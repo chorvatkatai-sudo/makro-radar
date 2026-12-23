@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-23T01:10:15.123Z",
+ "erstellt": "2026-12-23T06:08:58.122Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -1835,8 +1835,8 @@ window.MAKRO_DATA = {
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": 0,
-    "grund": "Öl sprang +6% (WTI ~81$) + kanadischer Kurzzins stieg diese Woche am stärksten = eigener Rückenwind, löst den Loonie aus dem Dollar-Sog. Gegengewicht: kollabierte Inflation (2,4%) lässt der Notenbank Senkungs-Spielraum = ausgeglichen."
+    "score": 1,
+    "grund": "Öl klettert weiter (Brent +6% über die Woche, ~91$) und der kanadische Kurzzins stieg diese Woche am stärksten = eigener Rückenwind, der den Loonie aus dem Dollar-Sog löst. Gegengewicht: die kollabierte Inflation (2,4%) lässt der Notenbank Senkungs-Spielraum = per saldo leicht positiv."
    },
    "AUD": {
     "stimmung": "neutral",
@@ -1872,8 +1872,8 @@ window.MAKRO_DATA = {
    },
    {
     "paar": "USD/CAD",
-    "score": 3,
-    "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger) geben dem Loonie einen eigenen Rückenwind = bewusst gedämpft. Spannung: kollabierte Inflation lässt Senkungs-Spielraum."
+    "score": 2,
+    "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum."
    },
    {
     "paar": "USD/CHF",
@@ -1971,24 +1971,24 @@ window.MAKRO_DATA = {
    "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
-   "stand": "2026-12-22",
-   "wochentag": "Dienstag",
-   "tenor": "Dünne Weihnachtswoche, kaum Termine: Der Dollar hält sein Mehr-Monats-Hoch, jetzt getragen vom Zinsvorteil statt von Angst. Einziger echter Test ist die US-Inflation morgen Mittwoch.",
+   "stand": "2026-12-23",
+   "wochentag": "Mittwoch",
+   "tenor": "Großer Tag vor Weihnachten: Heute Nachmittag kommt die wichtigste US-Inflationszahl der Woche, danach schließen die US-Börsen – der Dollar hält sein Hoch, Öl steigt weiter.",
    "heute": [
-    "🗓️ Dienstag – Börsen offen, aber extrem ruhig und dünn gehandelt (Weihnachtswoche). Kein wichtiger Termin heute. Achtung: Bei so dünnem Handel können schon kleine Nachrichten übertrieben große Ausschläge auslösen.",
-    "💵 Der Dollar bleibt nahe seinem Mehr-Monats-Hoch (Dollar-Index rund 106). Neu und wichtig: Diese Woche sind auch die kurzfristigen US-Zinsen wieder gestiegen – der Dollar steht jetzt auf einem echten Zins-Bein, nicht mehr nur auf der Flucht in Sicherheit. Das macht ihn belastbarer als vor einer Woche.",
-    "🛢️ Öl ist kräftig gestiegen (rund +6% über die Woche, auf etwa 81$). Das gibt dem kanadischen Dollar Rückenwind – zumal auch der kanadische Kurzzins diese Woche am stärksten zulegte. Der Loonie löst sich damit ein Stück aus dem Dollar-Sog.",
-    "📅 Morgen (Mittwoch 23.12., 14:30 Wien) kommt die US-Kern-Inflation (Kern-PCE, erwartet +0,2%) – der Lieblings-Inflationswert der US-Notenbank und das einzige echte Highlight der Woche, dazu US- und Kanada-Wachstum. Danach schließen die US-Börsen über Weihnachten."
+    "🗓️ Mittwoch – letzter echter Handelstag vor Weihnachten. Heute 14:30 Wien kommt die US-Kern-Inflation (Kern-PCE, erwartet +0,2% im Monat), der Lieblings-Inflationswert der US-Notenbank, dazu endgültiges US-Wachstum (Q3, +4,3%) und Haushalts-Daten. Danach schließen die US-Börsen über Weihnachten.",
+    "⚠️ Vorsicht: extrem dünner Weihnachtshandel. Schon eine kleine Überraschung bei der Inflationszahl kann heute Nachmittag übertrieben große Ausschläge auslösen – danach wird es ganz still.",
+    "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106), auch wenn er über die Woche einen Tick nachgab. Wichtig: Die kurzen US-Zinsen stiegen weiter und die Markt-Wette auf eine straffere US-Notenbank zog spürbar an – das Zins-Bein stützt den Dollar weiter.",
+    "🛢️ Öl klettert kräftig weiter (Brent rund +6% über die Woche, etwa 91$). Zusammen mit dem kanadischen Kurzzins, der diese Woche am stärksten zulegte, gibt das dem kanadischen Dollar eigenen Rückenwind und löst ihn ein Stück aus dem Dollar-Sog."
    ],
    "gestern": [
-    "🗓️ Montag: ruhiger Auftakt in die Weihnachtswoche, kaum Bewegung. Die Nerven an den Börsen sind völlig beruhigt – das Angst-Barometer fiel weiter auf rund 17 (vor drei Wochen noch 26).",
-    "📈 Die langfristigen US-Zinsen kletterten über die Marke von 5% (10-Jahres-Rendite rund 5,01%). Gold blieb schwach (rund 3.645$), Bitcoin erholte sich auf rund 45.000$.",
-    "🇬🇧 Nachwirkung der Vorwoche: Das Pfund bleibt der Verlierer, seit die Bank von England überraschend die Zinsen hielt (4,00%). Die kurzfristigen britischen Zinsen fallen weiter."
+    "🗓️ Dienstag: ruhiger, dünner Handel ohne wichtige Termine. Das Angst-Barometer blieb sehr niedrig (rund 17) – die Nerven an den Börsen sind völlig beruhigt.",
+    "📈 Die langfristigen US-Zinsen hielten sich über der Marke von 5% (10-Jahres-Rendite rund 5,01%). Gold blieb schwach (rund 3.619$, über die Woche −3%), Bitcoin erholte sich auf rund 47.000$.",
+    "🇬🇧 Das Pfund bleibt der Verlierer der Vorwoche: Seit die Bank von England überraschend die Zinsen hielt (4,00%), fallen die kurzfristigen britischen Zinsen weiter – diese Woche am stärksten von allen."
    ],
    "ausblick": [
-    "🎄 Wir sind mitten in der Weihnachtswoche – dünn und ruhig. Donnerstag (Heiligabend) sind viele Börsen verkürzt, Freitag (Weihnachten) geschlossen.",
-    "🇺🇸 Einziges echtes Ereignis: Mittwoch (23.12., 14:30 Wien) kommen die US-Kern-Preise für den privaten Konsum (der Lieblings-Inflationswert der US-Notenbank, erwartet +0,2%) plus Wirtschaftswachstum (Q3 endgültig, +4,3%) und kanadisches Wachstum. KEIN Zinsentscheid – die nächste US-Sitzung ist erst Ende Januar 2027.",
-    "🗣️ Ebenfalls Mittwoch: Eine Rede von Japans Notenbank-Chef Ueda – könnte den Yen bewegen, nachdem die Bank von Japan gerade erhöht hat."
+    "🎄 Ab heute Nachmittag wird es still: Donnerstag (Heiligabend) sind viele Börsen verkürzt, Freitag (Weihnachten) geschlossen. Erst nächste Woche normalisiert sich der Handel wieder.",
+    "🗣️ Ebenfalls heute: eine Rede von Japans Notenbank-Chef Ueda – könnte den Yen bewegen, nachdem die Bank von Japan gerade auf 1,50% erhöht hat.",
+    "🇺🇸 KEIN Zinsentscheid in Sicht – die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027."
    ]
   }
  },
@@ -2953,13 +2953,13 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 3,
+   "baseScore": 2,
    "tiltCot": 5,
    "tiltZins": 0,
    "tiltGesamt": 5,
-   "score": 8,
+   "score": 7,
    "cotExtrem": null,
-   "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger) geben dem Loonie einen eigenen Rückenwind = bewusst gedämpft. Spannung: kollabierte Inflation lässt Senkungs-Spielraum.",
+   "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
    "istCross": false
   },
   {
@@ -3030,7 +3030,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-23T01:10:14.985Z",
+  "stand": "2026-12-23T06:08:58.119Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 49,

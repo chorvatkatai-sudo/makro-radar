@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-24T06:10:07.117Z",
+  "stand": "2026-12-24T12:03:06.926Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -7,9 +7,9 @@
       "paar": "EUR/USD",
       "baseScore": -3,
       "tiltCot": -2,
-      "tiltZins": -2,
-      "tiltGesamt": -4,
-      "score": -7,
+      "tiltZins": -3,
+      "tiltGesamt": -5,
+      "score": -8,
       "cotExtrem": "erhoeht",
       "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
       "istCross": false
@@ -95,9 +95,9 @@
       "paar": "EUR/JPY",
       "baseScore": 1,
       "tiltCot": -3,
-      "tiltZins": 0,
-      "tiltGesamt": -3,
-      "score": -2,
+      "tiltZins": -1,
+      "tiltGesamt": -4,
+      "score": -3,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-24T06:10:07.114Z",
+  "stand": "2026-12-24T12:03:06.923Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Heads up: Which markets are closed over the Christmas holidays?",
+      "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
+      "datum": "2026-12-24T07:14:23.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
@@ -71,12 +77,6 @@
       "titel": "US Initial jobless claims 181K vs 190K estimate",
       "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
       "datum": "2026-12-23T13:30:14.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
-      "datum": "2026-12-23T12:37:12.000Z"
     },
     {
       "quelle": "Fed",

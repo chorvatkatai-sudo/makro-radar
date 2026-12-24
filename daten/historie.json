@@ -29280,6 +29280,16 @@
       "vorher": "181K",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-23T22:44:00-05:00|JPY|BOJ Gov Ueda Speaks": {
+      "datum": "2026-12-23T22:44:00-05:00",
+      "land": "JPY",
+      "titel": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

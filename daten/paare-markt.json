@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-24T06:09:27.740Z",
+  "stand": "2026-12-24T06:10:07.117Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -17,10 +17,10 @@
     {
       "paar": "GBP/USD",
       "baseScore": -5,
-      "tiltCot": -1,
+      "tiltCot": -2,
       "tiltZins": -7,
-      "tiltGesamt": -8,
-      "score": -13,
+      "tiltGesamt": -9,
+      "score": -14,
       "cotExtrem": null,
       "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief.",
       "istCross": false
@@ -28,8 +28,8 @@
     {
       "paar": "USD/JPY",
       "baseScore": 3,
-      "tiltCot": 0,
-      "tiltZins": 0,
+      "tiltCot": -1,
+      "tiltZins": 1,
       "tiltGesamt": 0,
       "score": 3,
       "cotExtrem": null,
@@ -40,9 +40,9 @@
       "paar": "AUD/USD",
       "baseScore": -3,
       "tiltCot": -5,
-      "tiltZins": -5,
-      "tiltGesamt": -10,
-      "score": -13,
+      "tiltZins": 0,
+      "tiltGesamt": -5,
+      "score": -8,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf.",
       "istCross": false
@@ -62,9 +62,9 @@
       "paar": "USD/CHF",
       "baseScore": 4,
       "tiltCot": 4,
-      "tiltZins": 2,
-      "tiltGesamt": 6,
-      "score": 10,
+      "tiltZins": 3,
+      "tiltGesamt": 7,
+      "score": 11,
       "cotExtrem": null,
       "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
       "istCross": false
@@ -73,9 +73,9 @@
       "paar": "NZD/USD",
       "baseScore": -3,
       "tiltCot": -5,
-      "tiltZins": -1,
-      "tiltGesamt": -6,
-      "score": -9,
+      "tiltZins": -2,
+      "tiltGesamt": -7,
+      "score": -10,
       "cotExtrem": null,
       "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
       "istCross": false
@@ -83,10 +83,10 @@
     {
       "paar": "EUR/GBP",
       "baseScore": 4,
-      "tiltCot": -1,
+      "tiltCot": 0,
       "tiltZins": 5,
-      "tiltGesamt": 4,
-      "score": 8,
+      "tiltGesamt": 5,
+      "score": 9,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -94,10 +94,10 @@
     {
       "paar": "EUR/JPY",
       "baseScore": 1,
-      "tiltCot": -2,
+      "tiltCot": -3,
       "tiltZins": 0,
-      "tiltGesamt": -2,
-      "score": -1,
+      "tiltGesamt": -3,
+      "score": -2,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -105,10 +105,10 @@
     {
       "paar": "AUD/NZD",
       "baseScore": 0,
-      "tiltCot": 1,
-      "tiltZins": -3,
-      "tiltGesamt": -2,
-      "score": -2,
+      "tiltCot": 0,
+      "tiltZins": 2,
+      "tiltGesamt": 2,
+      "score": 2,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true

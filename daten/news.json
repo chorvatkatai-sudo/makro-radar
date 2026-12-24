@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-23T19:25:28.607Z",
+  "stand": "2026-12-24T06:10:07.114Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
+      "datum": "2026-12-24T03:50:07.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
+      "link": "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/",
+      "datum": "2026-12-23T23:56:21.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+      "link": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
+      "datum": "2026-12-23T22:08:27.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
+      "datum": "2026-12-23T21:45:21.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
+      "link": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+      "datum": "2026-12-23T20:11:44.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
@@ -47,36 +77,6 @@
       "titel": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
       "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
       "datum": "2026-12-23T12:37:12.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
-      "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
-      "datum": "2026-12-23T08:52:11.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
-      "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
-      "datum": "2026-12-23T08:00:13.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "German import prices ease in November but underlying price pressures remain sticky",
-      "link": "https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/",
-      "datum": "2026-12-23T07:00:20.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US PCE inflation is the final data hurdle before markets call it a year",
-      "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
-      "datum": "2026-12-23T04:49:41.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
-      "datum": "2026-12-23T04:12:49.000Z"
     },
     {
       "quelle": "Fed",

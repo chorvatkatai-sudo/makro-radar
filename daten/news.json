@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-24T12:03:06.923Z",
+  "stand": "2026-12-24T19:20:45.916Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+      "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+      "datum": "2026-12-24T17:58:00.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
+      "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
+      "datum": "2026-12-24T15:35:28.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Heads up: Which markets are closed over the Christmas holidays?",
@@ -65,18 +77,6 @@
       "titel": "Canada October GDP +0.2% vs +0.2% expected",
       "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
       "datum": "2026-12-23T13:32:32.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
-      "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
-      "datum": "2026-12-23T13:32:01.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US Initial jobless claims 181K vs 190K estimate",
-      "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
-      "datum": "2026-12-23T13:30:14.000Z"
     },
     {
       "quelle": "Fed",

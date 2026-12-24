@@ -1,11 +1,11 @@
 {
-  "stand": "2026-12-23T19:25:28.625Z",
+  "stand": "2026-12-24T06:09:27.757Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
-  "gewertet": 49,
-  "nichtWertbar": 59,
+  "gewertet": 50,
+  "nichtWertbar": 58,
   "treffer": 23,
-  "quote": 47,
+  "quote": 46,
   "zinsentscheide": {
     "treffer": 12,
     "gesamt": 13,
@@ -13,9 +13,9 @@
   },
   "datenPrognosen": {
     "treffer": 11,
-    "gesamt": 36,
-    "quote": 31,
-    "pWert": 0.029
+    "gesamt": 37,
+    "quote": 30,
+    "pWert": 0.02
   },
   "richtungBeiAbweichung": {
     "treffer": 9,
@@ -31,8 +31,8 @@
   },
   "exakt": {
     "treffer": 10,
-    "gesamt": 28,
-    "quote": 36
+    "gesamt": 29,
+    "quote": 34
   },
   "textdeutung": {
     "treffer": 13,
@@ -40,15 +40,6 @@
     "quote": 62
   },
   "letzte": [
-    {
-      "event": "Kanadas Verbraucherpreise CPI Oktober (im Jahr)",
-      "datum": "2026-11-16",
-      "richtung": "wie_erwartet",
-      "tatsaechlich": "niedriger",
-      "konsens": "0.3%",
-      "ist": "0.2%",
-      "treffer": false
-    },
     {
       "event": "US-Kern-Inflation nach Fed-Lesart (Kern-PCE, im Monat)",
       "datum": "2026-11-25",
@@ -110,6 +101,15 @@
       "tatsaechlich": "hoeher",
       "konsens": "0.2%",
       "ist": "0.4%",
+      "treffer": false
+    },
+    {
+      "event": "US-Kern-Teuerung (PCE) November, im Monat",
+      "datum": "2026-12-23",
+      "richtung": "hoeher",
+      "tatsaechlich": "wie_erwartet",
+      "konsens": "0.2%",
+      "ist": "0.2%",
       "treffer": false
     }
   ]

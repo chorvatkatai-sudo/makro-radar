@@ -28958,7 +28958,7 @@
       "impact": "High",
       "prognose": "0.2%",
       "vorher": "0.3%",
-      "actual": null,
+      "actual": "0.2%",
       "notiz": null
     },
     "2026-12-23T08:30:00-05:00|USD|Final GDP q/q": {
@@ -28968,7 +28968,7 @@
       "impact": "High",
       "prognose": "4.3%",
       "vorher": "4.3%",
-      "actual": null,
+      "actual": "4.3%",
       "notiz": null
     },
     "2026-12-23T08:30:00-05:00|USD|Final GDP Price Index q/q": {

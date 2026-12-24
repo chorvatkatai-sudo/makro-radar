@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-23T19:25:28.909Z",
+ "erstellt": "2026-12-24T06:09:27.757Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -216,7 +216,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": null
+   "actual": "0.2%"
   },
   {
    "title": "Final GDP q/q",
@@ -225,7 +225,7 @@ window.MAKRO_DATA = {
    "impact": "High",
    "forecast": "4.3%",
    "previous": "4.3%",
-   "actual": null
+   "actual": "4.3%"
   },
   {
    "title": "Final GDP Price Index q/q",
@@ -1951,24 +1951,24 @@ window.MAKRO_DATA = {
    "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
-   "stand": "2026-12-23",
-   "wochentag": "Mittwoch",
-   "tenor": "Großer Tag vor Weihnachten: Heute Nachmittag kommt die wichtigste US-Inflationszahl der Woche, danach schließen die US-Börsen – der Dollar hält sein Hoch, Öl steigt weiter.",
+   "stand": "2026-12-24",
+   "wochentag": "Donnerstag",
+   "tenor": "Heiligabend – fast überall Feiertag, die Börsen ruhen; die wichtigste Nachricht ist von gestern: Die US-Kern-Inflation blieb zäh und hält die Wette auf steigende US-Zinsen am Leben.",
    "heute": [
-    "🗓️ Mittwoch – letzter echter Handelstag vor Weihnachten. Heute 14:30 Wien kommt die US-Kern-Inflation (Kern-PCE, erwartet +0,2% im Monat), der Lieblings-Inflationswert der US-Notenbank, dazu endgültiges US-Wachstum (Q3, +4,3%) und Haushalts-Daten. Danach schließen die US-Börsen über Weihnachten.",
-    "⚠️ Vorsicht: extrem dünner Weihnachtshandel. Schon eine kleine Überraschung bei der Inflationszahl kann heute Nachmittag übertrieben große Ausschläge auslösen – danach wird es ganz still.",
-    "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106), auch wenn er über die Woche einen Tick nachgab. Wichtig: Die kurzen US-Zinsen stiegen weiter und die Markt-Wette auf eine straffere US-Notenbank zog spürbar an – das Zins-Bein stützt den Dollar weiter.",
-    "🛢️ Öl klettert kräftig weiter (Brent rund +6% über die Woche, etwa 91$). Zusammen mit dem kanadischen Kurzzins, der diese Woche am stärksten zulegte, gibt das dem kanadischen Dollar eigenen Rückenwind und löst ihn ein Stück aus dem Dollar-Sog."
+    "🎄 Donnerstag, Heiligabend: Die US-Börsen schließen schon am frühen Nachmittag, Europa und viele andere Märkte sind ganz zu. Keine wichtigen Wirtschaftstermine. Extrem dünner Handel – kleine Bewegungen bedeuten heute wenig.",
+    "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106,4). Gestern legte er nach der Inflationszahl sogar leicht zu, OBWOHL die monatliche Teuerung abkühlte – weil der zähe Kern die Wette auf eine straffere US-Notenbank im Januar (rund 85%) stützt.",
+    "😌 Die Nerven an den Börsen sind komplett beruhigt: Das Angst-Barometer fiel auf rund 16 (über die Woche rund ein Drittel runter) – so entspannt wie lange nicht."
    ],
    "gestern": [
-    "🗓️ Dienstag: ruhiger, dünner Handel ohne wichtige Termine. Das Angst-Barometer blieb sehr niedrig (rund 17) – die Nerven an den Börsen sind völlig beruhigt.",
-    "📈 Die langfristigen US-Zinsen hielten sich über der Marke von 5% (10-Jahres-Rendite rund 5,01%). Gold blieb schwach (rund 3.619$, über die Woche −3%), Bitcoin erholte sich auf rund 47.000$.",
-    "🇬🇧 Das Pfund bleibt der Verlierer der Vorwoche: Seit die Bank von England überraschend die Zinsen hielt (4,00%), fallen die kurzfristigen britischen Zinsen weiter – diese Woche am stärksten von allen."
+    "🇺🇸 Gestern (Mittwoch) kam die wichtigste US-Inflationszahl, der Lieblingswert der Notenbank (Kern-PCE): im Monat +0,2% (genau wie erwartet), im Jahr aber 3,4% – der höchste Stand seit Ende 2023. Die Schlagzeilen-Inflation kühlte dagegen ab (im Monat nur +0,1%, im Jahr 3,8% statt 3,9%).",
+    "📊 Übersetzt: Die Teuerung an der Oberfläche lässt nach, der hartnäckige Kern klebt aber über dem Ziel. Genau das hält die Markt-Wette auf eine weitere US-Zinserhöhung Ende Januar am Leben – die Zins-Wette zog diese Woche spürbar an.",
+    "💷 Das Pfund war gestern erneut der schwächste große Gegenspieler zum Dollar (rund −0,3%). Seit die Bank von England überraschend die Zinsen hielt, bleibt es der Verlierer der Vorwochen.",
+    "🗓️ Zweite US-Zahl von gestern: Das endgültige Sommer-Wachstum blieb wie erwartet sehr stark (+4,3% aufs Jahr) – die US-Konjunktur läuft weiter rund."
    ],
    "ausblick": [
-    "🎄 Ab heute Nachmittag wird es still: Donnerstag (Heiligabend) sind viele Börsen verkürzt, Freitag (Weihnachten) geschlossen. Erst nächste Woche normalisiert sich der Handel wieder.",
-    "🗣️ Ebenfalls heute: eine Rede von Japans Notenbank-Chef Ueda – könnte den Yen bewegen, nachdem die Bank von Japan gerade auf 1,50% erhöht hat.",
-    "🇺🇸 KEIN Zinsentscheid in Sicht – die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027."
+    "🎄 Jetzt wird es still: Heute (Heiligabend) verkürzter Handel, morgen (Weihnachten) sind die Börsen geschlossen. Erst Montag normalisiert sich der Handel wieder.",
+    "🇺🇸 KEIN Zinsentscheid in Sicht – die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027. Bis dahin tragen vor allem Öl und die Zins-Wette den Dollar.",
+    "📅 Nächste Woche nur vereinzelte Termine (US-Erstanträge, Verbrauchervertrauen) – der große Datenkalender startet erst im Januar wieder."
    ]
   }
  },
@@ -3010,13 +3010,13 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-23T19:25:28.625Z",
+  "stand": "2026-12-24T06:09:27.757Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
-  "gewertet": 49,
-  "nichtWertbar": 59,
+  "gewertet": 50,
+  "nichtWertbar": 58,
   "treffer": 23,
-  "quote": 47,
+  "quote": 46,
   "zinsentscheide": {
    "treffer": 12,
    "gesamt": 13,
@@ -3024,9 +3024,9 @@ window.MAKRO_DATA = {
   },
   "datenPrognosen": {
    "treffer": 11,
-   "gesamt": 36,
-   "quote": 31,
-   "pWert": 0.029
+   "gesamt": 37,
+   "quote": 30,
+   "pWert": 0.02
   },
   "richtungBeiAbweichung": {
    "treffer": 9,
@@ -3042,8 +3042,8 @@ window.MAKRO_DATA = {
   },
   "exakt": {
    "treffer": 10,
-   "gesamt": 28,
-   "quote": 36
+   "gesamt": 29,
+   "quote": 34
   },
   "textdeutung": {
    "treffer": 13,
@@ -3051,15 +3051,6 @@ window.MAKRO_DATA = {
    "quote": 62
   },
   "letzte": [
-   {
-    "event": "Kanadas Verbraucherpreise CPI Oktober (im Jahr)",
-    "datum": "2026-11-16",
-    "richtung": "wie_erwartet",
-    "tatsaechlich": "niedriger",
-    "konsens": "0.3%",
-    "ist": "0.2%",
-    "treffer": false
-   },
    {
     "event": "US-Kern-Inflation nach Fed-Lesart (Kern-PCE, im Monat)",
     "datum": "2026-11-25",
@@ -3121,6 +3112,15 @@ window.MAKRO_DATA = {
     "tatsaechlich": "hoeher",
     "konsens": "0.2%",
     "ist": "0.4%",
+    "treffer": false
+   },
+   {
+    "event": "US-Kern-Teuerung (PCE) November, im Monat",
+    "datum": "2026-12-23",
+    "richtung": "hoeher",
+    "tatsaechlich": "wie_erwartet",
+    "konsens": "0.2%",
+    "ist": "0.2%",
     "treffer": false
    }
   ]
@@ -3495,8 +3495,8 @@ window.MAKRO_DATA = {
   "USD": {
    "ueber": 23,
    "unter": 25,
-   "gleich": 32,
-   "gesamt": 80,
+   "gleich": 34,
+   "gesamt": 82,
    "score": -2
   },
   "CAD": {
@@ -4141,6 +4141,26 @@ window.MAKRO_DATA = {
  },
  "historie": [
   {
+   "datum": "2026-12-23T08:30:00-05:00",
+   "land": "USD",
+   "titel": "Core PCE Price Index m/m",
+   "impact": "High",
+   "prognose": "0.2%",
+   "vorher": "0.3%",
+   "actual": "0.2%",
+   "notiz": null
+  },
+  {
+   "datum": "2026-12-23T08:30:00-05:00",
+   "land": "USD",
+   "titel": "Final GDP q/q",
+   "impact": "High",
+   "prognose": "4.3%",
+   "vorher": "4.3%",
+   "actual": "4.3%",
+   "notiz": null
+  },
+  {
    "datum": "2026-12-17T22:30:00-05:00",
    "land": "JPY",
    "titel": "BOJ Policy Rate",
@@ -4719,26 +4739,6 @@ window.MAKRO_DATA = {
    "vorher": "4.0%",
    "actual": "4.3%",
    "notiz": null
-  },
-  {
-   "datum": "2026-10-21T17:45:00-04:00",
-   "land": "NZD",
-   "titel": "CPI q/q",
-   "impact": "High",
-   "prognose": "0.8%",
-   "vorher": "1.5%",
-   "actual": "0.7",
-   "notiz": null
-  },
-  {
-   "datum": "2026-10-21T02:00:00-04:00",
-   "land": "GBP",
-   "titel": "CPI y/y",
-   "impact": "High",
-   "prognose": "3.4%",
-   "vorher": "3.1%",
-   "actual": "3.5%",
-   "notiz": "auto:TV cpiYoY (2026-10-21)"
   }
  ],
  "anzahlGespeichert": 2928

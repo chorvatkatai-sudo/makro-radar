@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-25T06:07:58.108Z",
+  "stand": "2026-12-25T06:08:25.075Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": 3,
       "tiltCot": -1,
-      "tiltZins": 1,
-      "tiltGesamt": 0,
-      "score": 3,
+      "tiltZins": 0,
+      "tiltGesamt": -1,
+      "score": 2,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
       "istCross": false
@@ -51,9 +51,9 @@
       "paar": "USD/CAD",
       "baseScore": 2,
       "tiltCot": 5,
-      "tiltZins": 2,
-      "tiltGesamt": 7,
-      "score": 9,
+      "tiltZins": 1,
+      "tiltGesamt": 6,
+      "score": 8,
       "cotExtrem": null,
       "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
       "istCross": false
@@ -62,9 +62,9 @@
       "paar": "USD/CHF",
       "baseScore": 4,
       "tiltCot": 4,
-      "tiltZins": 3,
-      "tiltGesamt": 7,
-      "score": 11,
+      "tiltZins": 2,
+      "tiltGesamt": 6,
+      "score": 10,
       "cotExtrem": null,
       "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
       "istCross": false
@@ -73,9 +73,9 @@
       "paar": "NZD/USD",
       "baseScore": -3,
       "tiltCot": -5,
-      "tiltZins": -2,
-      "tiltGesamt": -7,
-      "score": -10,
+      "tiltZins": -3,
+      "tiltGesamt": -8,
+      "score": -11,
       "cotExtrem": null,
       "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
       "istCross": false

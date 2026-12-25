@@ -44,7 +44,7 @@
     "country": "JPY",
     "title": "Retail Sales YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "2.4%",
     "previous": "3.7%",
     "actual": null,
     "quelle": "tradingview"
@@ -54,7 +54,7 @@
     "country": "JPY",
     "title": "Industrial Production MoM Prel",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "1.2%",
     "previous": "-1.6%",
     "actual": null,
     "quelle": "tradingview"

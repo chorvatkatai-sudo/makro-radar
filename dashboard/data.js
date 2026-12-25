@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-25T06:07:58.121Z",
+ "erstellt": "2026-12-25T06:08:25.490Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -508,7 +508,7 @@ window.MAKRO_DATA = {
    "country": "JPY",
    "title": "Retail Sales YoY",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "2.4%",
    "previous": "3.7%",
    "actual": null,
    "quelle": "tradingview"
@@ -518,7 +518,7 @@ window.MAKRO_DATA = {
    "country": "JPY",
    "title": "Industrial Production MoM Prel",
    "impact": "Medium",
-   "forecast": "",
+   "forecast": "1.2%",
    "previous": "-1.6%",
    "actual": null,
    "quelle": "tradingview"
@@ -2437,7 +2437,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-24T19:20:45.137Z",
+  "stand": "2026-12-25T06:08:24.500Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -2543,7 +2543,7 @@ window.MAKRO_DATA = {
     "einheit": "$",
     "typ": "rohstoff",
     "wert": 88.22,
-    "tagProzent": 0,
+    "tagProzent": -2.84,
     "wocheProzent": -2,
     "renditeDelta": false,
     "verlauf": [
@@ -2567,7 +2567,7 @@ window.MAKRO_DATA = {
      90.61,
      93.9,
      90.65,
-     88.22,
+     90.8,
      88.22
     ]
    },
@@ -2621,7 +2621,7 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.03,
+    "wert": 5.028,
     "tagProzent": 0,
     "wocheProzent": 0.05,
     "renditeDelta": true,
@@ -2646,15 +2646,15 @@ window.MAKRO_DATA = {
      5.01,
      5.011,
      5.028,
-     5.03,
-     5.03
+     5.028,
+     5.028
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.434,
+    "wert": 5.432,
     "tagProzent": 0,
     "wocheProzent": 0.06,
     "renditeDelta": true,
@@ -2679,17 +2679,17 @@ window.MAKRO_DATA = {
      5.399,
      5.41,
      5.426,
-     5.434,
-     5.434
+     5.432,
+     5.432
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48401.85,
+    "wert": 49774.13,
     "tagProzent": 0,
-    "wocheProzent": 4.3,
+    "wocheProzent": 7.26,
     "renditeDelta": false,
     "verlauf": [
      45358.29,
@@ -2712,8 +2712,8 @@ window.MAKRO_DATA = {
      44984.32,
      47983.52,
      46998.79,
-     48401.85,
-     48401.85
+     49774.13,
+     49774.13
     ]
    },
    "FEDFUT": {
@@ -2721,7 +2721,7 @@ window.MAKRO_DATA = {
     "einheit": "%",
     "typ": "rendite",
     "wert": 4.17,
-    "tagProzent": 0,
+    "tagProzent": 0.1,
     "wocheProzent": 0.1,
     "renditeDelta": true,
     "verlauf": [
@@ -2745,7 +2745,7 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
-     4.17,
+     4.07,
      4.17
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
@@ -2842,11 +2842,11 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2026-12-24",
+   "stand": "2026-12-25",
    "werte": {
     "USD": {
      "wert": 4.855,
-     "wocheDelta": 0.138
+     "wocheDelta": 0.134
     },
     "EUR": {
      "wert": 3.086,
@@ -2857,12 +2857,12 @@ window.MAKRO_DATA = {
      "wocheDelta": -0.043
     },
     "JPY": {
-     "wert": 1.888,
-     "wocheDelta": 0.107
+     "wert": 1.911,
+     "wocheDelta": 0.106
     },
     "AUD": {
      "wert": 4.593,
-     "wocheDelta": 0.137
+     "wocheDelta": 0.111
     },
     "CAD": {
      "wert": 3.241,
@@ -2874,7 +2874,7 @@ window.MAKRO_DATA = {
     },
     "NZD": {
      "wert": 3.925,
-     "wocheDelta": 0.09
+     "wocheDelta": 0.065
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -2913,9 +2913,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": -1,
-   "tiltZins": 1,
-   "tiltGesamt": 0,
-   "score": 3,
+   "tiltZins": 0,
+   "tiltGesamt": -1,
+   "score": 2,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
    "istCross": false
@@ -2935,9 +2935,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 2,
    "tiltCot": 5,
-   "tiltZins": 2,
-   "tiltGesamt": 7,
-   "score": 9,
+   "tiltZins": 1,
+   "tiltGesamt": 6,
+   "score": 8,
    "cotExtrem": null,
    "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
    "istCross": false
@@ -2946,9 +2946,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 4,
    "tiltCot": 4,
-   "tiltZins": 3,
-   "tiltGesamt": 7,
-   "score": 11,
+   "tiltZins": 2,
+   "tiltGesamt": 6,
+   "score": 10,
    "cotExtrem": null,
    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
    "istCross": false
@@ -2957,9 +2957,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -2,
-   "tiltGesamt": -7,
-   "score": -10,
+   "tiltZins": -3,
+   "tiltGesamt": -8,
+   "score": -11,
    "cotExtrem": null,
    "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
    "istCross": false
@@ -3010,7 +3010,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-25T06:07:58.120Z",
+  "stand": "2026-12-25T06:08:25.085Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 50,
@@ -3126,7 +3126,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-24T19:20:46.427Z",
+  "stand": "2026-12-25T06:08:25.489Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -3374,7 +3374,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-24T19:20:45.916Z",
+  "stand": "2026-12-25T06:08:25.073Z",
   "quellen": [
    "ForexLive",
    "FXStreet",

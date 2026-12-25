@@ -175,24 +175,24 @@
     "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
   ],
   "tagesnews": {
-    "stand": "2026-12-24",
-    "wochentag": "Donnerstag",
-    "tenor": "Heiligabend – fast überall Feiertag, die Börsen ruhen; die wichtigste Nachricht ist von gestern: Die US-Kern-Inflation blieb zäh und hält die Wette auf steigende US-Zinsen am Leben.",
+    "stand": "2026-12-25",
+    "wochentag": "Freitag",
+    "tenor": "Weihnachten – die Börsen sind weltweit geschlossen, es wird nicht gehandelt; der Dollar bleibt knapp unter seinem Mehr-Monats-Hoch, erst ab Montag läuft der Handel wieder richtig an.",
     "heute": [
-      "🎄 Donnerstag, Heiligabend: Die US-Börsen schließen schon am frühen Nachmittag, Europa und viele andere Märkte sind ganz zu. Keine wichtigen Wirtschaftstermine. Extrem dünner Handel – kleine Bewegungen bedeuten heute wenig.",
-      "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106,4). Gestern legte er nach der Inflationszahl sogar leicht zu, OBWOHL die monatliche Teuerung abkühlte – weil der zähe Kern die Wette auf eine straffere US-Notenbank im Januar (rund 85%) stützt.",
-      "😌 Die Nerven an den Börsen sind komplett beruhigt: Das Angst-Barometer fiel auf rund 16 (über die Woche rund ein Drittel runter) – so entspannt wie lange nicht."
+      "🎄 Freitag, 1. Weihnachtsfeiertag: Die Börsen sind rund um den Globus geschlossen – kein Handel, keine Wirtschaftstermine. Heute passiert an den Märkten nichts; die Kurse von gestern Abend stehen praktisch still.",
+      "💵 Zum Stillstand hält der Dollar sein Mehr-Monats-Hoch (Dollar-Index rund 106). Über die Woche kaum bewegt (etwa −0,2%). Der Yen bleibt schwach (rund 161), das Pfund der Verlierer seit dem überraschenden Zins-Halt der Bank von England.",
+      "😌 Die Nerven sind so entspannt wie lange nicht: Das Angst-Barometer liegt bei rund 15 (über die Woche fast ein Sechstel runter) – ruhiger Jahresausklang."
     ],
     "gestern": [
-      "🇺🇸 Gestern (Mittwoch) kam die wichtigste US-Inflationszahl, der Lieblingswert der Notenbank (Kern-PCE): im Monat +0,2% (genau wie erwartet), im Jahr aber 3,4% – der höchste Stand seit Ende 2023. Die Schlagzeilen-Inflation kühlte dagegen ab (im Monat nur +0,1%, im Jahr 3,8% statt 3,9%).",
-      "📊 Übersetzt: Die Teuerung an der Oberfläche lässt nach, der hartnäckige Kern klebt aber über dem Ziel. Genau das hält die Markt-Wette auf eine weitere US-Zinserhöhung Ende Januar am Leben – die Zins-Wette zog diese Woche spürbar an.",
-      "💷 Das Pfund war gestern erneut der schwächste große Gegenspieler zum Dollar (rund −0,3%). Seit die Bank von England überraschend die Zinsen hielt, bleibt es der Verlierer der Vorwochen.",
-      "🗓️ Zweite US-Zahl von gestern: Das endgültige Sommer-Wachstum blieb wie erwartet sehr stark (+4,3% aufs Jahr) – die US-Konjunktur läuft weiter rund."
+      "🎄 Gestern (Heiligabend) ruhte der Handel schon weitgehend: Europa zu, die US-Börsen nur einen halben Tag offen, extrem dünn. Nichts Zählbares bewegte die Kurse.",
+      "🇺🇸 Die letzte echte Nachricht bleibt von Mittwoch: Der Lieblings-Inflationswert der US-Notenbank (Kern-PCE) kam im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – der höchste Stand seit Ende 2023. Die Schlagzeilen-Teuerung kühlte ab (Jahr 3,8%).",
+      "📊 Übersetzt: Oberflächen-Teuerung lässt nach, der hartnäckige Kern klebt über dem Ziel. Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar (rund 85%) am Leben.",
+      "🗓️ Ebenfalls Mittwoch: Das endgültige US-Sommer-Wachstum blieb sehr stark (+4,3% aufs Jahr) – die US-Konjunktur läuft weiter rund."
     ],
     "ausblick": [
-      "🎄 Jetzt wird es still: Heute (Heiligabend) verkürzter Handel, morgen (Weihnachten) sind die Börsen geschlossen. Erst Montag normalisiert sich der Handel wieder.",
+      "🗓️ Ab Montag (28.12.) normalisiert sich der Handel langsam wieder – aber die Woche zwischen den Jahren bleibt dünn: wenige Termine (US-Erstanträge, Verbrauchervertrauen, Hausverkäufe), viele Händler noch im Urlaub.",
       "🇺🇸 KEIN Zinsentscheid in Sicht – die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027. Bis dahin tragen vor allem Öl und die Zins-Wette den Dollar.",
-      "📅 Nächste Woche nur vereinzelte Termine (US-Erstanträge, Verbrauchervertrauen) – der große Datenkalender startet erst im Januar wieder."
+      "📅 Der große Datenkalender startet erst im Januar wieder (US-Arbeitsmarkt, Einkaufsmanager, danach die Notenbanken)."
     ]
   }
 }

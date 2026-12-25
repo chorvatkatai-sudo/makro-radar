@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-25T06:08:25.490Z",
+ "erstellt": "2026-12-25T11:53:39.373Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -408,15 +408,6 @@ window.MAKRO_DATA = {
    "actual": null
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-25T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "actual": null
-  },
-  {
    "title": "German Bank Holiday",
    "country": "EUR",
    "date": "2026-12-25T02:02:00-05:00",
@@ -441,6 +432,15 @@ window.MAKRO_DATA = {
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
+   "actual": null
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-25T04:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
    "actual": null
   },
   {
@@ -2437,7 +2437,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-25T06:08:24.500Z",
+  "stand": "2026-12-25T11:53:38.880Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -2687,12 +2687,11 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 49774.13,
+    "wert": 50326.18,
     "tagProzent": 0,
-    "wocheProzent": 7.26,
+    "wocheProzent": 11.87,
     "renditeDelta": false,
     "verlauf": [
-     45358.29,
      43018.34,
      46408.95,
      47403.43,
@@ -2712,8 +2711,9 @@ window.MAKRO_DATA = {
      44984.32,
      47983.52,
      46998.79,
-     49774.13,
-     49774.13
+     49187.5,
+     50326.18,
+     50326.18
     ]
    },
    "FEDFUT": {
@@ -2857,8 +2857,8 @@ window.MAKRO_DATA = {
      "wocheDelta": -0.043
     },
     "JPY": {
-     "wert": 1.911,
-     "wocheDelta": 0.106
+     "wert": 1.893,
+     "wocheDelta": 0.088
     },
     "AUD": {
      "wert": 4.593,
@@ -2913,9 +2913,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": -1,
-   "tiltZins": 0,
-   "tiltGesamt": -1,
-   "score": 2,
+   "tiltZins": 2,
+   "tiltGesamt": 1,
+   "score": 4,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
    "istCross": false
@@ -3010,7 +3010,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-25T06:08:25.085Z",
+  "stand": "2026-12-25T11:53:39.199Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 108,
   "gewertet": 50,
@@ -3126,7 +3126,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-25T06:08:25.489Z",
+  "stand": "2026-12-25T11:53:39.373Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -3374,7 +3374,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-25T06:08:25.073Z",
+  "stand": "2026-12-25T11:53:39.189Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
@@ -4741,5 +4741,5 @@ window.MAKRO_DATA = {
    "notiz": null
   }
  ],
- "anzahlGespeichert": 2930
+ "anzahlGespeichert": 2931
 };

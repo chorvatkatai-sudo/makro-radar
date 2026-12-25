@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-25T06:08:25.075Z",
+  "stand": "2026-12-25T11:53:39.191Z",
   "ausBriefing": "2026-12-18",
   "overlayAktiv": true,
   "paare": [
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": 3,
       "tiltCot": -1,
-      "tiltZins": 0,
-      "tiltGesamt": -1,
-      "score": 2,
+      "tiltZins": 2,
+      "tiltGesamt": 1,
+      "score": 4,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
       "istCross": false

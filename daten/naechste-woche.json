@@ -722,6 +722,26 @@
   {
     "date": "2026-12-30T15:30:00.000Z",
     "country": "USD",
+    "title": "EIA Ethanol Production",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "1190",
+    "actual": "1190",
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-30T15:30:00.000Z",
+    "country": "USD",
+    "title": "EIA Ethanol Stocks",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "24580",
+    "actual": "24580",
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2026-12-30T15:30:00.000Z",
+    "country": "USD",
     "title": "EIA Cushing Crude Oil Stocks Change",
     "impact": "Low",
     "forecast": "",

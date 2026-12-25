@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-25T14:09:27.794Z",
+ "erstellt": "2026-12-25T19:09:26.604Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -1181,6 +1181,26 @@ window.MAKRO_DATA = {
    "forecast": "55.9",
    "previous": "57.4",
    "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-30T15:30:00.000Z",
+   "country": "USD",
+   "title": "EIA Ethanol Production",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "1190",
+   "actual": "1190",
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2026-12-30T15:30:00.000Z",
+   "country": "USD",
+   "title": "EIA Ethanol Stocks",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "24580",
+   "actual": "24580",
    "quelle": "tradingview"
   },
   {
@@ -2429,7 +2449,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-25T11:53:38.880Z",
+  "stand": "2026-12-25T19:09:26.158Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -2679,9 +2699,9 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 50326.18,
+    "wert": 49406.31,
     "tagProzent": 0,
-    "wocheProzent": 11.87,
+    "wocheProzent": 9.83,
     "renditeDelta": false,
     "verlauf": [
      43018.34,
@@ -2704,8 +2724,8 @@ window.MAKRO_DATA = {
      47983.52,
      46998.79,
      49187.5,
-     50326.18,
-     50326.18
+     49406.31,
+     49406.31
     ]
    },
    "FEDFUT": {
@@ -3002,7 +3022,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-25T14:09:27.793Z",
+  "stand": "2026-12-25T19:09:26.478Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -3118,7 +3138,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-25T11:53:39.373Z",
+  "stand": "2026-12-25T19:09:26.603Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -3366,7 +3386,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-25T11:53:39.189Z",
+  "stand": "2026-12-25T19:09:26.469Z",
   "quellen": [
    "ForexLive",
    "FXStreet",

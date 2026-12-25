@@ -1,0 +1,190 @@
+{
+  "datum": "2026-12-25",
+  "typ": "freitag",
+  "titel": "Weihnachts-Dünnwoche: US-Kern-Inflation klebt bei 3,4%, Dollar hält Mehr-Monats-Hoch – Jahreswechsel bringt fast keine Termine",
+  "lage": [
+    "Weihnachts-Dünnwoche: Das einzige echte Event war die US-Kern-Teuerung (PCE) am Mittwoch – alles wegen der Feiertage vorgezogen.",
+    "Sie kam gemischt: im Monat wie erwartet (+0,2%), im Jahr aber auf 3,4% gestiegen (höchster Stand seit Ende 2023). Der hartnäckige Kern klebt über dem Ziel, die Schlagzeilen-Teuerung (3,8% im Jahr) kühlte dagegen.",
+    "Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar am Leben (rund 85%). Der kurze US-Zinsvorsprung legte diese Woche sogar am stärksten von allen Währungen zu – der Dollar hat also ein echtes Zins-Bein, nicht nur Stimmung.",
+    "Trotzdem stieg der Dollar nicht weiter: Im dünnen Feiertags-Handel hielt er sein Mehr-Monats-Hoch (Dollar-Index rund 106) nur flach. Die Wetten auf einen starken Dollar sind inzwischen so voll, dass Analysten (Rabobank) vor einer Gegenbewegung warnen.",
+    "Volle Risikofreude: Das Angst-Barometer fiel auf rund 15 (tiefster Stand seit Langem), Bitcoin sprang über die Woche +12%. Gold blieb dagegen flach bis weich (−0,9%).",
+    "Das Pfund bleibt der klare Verlierer – als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Öl gab leicht nach (Brent −2%).",
+    "Nächste Woche (Jahreswechsel) ist noch dünner: das einzige nennenswerte Event ist Chinas Industrie-Stimmung am Donnerstag; kein Zinsentscheid (nächste US-Notenbank-Sitzung Ende Januar)."
+  ],
+  "waehrungen": {
+    "USD": {
+      "stimmung": "bullisch",
+      "score": 5,
+      "grund": "Hält das Mehr-Monats-Hoch mit echtem Zins-Bein (kurzer US-Zins stieg am stärksten, Januar-Erhöhung rund 85% eingepreist, Kern-Inflation klebt bei 3,4%). Gedeckelt durch dünnen Feiertags-Handel und extrem volle Long-Wetten = Korrekturrisiko; der Dollar stieg zuletzt nicht weiter."
+    },
+    "EUR": {
+      "stimmung": "neutral",
+      "score": 1,
+      "grund": "Nachlauf der Zins-Erhöhung der Europäischen Zentralbank + zweitstärkster Zins-Zuwachs der Woche; dagegen Zinsnachteil zum Dollar. Die vollen Euro-Short-Wetten (erhöht) sind eine Rückschlag-Reserve nach oben."
+    },
+    "GBP": {
+      "stimmung": "bärisch",
+      "score": -5,
+      "grund": "Klarer Verlierer: als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Große Spekulanten bauen ihre Pfund-Short-Wetten aus. Eigene Schwäche-Story, löst sich vom Dollar-Block."
+    },
+    "JPY": {
+      "stimmung": "neutral",
+      "score": 0,
+      "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt nur langsam; dagegen baut sich die überfüllte Yen-Kauf-Wette wieder auf (Rückschlag-Risiko steigt), der Yen bleibt schwach (rund 161) und die volle Risikofreude belebt Zins-Geschäfte gegen den Yen."
+    },
+    "CHF": {
+      "stimmung": "bärisch",
+      "score": -3,
+      "grund": "Null-Zins der Schweizer Notenbank + volle Risikofreude (Angst-Barometer tief) nimmt dem Franken den Hafen-Zufluss; der Dollar gewann das Hafen-Rennen."
+    },
+    "CAD": {
+      "stimmung": "neutral",
+      "score": -2,
+      "grund": "Zwiespältig: Öl gab nach (Brent −2%) und die Bank von Kanada hat nach dem Inflations-Sturz Senkungs-Spielraum; große Spekulanten bauen den stärksten Loonie-Short auf. Dagegen stieg der kanadische Kurzzins ordentlich mit."
+    },
+    "AUD": {
+      "stimmung": "neutral",
+      "score": 0,
+      "grund": "Kurzzins stieg + volle Risikofreude stützen; dagegen bauen große Spekulanten ihren Aussie-Short wieder auf – der Squeeze der Vorwoche ist verpufft. Unterm Strich kein klarer Treiber."
+    },
+    "NZD": {
+      "stimmung": "neutral",
+      "score": 0,
+      "grund": "Volle Risikofreude und ein weiterhin voller Short (Rückschlag-Reserve) gegen keinen eigenen Antrieb – neutral."
+    }
+  },
+  "paare": [
+    {
+      "paar": "EUR/USD",
+      "score": -2,
+      "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker."
+    },
+    {
+      "paar": "GBP/USD",
+      "score": -5,
+      "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar."
+    },
+    {
+      "paar": "USD/JPY",
+      "score": 3,
+      "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko)."
+    },
+    {
+      "paar": "AUD/USD",
+      "score": -3,
+      "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft."
+    },
+    {
+      "paar": "USD/CAD",
+      "score": 4,
+      "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve)."
+    },
+    {
+      "paar": "USD/CHF",
+      "score": 4,
+      "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss."
+    },
+    {
+      "paar": "NZD/USD",
+      "score": -3,
+      "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab."
+    }
+  ],
+  "wochenausblick": {
+    "text": [
+      "Zwischen den Jahren – extrem dünn. Am Freitag (1.1.) sind die Börsen weltweit geschlossen.",
+      "Das einzige echte Event: Chinas offizielle Industrie-Stimmung am Donnerstag, die seit Monaten knapp unter der Wachstumsschwelle (50) hängt.",
+      "Sonst nur zweitrangige US-Daten (Chicago-Einkaufsmanager am Mittwoch, Erstanträge auf Arbeitslosenhilfe am Donnerstag), Hauspreise und der Schweizer KOF-Frühindikator.",
+      "Kein Zinsentscheid. In der dünnen Feiertags-Liquidität bestimmen der Dollar-Trend und die Positionierung die Kurse – kleine Nachrichten können übertrieben große Ausschläge auslösen."
+    ],
+    "termine": [
+      {
+        "tag": "Di 29.12.",
+        "land": "USD",
+        "titel": "US-Hauspreise Case-Shiller (15:00 Wien)",
+        "warum": "Nebenrangig, Konsens +0,1% im Monat / +2,4% im Jahr. Bewegt die Kurse kaum."
+      },
+      {
+        "tag": "Mi 30.12.",
+        "land": "USD",
+        "titel": "Chicago-Einkaufsmanager-Index (15:45 Wien)",
+        "warum": "Regionale US-Industrie-Stimmung, Konsens 55,9 (Wachstum). Volatil, aber zweitrangig."
+      },
+      {
+        "tag": "Do 31.12.",
+        "land": "CNY",
+        "titel": "Chinas offizielle Industrie-Stimmung NBS-PMI (~02:30 Wien)",
+        "warum": "Einziges High-Impact-Event der Woche. Konsens 49,5 = knapp Schrumpfung. Taktgeber für die Rohstoff-Währungen (Aussie/Kiwi) und die Stimmung zum Jahresstart."
+      },
+      {
+        "tag": "Do 31.12.",
+        "land": "USD",
+        "titel": "Erstanträge Arbeitslosenhilfe (14:30 Wien)",
+        "warum": "Wöchentlicher Arbeitsmarkt-Puls, Konsens 190.000. Zum Jahreswechsel saisonal verrauscht."
+      },
+      {
+        "tag": "Fr 1.1.",
+        "land": "All",
+        "titel": "Neujahr – Börsen weltweit geschlossen",
+        "warum": "Kein Handel."
+      }
+    ]
+  },
+  "prognosen": [
+    {
+      "event": "China offizielle Industrie-Stimmung (NBS-PMI) Dezember",
+      "termin": "Donnerstag 31.12., ~02:30 Wiener Zeit",
+      "prognoseMarkt": "Konsens: 49,5 (knapp unter der Wachstumsschwelle 50).",
+      "meineEinschaetzung": "Ich neige leicht zu einem Tick UNTER dem Konsens. Konkreter Grund: Die chinesische Binnennachfrage bleibt schwach und der Immobiliensektor drückt weiter (zuletzt rund −20%), was die Industrie belastet. Gegenargument: Pekinger Jahresend-Stützen könnten den Wert knapp halten. Kleine, unsichere Wette.",
+      "richtung": "niedriger",
+      "wennHoeher": "Über 49,5 oder zurück an 50 → etwas Rückenwind für Aussie/Kiwi und die Risiko-Stimmung zum Jahresstart.",
+      "wennNiedriger": "Klar unter 49,5 → bestätigt die China-Schwäche, belastet die Rohstoff-Währungen."
+    },
+    {
+      "event": "US Chicago-Einkaufsmanager-Index Dezember",
+      "termin": "Mittwoch 30.12., 15:45 Wiener Zeit",
+      "prognoseMarkt": "Konsens: 55,9 (Wachstum).",
+      "meineEinschaetzung": "Ich neige leicht zu einem Tick ÜBER dem Konsens. Konkreter Grund: Der US-Aktivitäts-Lauf war zuletzt robust (starkes Sommer-Wachstum +4,3%, Industrie-Stimmungen über Konsens). Ehrlich: Dieser regionale Index ist stark schwankend, deshalb nur eine kleine Wette.",
+      "richtung": "hoeher",
+      "wennHoeher": "Über 55,9 → stützt die Erzählung der starken US-Konjunktur und damit die Falken-Fed-Wette.",
+      "wennNiedriger": "Deutlich unter 55,9 → erster Riss im starken US-Aktivitätsbild."
+    },
+    {
+      "event": "US Erstanträge auf Arbeitslosenhilfe",
+      "termin": "Donnerstag 31.12., 14:30 Wiener Zeit",
+      "prognoseMarkt": "Konsens: 190.000.",
+      "meineEinschaetzung": "Ich erwarte den Wert nahe dem Konsens. Konkreter Grund: Der US-Arbeitsmarkt ist weiter robust, die Erstanträge liegen seit Wochen niedrig. Einschränkung: Zum Jahreswechsel sind die Zahlen saisonal verrauscht und schwer zu glätten – ein einmaliger Ausreißer in die eine oder andere Richtung ist gut möglich.",
+      "richtung": "wie_erwartet",
+      "wennHoeher": "Deutlich über 190.000 → erster Hinweis auf einen kühleren Arbeitsmarkt, leicht dollar-dämpfend.",
+      "wennNiedriger": "Klar unter 190.000 → bestätigt den festen Arbeitsmarkt, stützt die Falken-Fed-Wette."
+    }
+  ],
+  "lehren": [
+    "Kern-PCE-Prognose: Ich tippte leicht über dem Konsens (+0,3%). Im Monat kam exakt +0,2% (unrundiert 0,25% vs. Konsens 0,23% – haarscharf drüber, gerundet aber auf Linie) → auf der gerundeten Monatszahl DANEBEN. Qualitativ war der zähe Kern richtig (Jahr auf 3,4% = 3-Jahres-Hoch gestiegen), aber die konkrete Richtungswette gegen den Konsens trug nicht. Maßstab bleibt strikt die Monatszahl.",
+    "US-BIP Q3 endgültig: `wie_erwartet` (+4,3%) exakt getroffen ✓ – Endschätzungen waren wie erwartet stabil.",
+    "US-Auftragseingänge langlebige Güter: `wie_erwartet` DANEBEN ✗ – kamen −1,6% statt rund −0,7% Konsens (Transport-getrieben, ohne Transport nur −0,2%). Diese Reihe ist notorisch sprunghaft; eine `wie_erwartet`-Wette auf einen so volatilen Punktwert ist riskant.",
+    "Ehrlich: In einer Weihnachts-Dünnwoche mit 3 bewertbaren Zahlen (1 klar getroffen = BIP) sagt die Bilanz wenig. Der Gesamt-Track bleibt Münzwurf – keine belegte Treffsicherheit, Scores bewusst klein gehalten.",
+    "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
+  ],
+  "tagesnews": {
+    "stand": "2026-12-25",
+    "wochentag": "Freitag",
+    "tenor": "Weihnachten – die Börsen sind weltweit geschlossen, es wird nicht gehandelt; der Dollar bleibt knapp unter seinem Mehr-Monats-Hoch, erst ab Montag läuft der Handel wieder richtig an.",
+    "heute": [
+      "🎄 Freitag, 1. Weihnachtsfeiertag: Die Börsen sind rund um den Globus geschlossen – kein Handel, keine Wirtschaftstermine. Heute passiert an den Märkten nichts; die Kurse von gestern Abend stehen praktisch still.",
+      "💵 Zum Stillstand hält der Dollar sein Mehr-Monats-Hoch (Dollar-Index rund 106). Über die Woche kaum bewegt (etwa −0,2%). Der Yen bleibt schwach (rund 161), das Pfund der Verlierer seit dem überraschenden Zins-Halt der Bank von England.",
+      "😌 Die Nerven sind so entspannt wie lange nicht: Das Angst-Barometer liegt bei rund 15 (über die Woche fast ein Sechstel runter) – ruhiger Jahresausklang."
+    ],
+    "gestern": [
+      "🎄 Gestern (Heiligabend) ruhte der Handel schon weitgehend: Europa zu, die US-Börsen nur einen halben Tag offen, extrem dünn. Nichts Zählbares bewegte die Kurse.",
+      "🇺🇸 Die letzte echte Nachricht bleibt von Mittwoch: Der Lieblings-Inflationswert der US-Notenbank (Kern-PCE) kam im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – der höchste Stand seit Ende 2023. Die Schlagzeilen-Teuerung kühlte ab (Jahr 3,8%).",
+      "📊 Übersetzt: Oberflächen-Teuerung lässt nach, der hartnäckige Kern klebt über dem Ziel. Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar (rund 85%) am Leben.",
+      "🗓️ Ebenfalls Mittwoch: Das endgültige US-Sommer-Wachstum blieb sehr stark (+4,3% aufs Jahr) – die US-Konjunktur läuft weiter rund."
+    ],
+    "ausblick": [
+      "🗓️ Ab Montag (28.12.) normalisiert sich der Handel langsam wieder – aber die Woche zwischen den Jahren bleibt dünn: wenige Termine (US-Erstanträge, Verbrauchervertrauen, Hausverkäufe), viele Händler noch im Urlaub.",
+      "🇺🇸 KEIN Zinsentscheid in Sicht – die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027. Bis dahin tragen vor allem Öl und die Zins-Wette den Dollar.",
+      "📅 Der große Datenkalender startet erst im Januar wieder (US-Arbeitsmarkt, Einkaufsmanager, danach die Notenbanken)."
+    ]
+  }
+}

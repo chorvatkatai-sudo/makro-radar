@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-25T11:53:39.191Z",
-  "ausBriefing": "2026-12-18",
+  "stand": "2026-12-25T14:09:27.777Z",
+  "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": -3,
+      "baseScore": -2,
       "tiltCot": -2,
       "tiltZins": -2,
       "tiltGesamt": -4,
-      "score": -7,
+      "score": -6,
       "cotExtrem": "erhoeht",
-      "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
+      "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker.",
       "istCross": false
     },
     {
@@ -22,7 +22,7 @@
       "tiltGesamt": -9,
       "score": -14,
       "cotExtrem": null,
-      "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief.",
+      "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
       "istCross": false
     },
     {
@@ -33,7 +33,7 @@
       "tiltGesamt": 1,
       "score": 4,
       "cotExtrem": null,
-      "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
+      "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
       "istCross": false
     },
     {
@@ -44,18 +44,18 @@
       "tiltGesamt": -5,
       "score": -8,
       "cotExtrem": null,
-      "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf.",
+      "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
       "istCross": false
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 2,
+      "baseScore": 4,
       "tiltCot": 5,
       "tiltZins": 1,
       "tiltGesamt": 6,
-      "score": 8,
+      "score": 10,
       "cotExtrem": null,
-      "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
+      "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve).",
       "istCross": false
     },
     {
@@ -66,7 +66,7 @@
       "tiltGesamt": 6,
       "score": 10,
       "cotExtrem": null,
-      "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
+      "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss.",
       "istCross": false
     },
     {
@@ -77,16 +77,16 @@
       "tiltGesamt": -8,
       "score": -11,
       "cotExtrem": null,
-      "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
+      "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
       "istCross": false
     },
     {
       "paar": "EUR/GBP",
-      "baseScore": 4,
+      "baseScore": 3,
       "tiltCot": 0,
       "tiltZins": 5,
       "tiltGesamt": 5,
-      "score": 9,
+      "score": 8,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -115,11 +115,11 @@
     },
     {
       "paar": "EUR/CHF",
-      "baseScore": 3,
+      "baseScore": 2,
       "tiltCot": 2,
       "tiltZins": 0,
       "tiltGesamt": 2,
-      "score": 5,
+      "score": 4,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

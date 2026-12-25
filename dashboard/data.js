@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-25T11:53:39.373Z",
+ "erstellt": "2026-12-25T14:09:27.794Z",
  "wochenStart": "2026-12-20",
  "events": [
   {
@@ -243,7 +243,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "0.4%",
    "previous": "0.5%",
-   "actual": null
+   "actual": "-0.2%"
   },
   {
    "title": "Durable Goods Orders m/m",
@@ -252,7 +252,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "-0.7%",
    "previous": "0.2%",
-   "actual": null
+   "actual": "-1.6%"
   },
   {
    "title": "Personal Income m/m",
@@ -1775,180 +1775,172 @@ window.MAKRO_DATA = {
   }
  ],
  "briefing": {
-  "datum": "2026-12-18",
+  "datum": "2026-12-25",
   "typ": "freitag",
-  "titel": "Zins-Doppelwoche durch: EZB + Japan erhöhen, England hält überraschend — Dollar klettert mit Zins-Rückenwind weiter",
+  "titel": "Weihnachts-Dünnwoche: US-Kern-Inflation klebt bei 3,4%, Dollar hält Mehr-Monats-Hoch – Jahreswechsel bringt fast keine Termine",
   "lage": [
-   "Die große Zins-Doppelwoche ist durch: Die Europäische Zentralbank und die Bank von Japan erhöhten beide, die Bank von England hielt dagegen überraschend still (4,00%) – die weltweite Zinswende läuft weiter, nur England macht eine Pause.",
-   "Der Dollar kletterte noch weiter auf ein Mehr-Monats-Hoch (Dollar-Index rund 106) – getrieben vom Falken-Schock der US-Notenbank aus der Vorwoche; der Markt preist jetzt noch höhere US-Zinsen ein (die Fed-Wetten sprangen über die Woche kräftig nach oben).",
-   "Wichtig: Diese Dollar-Stärke steht jetzt auf einem Zins-Bein (die langen US-Renditen stiegen) – nicht mehr nur auf Panik wie letzte Woche. Und obwohl das Angst-Barometer deutlich fiel (von 26 auf 21), hielt der Dollar sein Hoch = weniger umkehranfällig als vorige Woche.",
-   "Die Inflation kühlte fast überall: Großbritannien hielt bei 3,6%, Kanada stürzte auf 2,4% (von 3,1%), die US-Erzeugerpreise fielen −0,1%. ABER der US-Kern der Erzeugerpreise lief heiß (+0,4%) = der Kern klebt weiter.",
-   "Klarer Wochenverlierer war das Pfund: Der zaghafte Halt der Bank von England (gegen eine Markt-Wette von rund 75–80% auf eine Erhöhung) schickte es auf ein 8-Monats-Tief, und der britische 2-Jahres-Zins fiel über die Woche am stärksten.",
-   "Öl erholte sich rund 4% (Rückenwind für den kanadischen Dollar), doch die eingebrochene kanadische Inflation lässt der Bank von Kanada Spielraum zum Senken → der Loonie bleibt zwiespältig.",
-   "Die zuletzt rekord-extreme Spekulanten-Wette gegen den Australien-Dollar wurde stark aufgelöst (das „Pulverfass\" ist weitgehend entschärft); gegen Euro und Neuseeland-Dollar bleiben die Short-Wetten erhöht."
+   "Weihnachts-Dünnwoche: Das einzige echte Event war die US-Kern-Teuerung (PCE) am Mittwoch – alles wegen der Feiertage vorgezogen.",
+   "Sie kam gemischt: im Monat wie erwartet (+0,2%), im Jahr aber auf 3,4% gestiegen (höchster Stand seit Ende 2023). Der hartnäckige Kern klebt über dem Ziel, die Schlagzeilen-Teuerung (3,8% im Jahr) kühlte dagegen.",
+   "Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar am Leben (rund 85%). Der kurze US-Zinsvorsprung legte diese Woche sogar am stärksten von allen Währungen zu – der Dollar hat also ein echtes Zins-Bein, nicht nur Stimmung.",
+   "Trotzdem stieg der Dollar nicht weiter: Im dünnen Feiertags-Handel hielt er sein Mehr-Monats-Hoch (Dollar-Index rund 106) nur flach. Die Wetten auf einen starken Dollar sind inzwischen so voll, dass Analysten (Rabobank) vor einer Gegenbewegung warnen.",
+   "Volle Risikofreude: Das Angst-Barometer fiel auf rund 15 (tiefster Stand seit Langem), Bitcoin sprang über die Woche +12%. Gold blieb dagegen flach bis weich (−0,9%).",
+   "Das Pfund bleibt der klare Verlierer – als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Öl gab leicht nach (Brent −2%).",
+   "Nächste Woche (Jahreswechsel) ist noch dünner: das einzige nennenswerte Event ist Chinas Industrie-Stimmung am Donnerstag; kein Zinsentscheid (nächste US-Notenbank-Sitzung Ende Januar)."
   ],
   "waehrungen": {
    "USD": {
     "stimmung": "bullisch",
-    "score": 6,
-    "grund": "Dollar-Index nahe Mehr-Monats-Hoch (~106), steuert auf achte Gewinnwoche. NEU: Auch der kurze US-Zins stieg diese Woche wieder (2J +0,14 Pp) = jetzt echtes Zins-Bein, nicht nur Panik; das Angst-Barometer fiel weiter auf ~17. Gedeckelt durch die bereits lange Rally + dünnen Weihnachtshandel."
+    "score": 5,
+    "grund": "Hält das Mehr-Monats-Hoch mit echtem Zins-Bein (kurzer US-Zins stieg am stärksten, Januar-Erhöhung rund 85% eingepreist, Kern-Inflation klebt bei 3,4%). Gedeckelt durch dünnen Feiertags-Handel und extrem volle Long-Wetten = Korrekturrisiko; der Dollar stieg zuletzt nicht weiter."
    },
    "EUR": {
     "stimmung": "neutral",
-    "score": 2,
-    "grund": "Die EZB erhöhte auf 2,75% und sieht die Inflation 2027 heißer – mild stützend. Dazu löst sich die größte je gemessene Spekulanten-Short-Wette auf (Squeeze-Potenzial). Gegen den Dollar bleibt der Zinsnachteil aber bestehen."
+    "score": 1,
+    "grund": "Nachlauf der Zins-Erhöhung der Europäischen Zentralbank + zweitstärkster Zins-Zuwachs der Woche; dagegen Zinsnachteil zum Dollar. Die vollen Euro-Short-Wetten (erhöht) sind eine Rückschlag-Reserve nach oben."
    },
    "GBP": {
     "stimmung": "bärisch",
     "score": -5,
-    "grund": "Klarer Verlierer: Die Bank von England hielt überraschend (gegen die Markt-Wette auf eine Erhöhung, 5:4-Abstimmung), der britische 2-Jahres-Zins fiel am stärksten, das Pfund rutschte auf ein 8-Monats-Tief."
+    "grund": "Klarer Verlierer: als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Große Spekulanten bauen ihre Pfund-Short-Wetten aus. Eigene Schwäche-Story, löst sich vom Dollar-Block."
    },
    "JPY": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Die Bank von Japan erhöhte auf 1,50% (höchster Stand seit 1995) und stellte weitere Schritte in Aussicht = langsam stützend. Kurzfristig bleibt der Yen aber schwach (~161, Zinsnachteil, Interventionszone); die überfüllte Long-Wette wird abgebaut."
+    "score": 0,
+    "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt nur langsam; dagegen baut sich die überfüllte Yen-Kauf-Wette wieder auf (Rückschlag-Risiko steigt), der Yen bleibt schwach (rund 161) und die volle Risikofreude belebt Zins-Geschäfte gegen den Yen."
    },
    "CHF": {
     "stimmung": "bärisch",
     "score": -3,
-    "grund": "Die Schweizer Notenbank steht bei 0%, der Franken-2-Jahres-Zins fiel, und der Dollar gewann das Hafen-Rennen. Das sinkende Angst-Barometer nimmt dem Franken zusätzlich Hafen-Nachfrage."
+    "grund": "Null-Zins der Schweizer Notenbank + volle Risikofreude (Angst-Barometer tief) nimmt dem Franken den Hafen-Zufluss; der Dollar gewann das Hafen-Rennen."
    },
    "CAD": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Öl klettert weiter (Brent +6% über die Woche, ~91$) und der kanadische Kurzzins stieg diese Woche am stärksten = eigener Rückenwind, der den Loonie aus dem Dollar-Sog löst. Gegengewicht: die kollabierte Inflation (2,4%) lässt der Notenbank Senkungs-Spielraum = per saldo leicht positiv."
+    "score": -2,
+    "grund": "Zwiespältig: Öl gab nach (Brent −2%) und die Bank von Kanada hat nach dem Inflations-Sturz Senkungs-Spielraum; große Spekulanten bauen den stärksten Loonie-Short auf. Dagegen stieg der kanadische Kurzzins ordentlich mit."
    },
    "AUD": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Australischer Kurzzins fiel diese Woche am stärksten + Großspekulanten bauen die Short-Wette wieder auf (Squeeze ist verpufft) vs. ruhiger, risikofreudiger Markt = per saldo neutral."
+    "grund": "Kurzzins stieg + volle Risikofreude stützen; dagegen bauen große Spekulanten ihren Aussie-Short wieder auf – der Squeeze der Vorwoche ist verpufft. Unterm Strich kein klarer Treiber."
    },
    "NZD": {
     "stimmung": "neutral",
     "score": 0,
-    "grund": "Neuseeland-Dollar zwischen den Stühlen: Die Short-Wette wird gedeckt und die Risikofreude hilft, aber als Risiko-Währung in einem dollar-starken Umfeld ohne eigenen Treiber = neutral."
+    "grund": "Volle Risikofreude und ein weiterhin voller Short (Rückschlag-Reserve) gegen keinen eigenen Antrieb – neutral."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
-    "score": -3,
-    "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker."
+    "score": -2,
+    "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker."
    },
    {
     "paar": "GBP/USD",
     "score": -5,
-    "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief."
+    "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar."
    },
    {
     "paar": "USD/JPY",
     "score": 3,
-    "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten."
+    "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko)."
    },
    {
     "paar": "AUD/USD",
     "score": -3,
-    "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf."
+    "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft."
    },
    {
     "paar": "USD/CAD",
-    "score": 2,
-    "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum."
+    "score": 4,
+    "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve)."
    },
    {
     "paar": "USD/CHF",
     "score": 4,
-    "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%."
+    "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss."
    },
    {
     "paar": "NZD/USD",
     "score": -3,
-    "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber."
+    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab."
    }
   ],
   "wochenausblick": {
    "text": [
-    "🎄 Weihnachtswoche (21.–25.12.) = dünn und ruhig. Donnerstag/Freitag (Heiligabend/1. Feiertag) sind viele Börsen geschlossen oder stark verkürzt.",
-    "Der Höhepunkt ist auf Mittwoch 23.12. vorgezogen: An EINEM Tag kommen die US-Kern-Teuerung (PCE – der Lieblings-Inflationswert der US-Notenbank), das endgültige US-Wachstum Q3, die Auftragseingänge langlebiger Güter und die Konsumausgaben.",
-    "KEIN Zinsentscheid – die nächste US-Notenbanksitzung ist erst Ende Januar. Der Dollar bleibt die Leitwährung, solange die Fed straffer wirkt als die übrigen Notenbanken; genau beobachten, ob die leichte Erholung von Pfund und Euro trägt."
+    "Zwischen den Jahren – extrem dünn. Am Freitag (1.1.) sind die Börsen weltweit geschlossen.",
+    "Das einzige echte Event: Chinas offizielle Industrie-Stimmung am Donnerstag, die seit Monaten knapp unter der Wachstumsschwelle (50) hängt.",
+    "Sonst nur zweitrangige US-Daten (Chicago-Einkaufsmanager am Mittwoch, Erstanträge auf Arbeitslosenhilfe am Donnerstag), Hauspreise und der Schweizer KOF-Frühindikator.",
+    "Kein Zinsentscheid. In der dünnen Feiertags-Liquidität bestimmen der Dollar-Trend und die Positionierung die Kurse – kleine Nachrichten können übertrieben große Ausschläge auslösen."
    ],
    "termine": [
     {
-     "tag": "Mi 23.12.",
+     "tag": "Di 29.12.",
      "land": "USD",
-     "titel": "US-Kern-Teuerung PCE November (14:30 Wien)",
-     "warum": "Der Lieblings-Inflationswert der US-Notenbank – direkt nach dem Falken-Schock besonders wichtig. Konsens +0,2% im Monat."
+     "titel": "US-Hauspreise Case-Shiller (15:00 Wien)",
+     "warum": "Nebenrangig, Konsens +0,1% im Monat / +2,4% im Jahr. Bewegt die Kurse kaum."
     },
     {
-     "tag": "Mi 23.12.",
+     "tag": "Mi 30.12.",
      "land": "USD",
-     "titel": "US-Wachstum Q3, endgültige Schätzung (14:30 Wien)",
-     "warum": "Letzte Schätzung des starken Q3-Wachstums (+4,3% aufs Jahr); endgültige Zahlen bewegen meist wenig."
+     "titel": "Chicago-Einkaufsmanager-Index (15:45 Wien)",
+     "warum": "Regionale US-Industrie-Stimmung, Konsens 55,9 (Wachstum). Volatil, aber zweitrangig."
     },
     {
-     "tag": "Mi 23.12.",
-     "land": "USD",
-     "titel": "US-Auftragseingänge langlebige Güter November (14:30 Wien)",
-     "warum": "Stimmungsbild der Industrie-Investitionen; sehr schwankungsanfällig. Konsens −0,4%."
+     "tag": "Do 31.12.",
+     "land": "CNY",
+     "titel": "Chinas offizielle Industrie-Stimmung NBS-PMI (~02:30 Wien)",
+     "warum": "Einziges High-Impact-Event der Woche. Konsens 49,5 = knapp Schrumpfung. Taktgeber für die Rohstoff-Währungen (Aussie/Kiwi) und die Stimmung zum Jahresstart."
     },
     {
-     "tag": "Mi 23.12.",
+     "tag": "Do 31.12.",
      "land": "USD",
-     "titel": "US-Konsumausgaben/-Einkommen November (14:30 Wien)",
-     "warum": "Zeigt, ob der US-Verbraucher trotz hoher Zinsen weiter ausgibt. Konsens +0,3%."
+     "titel": "Erstanträge Arbeitslosenhilfe (14:30 Wien)",
+     "warum": "Wöchentlicher Arbeitsmarkt-Puls, Konsens 190.000. Zum Jahreswechsel saisonal verrauscht."
     },
     {
-     "tag": "Do 24.12.",
+     "tag": "Fr 1.1.",
      "land": "All",
-     "titel": "Heiligabend – viele Börsen verkürzt oder geschlossen",
-     "warum": "Dünne Liquidität, kaum Impulse bis ins neue Jahr."
+     "titel": "Neujahr – Börsen weltweit geschlossen",
+     "warum": "Kein Handel."
     }
    ]
   },
   "prognosen": [
    {
-    "event": "US-Kern-Teuerung (PCE) November, im Monat",
-    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: +0,2% im Monat (nach +0,3% im Vormonat).",
-    "meineEinschaetzung": "Ich neige leicht zu einem Tick ÜBER dem Konsens. Konkreter Grund: Der Kern der US-Erzeugerpreise kam diese Woche heiß (+0,4%), und einige dieser Dienstleistungs-Preise (z.B. Gesundheit/Finanzen) fließen direkt in die PCE-Teuerung ein; der Vormonat lag zudem bei +0,3% (zäh). Gegenargument: Die Kern-Verbraucherpreise landeten letzte Woche exakt bei +0,2%. Kleine, unsichere Wette.",
+    "event": "China offizielle Industrie-Stimmung (NBS-PMI) Dezember",
+    "termin": "Donnerstag 31.12., ~02:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 49,5 (knapp unter der Wachstumsschwelle 50).",
+    "meineEinschaetzung": "Ich neige leicht zu einem Tick UNTER dem Konsens. Konkreter Grund: Die chinesische Binnennachfrage bleibt schwach und der Immobiliensektor drückt weiter (zuletzt rund −20%), was die Industrie belastet. Gegenargument: Pekinger Jahresend-Stützen könnten den Wert knapp halten. Kleine, unsichere Wette.",
+    "richtung": "niedriger",
+    "wennHoeher": "Über 49,5 oder zurück an 50 → etwas Rückenwind für Aussie/Kiwi und die Risiko-Stimmung zum Jahresstart.",
+    "wennNiedriger": "Klar unter 49,5 → bestätigt die China-Schwäche, belastet die Rohstoff-Währungen."
+   },
+   {
+    "event": "US Chicago-Einkaufsmanager-Index Dezember",
+    "termin": "Mittwoch 30.12., 15:45 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 55,9 (Wachstum).",
+    "meineEinschaetzung": "Ich neige leicht zu einem Tick ÜBER dem Konsens. Konkreter Grund: Der US-Aktivitäts-Lauf war zuletzt robust (starkes Sommer-Wachstum +4,3%, Industrie-Stimmungen über Konsens). Ehrlich: Dieser regionale Index ist stark schwankend, deshalb nur eine kleine Wette.",
     "richtung": "hoeher",
-    "wennHoeher": "+0,3% oder mehr → bestätigt die Falken-Fed, Dollar fester, Aktien nervöser.",
-    "wennNiedriger": "+0,1% → Entspannung, der Dollar könnte etwas Luft ablassen."
+    "wennHoeher": "Über 55,9 → stützt die Erzählung der starken US-Konjunktur und damit die Falken-Fed-Wette.",
+    "wennNiedriger": "Deutlich unter 55,9 → erster Riss im starken US-Aktivitätsbild."
    },
    {
-    "event": "US-Wachstum Q3, endgültige Schätzung (aufs Jahr)",
-    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: +4,3% aufs Jahr (unveränderte, endgültige Schätzung).",
-    "meineEinschaetzung": "Endgültige (dritte) Schätzungen bewegen sich selten stark. Ich erwarte sie auf der Linie. (Mahnung aus dem November: Eine ZWEITE Schätzung kann springen – die dritte ist aber meist stabil.)",
+    "event": "US Erstanträge auf Arbeitslosenhilfe",
+    "termin": "Donnerstag 31.12., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 190.000.",
+    "meineEinschaetzung": "Ich erwarte den Wert nahe dem Konsens. Konkreter Grund: Der US-Arbeitsmarkt ist weiter robust, die Erstanträge liegen seit Wochen niedrig. Einschränkung: Zum Jahreswechsel sind die Zahlen saisonal verrauscht und schwer zu glätten – ein einmaliger Ausreißer in die eine oder andere Richtung ist gut möglich.",
     "richtung": "wie_erwartet",
-    "wennHoeher": "Aufwärtsrevision → Dollar fester, bestätigt die starke Konjunktur.",
-    "wennNiedriger": "Abwärtsrevision → leichter Dollar-Dämpfer, aber geringe Marktwirkung so kurz vor Weihnachten."
-   },
-   {
-    "event": "US-Auftragseingänge langlebige Güter November, im Monat",
-    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: −0,4% im Monat (nach +0,2%).",
-    "meineEinschaetzung": "Sehr schwankungsanfälliger Wert (oft von Großaufträgen bei Flugzeugen verzerrt). Ich erwarte in etwa die eingepreiste Normalisierung nach dem Vormonat. Keine starke Überzeugung.",
-    "richtung": "wie_erwartet",
-    "wennHoeher": "Weniger Rückgang oder Plus → Industrie robuster als gedacht, leicht Dollar-positiv.",
-    "wennNiedriger": "Deutlicher Rückgang → Investitionsschwäche, leicht Dollar-negativ."
-   },
-   {
-    "event": "US-Konsumausgaben November, im Monat",
-    "termin": "Mittwoch 23.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: +0,3% im Monat.",
-    "meineEinschaetzung": "Der robuste Einzelhandels-Kern dieser Woche (Kontrollgruppe +0,7%) spricht für einen soliden Verbraucher – aber das ist im +0,3%-Konsens wohl schon eingefangen. Ich erwarte den Wert auf der Linie.",
-    "richtung": "wie_erwartet",
-    "wennHoeher": "+0,4% oder mehr → starker Verbraucher stützt die Falken-Fed, Dollar fester.",
-    "wennNiedriger": "+0,1–0,2% → Konsum lässt nach, leicht Dollar-negativ."
+    "wennHoeher": "Deutlich über 190.000 → erster Hinweis auf einen kühleren Arbeitsmarkt, leicht dollar-dämpfend.",
+    "wennNiedriger": "Klar unter 190.000 → bestätigt den festen Arbeitsmarkt, stützt die Falken-Fed-Wette."
    }
   ],
   "lehren": [
-   "Prognose-Bilanz Vorwoche (14.–18.12.): 5/5 getroffen — EZB `wie_erwartet` (Erhöhung 2,75%) ✓, Bank von England `wie_erwartet` (Halten 4,00%, trotz ~75–80% Markt-Wette auf eine Erhöhung = der stärkste Call) ✓, Bank von Japan `wie_erwartet` (Erhöhung 1,50%) ✓, UK-Inflation `niedriger` (3,6% unter Konsens ~3,7–3,9%) ✓, US-Erzeugerpreise `wie_erwartet` (−0,1% exakt) ✓. EHRLICH: 3 davon Zinsentscheide (EZB/Japan fast geschenkt), die 2 echten Daten-Calls (UK-Inflation niedriger + US-PPI exakt) trafen beide — gute Zahlen-Woche, aber der Gesamt-Track bleibt Münzwurf.",
-   "LEHRE Inflation (2. Woche in Folge): Die Schlagzeilen-Teuerung kam fast überall KÜHLER als Konsens (Großbritannien 3,6%, Kanada 2,4%, US-Erzeugerpreise −0,1%) — aber der KERN klebt (US-Kern-Erzeugerpreise +0,4% heiß, UK-Dienstleistungen 3,7%). Schlagzeile und Kern immer getrennt beurteilen: Energie-Basiseffekte drücken die Schlagzeile, der Kern bleibt zäh.",
-   "LEHRE Dollar: Letzte Woche stand die Dollar-Stärke auf Panik-Flucht (umkehranfällig). Diese Woche FIEL die Angst (Barometer von 26 auf 21), der Dollar stieg TROTZDEM weiter — jetzt mit Zins-Bein (Fed-Wetten +0,46 Pp, lange Renditen rauf). Die Falken-Fed trägt den Dollar inzwischen fundamentaler, nicht mehr nur über Angst = etwas belastbarer als vorige Woche.",
-   "Klumpen-Hinweis beachtet: 6/7 Paare dollar-stark, aber bewusst 3 vom Block gelöst — GBP durch eigene Schwäche (überraschender Halt der Bank von England), CAD durch die Öl-Spannung (Öl +4% vs. Inflations-Kollaps), JPY durch die BoJ-Erhöhung + Interventions-Cap.",
-   "Kein belegter Vorsprung: wochenWette 12/24 = 50%, im Zufallsband [7–17], nicht von einem Münzwurf zu unterscheiden. Reaktions-Playbook bleibt widerlegt (53%). Scores daher bewusst klein gehalten (|Score| ≤ 6)."
+   "Kern-PCE-Prognose: Ich tippte leicht über dem Konsens (+0,3%). Im Monat kam exakt +0,2% (unrundiert 0,25% vs. Konsens 0,23% – haarscharf drüber, gerundet aber auf Linie) → auf der gerundeten Monatszahl DANEBEN. Qualitativ war der zähe Kern richtig (Jahr auf 3,4% = 3-Jahres-Hoch gestiegen), aber die konkrete Richtungswette gegen den Konsens trug nicht. Maßstab bleibt strikt die Monatszahl.",
+   "US-BIP Q3 endgültig: `wie_erwartet` (+4,3%) exakt getroffen ✓ – Endschätzungen waren wie erwartet stabil.",
+   "US-Auftragseingänge langlebige Güter: `wie_erwartet` DANEBEN ✗ – kamen −1,6% statt rund −0,7% Konsens (Transport-getrieben, ohne Transport nur −0,2%). Diese Reihe ist notorisch sprunghaft; eine `wie_erwartet`-Wette auf einen so volatilen Punktwert ist riskant.",
+   "Ehrlich: In einer Weihnachts-Dünnwoche mit 3 bewertbaren Zahlen (1 klar getroffen = BIP) sagt die Bilanz wenig. Der Gesamt-Track bleibt Münzwurf – keine belegte Treffsicherheit, Scores bewusst klein gehalten.",
+   "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
   ],
   "tagesnews": {
    "stand": "2026-12-25",
@@ -2889,13 +2881,13 @@ window.MAKRO_DATA = {
  "paareMarkt": [
   {
    "paar": "EUR/USD",
-   "baseScore": -3,
+   "baseScore": -2,
    "tiltCot": -2,
    "tiltZins": -2,
    "tiltGesamt": -4,
-   "score": -7,
+   "score": -6,
    "cotExtrem": "erhoeht",
-   "treiber": "EZB erhöhte (mild stützt den Euro) + Short-Squeeze, aber der Dollar bleibt mit Zins-Rückenwind stärker.",
+   "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker.",
    "istCross": false
   },
   {
@@ -2906,7 +2898,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": -9,
    "score": -14,
    "cotExtrem": null,
-   "treiber": "Eigene Pfund-Schwäche: Die Bank von England hielt überraschend, der britische Zins fiel am stärksten – 8-Monats-Tief.",
+   "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
    "istCross": false
   },
   {
@@ -2917,7 +2909,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 1,
    "score": 4,
    "cotExtrem": null,
-   "treiber": "Dollar-Zins-Vorsprung vs. Notenbank-Erhöhung Japans auf 1,50% + Interventionsrisiko nahe 161 = bewusst klein gehalten.",
+   "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
    "istCross": false
   },
   {
@@ -2928,18 +2920,18 @@ window.MAKRO_DATA = {
    "tiltGesamt": -5,
    "score": -8,
    "cotExtrem": null,
-   "treiber": "Dollar-Zins-Vorsprung (US-Kurzzins stieg) vs. Aussie-Kurzzins fiel am stärksten; Short-Squeeze verpufft, Spekulanten bauen wieder Short auf.",
+   "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
    "istCross": false
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 2,
+   "baseScore": 4,
    "tiltCot": 5,
    "tiltZins": 1,
    "tiltGesamt": 6,
-   "score": 8,
+   "score": 10,
    "cotExtrem": null,
-   "treiber": "Dollar-stark, aber Öl +6% und der kanadische Kurzzins (stärkster Steiger der Woche) geben dem Loonie eigenen Rückenwind = bewusst gedämpft. Spannung: die kollabierte Inflation lässt Senkungs-Spielraum.",
+   "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve).",
    "istCross": false
   },
   {
@@ -2950,7 +2942,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 6,
    "score": 10,
    "cotExtrem": null,
-   "treiber": "Dollar gewann das Hafen-Rennen, Franken-Zins fiel, Schweizer Notenbank bei 0%.",
+   "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss.",
    "istCross": false
   },
   {
@@ -2961,16 +2953,16 @@ window.MAKRO_DATA = {
    "tiltGesamt": -8,
    "score": -11,
    "cotExtrem": null,
-   "treiber": "Dollar-Stärke vs. Kiwi-Short-Covering; kein eigener Kiwi-Treiber.",
+   "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
   },
   {
    "paar": "EUR/GBP",
-   "baseScore": 4,
+   "baseScore": 3,
    "tiltCot": 0,
    "tiltZins": 5,
    "tiltGesamt": 5,
-   "score": 9,
+   "score": 8,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -2999,22 +2991,22 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/CHF",
-   "baseScore": 3,
+   "baseScore": 2,
    "tiltCot": 2,
    "tiltZins": 0,
    "tiltGesamt": 2,
-   "score": 5,
+   "score": 4,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-25T11:53:39.199Z",
+  "stand": "2026-12-25T14:09:27.793Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
-  "gefunden": 108,
+  "gefunden": 111,
   "gewertet": 50,
-  "nichtWertbar": 58,
+  "nichtWertbar": 61,
   "treffer": 23,
   "quote": 46,
   "zinsentscheide": {
@@ -3554,7 +3546,7 @@ window.MAKRO_DATA = {
   "treffer": 108,
   "gesamt": 221,
   "quote": 49,
-  "wochenErfasst": 26,
+  "wochenErfasst": 27,
   "proPaar": {
    "USD/JPY": {
     "treffer": 9,

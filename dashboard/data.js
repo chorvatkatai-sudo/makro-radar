@@ -1,353 +1,245 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-26T06:08:08.024Z",
- "wochenStart": "2026-12-20",
+ "erstellt": "2026-12-27T11:32:25.443Z",
+ "wochenStart": "2026-12-27",
  "events": [
   {
-   "title": "Private Sector Credit m/m",
-   "country": "AUD",
-   "date": "2026-12-20T19:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.4%",
-   "actual": null
-  },
-  {
-   "title": "1-y Loan Prime Rate",
-   "country": "CNY",
-   "date": "2026-12-20T20:00:00-05:00",
-   "impact": "Low",
-   "forecast": "3.00%",
-   "previous": "3.00%",
-   "actual": null
-  },
-  {
-   "title": "5-y Loan Prime Rate",
-   "country": "CNY",
-   "date": "2026-12-20T20:00:00-05:00",
-   "impact": "Low",
-   "forecast": "3.50%",
-   "previous": "3.50%",
-   "actual": null
-  },
-  {
-   "title": "Credit Card Spending y/y",
+   "title": "Bank Holiday",
    "country": "NZD",
-   "date": "2026-12-20T21:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "5.0%",
-   "actual": null
-  },
-  {
-   "title": "German Buba Monthly Report",
-   "country": "EUR",
-   "date": "2026-12-21T06:00:00-05:00",
-   "impact": "Low",
+   "date": "2026-12-27T15:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
-   "title": "CBI Realized Sales",
-   "country": "GBP",
-   "date": "2026-12-21T06:00:00-05:00",
-   "impact": "Low",
-   "forecast": "8",
-   "previous": "9",
-   "actual": null
-  },
-  {
-   "title": "Consumer Confidence",
-   "country": "EUR",
-   "date": "2026-12-21T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-17",
-   "previous": "-17",
-   "actual": null
-  },
-  {
-   "title": "Monetary Policy Meeting Minutes",
+   "title": "Bank Holiday",
    "country": "AUD",
-   "date": "2026-12-21T19:30:00-05:00",
+   "date": "2026-12-27T16:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "actual": null
+  },
+  {
+   "title": "BOJ Summary of Opinions",
+   "country": "JPY",
+   "date": "2026-12-27T18:50:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
-   "title": "BOJ Core CPI y/y",
+   "title": "Prelim Industrial Production m/m",
    "country": "JPY",
-   "date": "2026-12-22T00:00:00-05:00",
+   "date": "2026-12-27T18:50:00-05:00",
    "impact": "Low",
+   "forecast": "1.3%",
+   "previous": "-1.6%",
+   "actual": null
+  },
+  {
+   "title": "Retail Sales y/y",
+   "country": "JPY",
+   "date": "2026-12-27T18:50:00-05:00",
+   "impact": "Low",
+   "forecast": "2.7%",
+   "previous": "3.6%",
+   "actual": null
+  },
+  {
+   "title": "Bank Holiday",
+   "country": "GBP",
+   "date": "2026-12-28T03:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
-   "previous": "2.3%",
+   "previous": "",
    "actual": null
   },
   {
-   "title": "Current Account",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-20.1B",
-   "previous": "-19.9B",
-   "actual": null
-  },
-  {
-   "title": "Final GDP q/q",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "0.7%",
-   "actual": null
-  },
-  {
-   "title": "Public Sector Net Borrowing",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "10.9B",
-   "previous": "17.0B",
-   "actual": null
-  },
-  {
-   "title": "Revised Business Investment q/q",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.4%",
-   "actual": null
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "country": "USD",
-   "date": "2026-12-22T08:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1.3K",
-   "actual": null
-  },
-  {
-   "title": "NHPI m/m",
+   "title": "Bank Holiday",
    "country": "CAD",
-   "date": "2026-12-22T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "-0.1%",
-   "previous": "-0.2%",
-   "actual": null
-  },
-  {
-   "title": "CB Leading Index m/m",
-   "country": "CNY",
-   "date": "2026-12-22T09:00:00-05:00",
-   "impact": "Low",
+   "date": "2026-12-28T08:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
-   "previous": "-0.3%",
+   "previous": "",
    "actual": null
   },
   {
-   "title": "CB Consumer Confidence",
+   "title": "Goods Trade Balance",
    "country": "USD",
-   "date": "2026-12-22T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "101.6",
-   "previous": "103.3",
-   "actual": null
-  },
-  {
-   "title": "Richmond Manufacturing Index",
-   "country": "USD",
-   "date": "2026-12-22T10:00:00-05:00",
+   "date": "2026-12-28T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "4",
-   "previous": "3",
+   "forecast": "-145.7B",
+   "previous": "-149.5B",
+   "actual": null
+  },
+  {
+   "title": "Prelim Wholesale Inventories m/m",
+   "country": "USD",
+   "date": "2026-12-28T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "0.5%",
+   "previous": "0.9%",
+   "actual": null
+  },
+  {
+   "title": "HPI m/m",
+   "country": "USD",
+   "date": "2026-12-29T09:00:00-05:00",
+   "impact": "Low",
+   "forecast": "0.1%",
+   "previous": "0.0%",
+   "actual": null
+  },
+  {
+   "title": "S&P/CS Composite-20 HPI y/y",
+   "country": "USD",
+   "date": "2026-12-29T09:00:00-05:00",
+   "impact": "Low",
+   "forecast": "2.4%",
+   "previous": "2.6%",
    "actual": null
   },
   {
    "title": "API Weekly Statistical Bulletin",
    "country": "USD",
-   "date": "2026-12-22T16:30:00-05:00",
+   "date": "2026-12-29T16:30:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
-   "title": "Monetary Policy Meeting Minutes",
-   "country": "JPY",
-   "date": "2026-12-22T18:50:00-05:00",
+   "title": "Nationwide HPI m/m",
+   "country": "GBP",
+   "date": "2026-12-30T02:00:00-05:00",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.2%",
    "actual": null
   },
   {
-   "title": "German Import Prices m/m",
-   "country": "EUR",
-   "date": "2026-12-23T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-0.4%",
-   "previous": "1.8%",
-   "actual": null
-  },
-  {
-   "title": "UBS Economic Expectations",
+   "title": "KOF Economic Barometer",
    "country": "CHF",
-   "date": "2026-12-23T04:00:00-05:00",
+   "date": "2026-12-30T03:00:00-05:00",
    "impact": "Low",
-   "forecast": "",
-   "previous": "2.3",
+   "forecast": "105.6",
+   "previous": "106.1",
    "actual": null
   },
   {
-   "title": "GDP m/m",
-   "country": "CAD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "-0.3%",
+   "title": "Spanish Flash CPI y/y",
+   "country": "EUR",
+   "date": "2026-12-30T03:00:00-05:00",
+   "impact": "Low",
+   "forecast": "3.7%",
+   "previous": "4.1%",
    "actual": null
   },
   {
-   "title": "Core PCE Price Index m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%",
-   "actual": "0.2%"
-  },
-  {
-   "title": "Final GDP q/q",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "4.3%",
-   "previous": "4.3%",
-   "actual": "4.3%"
-  },
-  {
-   "title": "Final GDP Price Index q/q",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "previous": "1.9%",
+   "title": "M3 Money Supply y/y",
+   "country": "EUR",
+   "date": "2026-12-30T04:00:00-05:00",
+   "impact": "Low",
+   "forecast": "3.5%",
+   "previous": "3.6%",
    "actual": null
   },
   {
-   "title": "Core Durable Goods Orders m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Private Loans y/y",
+   "country": "EUR",
+   "date": "2026-12-30T04:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.5%",
-   "actual": "-0.2%"
-  },
-  {
-   "title": "Durable Goods Orders m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "-0.7%",
-   "previous": "0.2%",
-   "actual": "-1.6%"
-  },
-  {
-   "title": "Personal Income m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.7%",
+   "forecast": "3.1%",
+   "previous": "3.1%",
    "actual": null
   },
   {
-   "title": "Personal Spending m/m",
+   "title": "Chicago PMI",
    "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "date": "2026-12-30T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.3%",
-   "actual": null
-  },
-  {
-   "title": "Unemployment Claims",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "190K",
-   "previous": "181K",
-   "actual": null
-  },
-  {
-   "title": "New Home Sales",
-   "country": "USD",
-   "date": "2026-12-23T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "655K",
-   "previous": "701K",
+   "forecast": "56.1",
+   "previous": "57.4",
    "actual": null
   },
   {
    "title": "Crude Oil Inventories",
    "country": "USD",
-   "date": "2026-12-23T10:30:00-05:00",
+   "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-0.9M",
-   "previous": "-2.1M",
+   "forecast": "",
+   "previous": "0.8M",
    "actual": null
   },
   {
-   "title": "Natural Gas Storage",
+   "title": "FOMC Meeting Minutes",
    "country": "USD",
-   "date": "2026-12-23T12:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-100B",
-   "previous": "-55B",
-   "actual": null
-  },
-  {
-   "title": "BOC Summary of Deliberations",
-   "country": "CAD",
-   "date": "2026-12-23T13:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null
-  },
-  {
-   "title": "SPPI y/y",
-   "country": "JPY",
-   "date": "2026-12-23T18:50:00-05:00",
-   "impact": "Low",
-   "forecast": "4.0%",
-   "previous": "4.2%",
-   "actual": null
-  },
-  {
-   "title": "BOJ Gov Ueda Speaks",
-   "country": "JPY",
-   "date": "2026-12-23T22:44:00-05:00",
+   "date": "2026-12-30T14:00:00-05:00",
    "impact": "High",
-   "forecast": "",
-   "previous": "",
-   "actual": null
-  },
-  {
-   "title": "German Bank Holiday",
-   "country": "EUR",
-   "date": "2026-12-24T02:02:00-05:00",
-   "impact": "Holiday",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
    "title": "Bank Holiday",
+   "country": "JPY",
+   "date": "2026-12-30T19:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "actual": null
+  },
+  {
+   "title": "Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-12-30T20:30:00-05:00",
+   "impact": "Low",
+   "forecast": "49.3",
+   "previous": "49.4",
+   "actual": null
+  },
+  {
+   "title": "Non-Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-12-30T20:30:00-05:00",
+   "impact": "Low",
+   "forecast": "49.7",
+   "previous": "49.7",
+   "actual": null
+  },
+  {
+   "title": "German Bank Holiday",
+   "country": "EUR",
+   "date": "2026-12-31T02:02:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "actual": null
+  },
+  {
+   "title": "Unemployment Claims",
+   "country": "USD",
+   "date": "2026-12-31T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "189K",
+   "previous": "181K",
+   "actual": null
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2026-12-31T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-101B",
+   "actual": null
+  },
+  {
+   "title": "Bank Holiday",
    "country": "NZD",
-   "date": "2026-12-24T15:00:00-05:00",
+   "date": "2026-12-31T15:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -356,43 +248,34 @@ window.MAKRO_DATA = {
   {
    "title": "Bank Holiday",
    "country": "AUD",
-   "date": "2026-12-24T16:00:00-05:00",
+   "date": "2026-12-31T16:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
-   "title": "Tokyo Core CPI y/y",
+   "title": "Bank Holiday",
    "country": "JPY",
-   "date": "2026-12-24T18:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "3.2%",
-   "previous": "2.9%",
+   "date": "2026-12-31T19:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
    "actual": null
   },
   {
-   "title": "Unemployment Rate",
-   "country": "JPY",
-   "date": "2026-12-24T18:30:00-05:00",
-   "impact": "Low",
-   "forecast": "2.4%",
-   "previous": "2.4%",
-   "actual": null
-  },
-  {
-   "title": "Housing Starts y/y",
-   "country": "JPY",
-   "date": "2026-12-25T00:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "-10.0%",
+   "title": "Bank Holiday",
+   "country": "CNY",
+   "date": "2026-12-31T19:01:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
    "actual": null
   },
   {
    "title": "Bank Holiday",
    "country": "CHF",
-   "date": "2026-12-25T02:00:00-05:00",
+   "date": "2027-01-01T02:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -401,7 +284,7 @@ window.MAKRO_DATA = {
   {
    "title": "French Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:01:00-05:00",
+   "date": "2027-01-01T02:01:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -410,7 +293,7 @@ window.MAKRO_DATA = {
   {
    "title": "German Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:02:00-05:00",
+   "date": "2027-01-01T02:02:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -419,7 +302,7 @@ window.MAKRO_DATA = {
   {
    "title": "Italian Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:03:00-05:00",
+   "date": "2027-01-01T02:03:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -428,25 +311,16 @@ window.MAKRO_DATA = {
   {
    "title": "Bank Holiday",
    "country": "GBP",
-   "date": "2026-12-25T03:00:00-05:00",
+   "date": "2027-01-01T03:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
    "actual": null
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-25T04:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "actual": null
-  },
-  {
    "title": "Bank Holiday",
    "country": "CAD",
-   "date": "2026-12-25T08:00:00-05:00",
+   "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -455,7 +329,7 @@ window.MAKRO_DATA = {
   {
    "title": "Bank Holiday",
    "country": "USD",
-   "date": "2026-12-25T08:00:00-05:00",
+   "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
@@ -464,167 +338,207 @@ window.MAKRO_DATA = {
  ],
  "naechsteWoche": [
   {
-   "date": "2026-12-27T01:30:00.000Z",
+   "date": "2027-01-03T22:00:00.000Z",
+   "country": "AUD",
+   "title": "S&P Global Manufacturing PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-03T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Foreign Exchange Reserves",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1168.5 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T00:00:00.000Z",
+   "country": "AUD",
+   "title": "Composite Leading Index MoM",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.07%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T00:00:00.000Z",
+   "country": "NZD",
+   "title": "New Zealand-Budget balance-Budget Cash Balance*",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T00:00:00.000Z",
+   "country": "NZD",
+   "title": "New Zealand-Budget balance-Net Debt Forecast*",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T00:00:00.000Z",
+   "country": "NZD",
+   "title": "New Zealand-Budget balance-OBEGAL Forecast*",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T00:30:00.000Z",
+   "country": "JPY",
+   "title": "S&P Global Manufacturing PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T01:45:00.000Z",
    "country": "CNY",
-   "title": "Industrial Profits (YTD) YoY",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "16%",
+   "title": "RatingDog Manufacturing PMI",
+   "impact": "High",
+   "forecast": "51.3",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Industrial Production Forecast 1 Month Ahead",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "3.9%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Industrial Production Forecast 2 Months Ahead",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-1.1%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Large Retailers Sales YoY",
+   "date": "2027-01-04T08:30:00.000Z",
+   "country": "CHF",
+   "title": "procure.ch Manufacturing PMI",
    "impact": "Medium",
    "forecast": "",
-   "previous": "2.4%",
+   "previous": "56.7",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Retail Sales YoY",
-   "impact": "Medium",
-   "forecast": "2.4%",
-   "previous": "3.7%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Industrial Production MoM Prel",
-   "impact": "Medium",
-   "forecast": "1.2%",
-   "previous": "-1.6%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-27T23:50:00.000Z",
-   "country": "JPY",
-   "title": "Industrial Production YoY Prel",
+   "date": "2027-01-04T09:00:00.000Z",
+   "country": "EUR",
+   "title": "S&P Global Manufacturing PMI Final",
    "impact": "Low",
-   "forecast": "",
-   "previous": "0.6%",
+   "forecast": "52.1",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T07:00:00.000Z",
+   "date": "2027-01-04T09:30:00.000Z",
+   "country": "EUR",
+   "title": "Sentix Investor Confidence",
+   "impact": "Medium",
+   "forecast": "1",
+   "previous": "0.7",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T09:30:00.000Z",
    "country": "GBP",
-   "title": "Nationwide Housing Prices YoY",
-   "impact": "Medium",
-   "forecast": "0.2%",
-   "previous": "0%",
+   "title": "S&P Global Manufacturing PMI Final",
+   "impact": "Low",
+   "forecast": "51.5",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T07:00:00.000Z",
-   "country": "GBP",
-   "title": "Nationwide Housing Prices MoM",
-   "impact": "Medium",
-   "forecast": "-0.3%",
-   "previous": "-0.2%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T13:30:00.000Z",
-   "country": "USD",
-   "title": "Retail Inventories Ex Autos MoM Adv",
+   "date": "2027-01-04T13:15:00.000Z",
+   "country": "CAD",
+   "title": "Foreign Exchange Reserves",
    "impact": "Medium",
    "forecast": "",
-   "previous": "0.6%",
+   "previous": "123505 $",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T13:30:00.000Z",
-   "country": "USD",
-   "title": "Wholesale Inventories MoM Adv",
+   "date": "2027-01-04T14:30:00.000Z",
+   "country": "CAD",
+   "title": "S&P Global Manufacturing PMI",
    "impact": "Medium",
    "forecast": "",
-   "previous": "0.9%",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T13:30:00.000Z",
+   "date": "2027-01-04T14:45:00.000Z",
    "country": "USD",
-   "title": "Goods Trade Balance Adv",
-   "impact": "Medium",
-   "forecast": "-148 $",
-   "previous": "-149.5 $",
+   "title": "S&P Global Manufacturing PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T15:30:00.000Z",
+   "date": "2027-01-04T15:00:00.000Z",
    "country": "USD",
-   "title": "Dallas Fed Manufacturing Index",
+   "title": "Construction Spending MoM",
+   "impact": "Low",
+   "forecast": "0.5%",
+   "previous": "1.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-04T15:30:00.000Z",
+   "country": "CAD",
+   "title": "BoC Business Outlook Future Sales",
    "impact": "Medium",
    "forecast": "",
-   "previous": "6.8",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:00:00.000Z",
+   "date": "2027-01-04T16:00:00.000Z",
    "country": "USD",
    "title": "USDA Corn Export Inspections",
    "impact": "Low",
    "forecast": "",
-   "previous": "984.184",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:00:00.000Z",
+   "date": "2027-01-04T16:00:00.000Z",
    "country": "USD",
    "title": "USDA Soybean Export Inspections",
    "impact": "Low",
    "forecast": "",
-   "previous": "1161.695",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:00:00.000Z",
+   "date": "2027-01-04T16:00:00.000Z",
    "country": "USD",
    "title": "USDA Wheat Export Inspections",
    "impact": "Low",
    "forecast": "",
-   "previous": "431.977",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "3-Month Bill Auction Allotted at High",
    "impact": "Medium",
@@ -634,7 +548,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "3-Month Bill Auction Bid-to-Cover",
    "impact": "Medium",
@@ -644,7 +558,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "3-Month Bill Auction",
    "impact": "Low",
@@ -654,7 +568,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "3-Month Bill Auction Total Accepted",
    "impact": "Medium",
@@ -664,7 +578,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "6-Month Bill Auction Allotted at High",
    "impact": "Medium",
@@ -674,7 +588,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "6-Month Bill Auction Bid-to-Cover",
    "impact": "Medium",
@@ -684,7 +598,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "6-Month Bill Auction",
    "impact": "Low",
@@ -694,7 +608,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T16:30:00.000Z",
+   "date": "2027-01-04T16:30:00.000Z",
    "country": "USD",
    "title": "6-Month Bill Auction Total Accepted",
    "impact": "Medium",
@@ -704,619 +618,1469 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "2-Year Note Auction Allotted at High",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "2-Year Note Auction Bid-to-Cover",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "2-Year Note Auction",
+   "date": "2027-01-04T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Monetary Base YoY",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-13.46%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "2-Year Note Auction Total Accepted",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "5-Year Note Auction Allotted at High",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "5-Year Note Auction Bid-to-Cover",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "5-Year Note Auction",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T18:00:00.000Z",
-   "country": "USD",
-   "title": "5-Year Note Auction Total Accepted",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-28T21:30:00.000Z",
-   "country": "USD",
-   "title": "Fed Balance Sheet",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "6.74968 $",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T13:55:00.000Z",
-   "country": "USD",
-   "title": "Redbook YoY",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "11.6%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "House Price Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "444.4",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "House Price Index MoM",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "House Price Index YoY",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "2.5%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "S&P/Case-Shiller Home Price MoM",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-0.5%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "S&P/Case-Shiller 20-City Home Price MoM s.a",
-   "impact": "Medium",
-   "forecast": "0.1%",
-   "previous": "0.1%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T14:00:00.000Z",
-   "country": "USD",
-   "title": "S&P/Case-Shiller Home Price YoY",
-   "impact": "Medium",
-   "forecast": "2.4%",
-   "previous": "2.6%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T15:30:00.000Z",
-   "country": "USD",
-   "title": "Dallas Fed Services Revenues Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "4.5",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T15:30:00.000Z",
-   "country": "USD",
-   "title": "Dallas Fed Services Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.1",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T18:00:00.000Z",
-   "country": "USD",
-   "title": "7-Year Note Auction Allotted at High",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T18:00:00.000Z",
-   "country": "USD",
-   "title": "7-Year Note Auction Bid-to-Cover",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T18:00:00.000Z",
-   "country": "USD",
-   "title": "7-Year Note Auction",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T18:00:00.000Z",
-   "country": "USD",
-   "title": "7-Year Note Auction Total Accepted",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Cushing Number",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1.734",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Crude Oil Stock Change",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "2.484",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Distillate Stocks",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "3.798",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Gasoline Stocks",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "4.056",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Heating Oil",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.223",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Crude Imports",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.556",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Product Imports",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.246",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-29T21:30:00.000Z",
-   "country": "USD",
-   "title": "API Crude Runs",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-0.06",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T08:00:00.000Z",
+   "date": "2027-01-05T07:00:00.000Z",
    "country": "CHF",
-   "title": "KOF Leading Indicators",
+   "title": "Unemployment Rate s.a",
    "impact": "Medium",
-   "forecast": "105.5",
-   "previous": "106.1",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T09:00:00.000Z",
-   "country": "EUR",
-   "title": "Loans to Households YoY",
-   "impact": "Low",
    "forecast": "",
    "previous": "3.1%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T09:00:00.000Z",
-   "country": "EUR",
-   "title": "Loans to Companies YoY",
-   "impact": "Low",
+   "date": "2027-01-05T07:00:00.000Z",
+   "country": "CHF",
+   "title": "Unemployment Rate",
+   "impact": "Medium",
    "forecast": "",
-   "previous": "4.5%",
+   "previous": "3.1%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T09:00:00.000Z",
-   "country": "EUR",
-   "title": "M3 Money Supply Annual Growth",
+   "date": "2027-01-05T07:00:00.000Z",
+   "country": "CHF",
+   "title": "Foreign Exchange Reserves",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "765.7 CHF",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T07:30:00.000Z",
+   "country": "CHF",
+   "title": "Inflation Rate MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-0.3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T07:30:00.000Z",
+   "country": "CHF",
+   "title": "CPI",
    "impact": "Medium",
-   "forecast": "3.4%",
+   "forecast": "",
+   "previous": "101.4",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T07:30:00.000Z",
+   "country": "CHF",
+   "title": "Inflation Rate YoY",
+   "impact": "Medium",
+   "forecast": "1.3%",
+   "previous": "1.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T07:30:00.000Z",
+   "country": "CHF",
+   "title": "Retail Sales MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T08:30:00.000Z",
+   "country": "EUR",
+   "title": "S&P Global Construction PMI",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "BoE Consumer Credit",
+   "impact": "Medium",
+   "forecast": "1.9 £",
+   "previous": "1.917 £",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "M4 Money Supply MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "Money Supply M4",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3314.9 £",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "Mortgage Approvals",
+   "impact": "Medium",
+   "forecast": "54",
+   "previous": "54.419",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "Mortgage Lending",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.987 £",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global All-Sector PMI",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global Construction PMI",
+   "impact": "Medium",
+   "forecast": "42",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T09:30:00.000Z",
+   "country": "GBP",
+   "title": "Net Lending to Individuals MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "5.904 £",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T12:00:00.000Z",
+   "country": "NZD",
+   "title": "Global Dairy Trade Price Index",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T12:00:00.000Z",
+   "country": "NZD",
+   "title": "Global Dairy Trade Average Price",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "JOLTs Job Openings",
+   "impact": "High",
+   "forecast": "7.75",
+   "previous": "7.739",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "ISM Manufacturing Employment",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "54.2",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "ISM Manufacturing New Orders",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "56.9",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "ISM Manufacturing Prices",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "70.2",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "ISM Manufacturing PMI",
+   "impact": "High",
+   "forecast": "55",
+   "previous": "55.4",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T15:00:00.000Z",
+   "country": "USD",
+   "title": "JOLTs Job Quits",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.3",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Cushing Number",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Crude Oil Stock Change",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Distillate Stocks",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Gasoline Stocks",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Heating Oil",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Crude Imports",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Product Imports",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T21:30:00.000Z",
+   "country": "USD",
+   "title": "API Crude Runs",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T22:00:00.000Z",
+   "country": "AUD",
+   "title": "S&P Global Composite PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-05T22:00:00.000Z",
+   "country": "AUD",
+   "title": "S&P Global Services PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Quarterly CPI",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "103.64",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Quarterly Inflation Rate QoQ",
+   "impact": "High",
+   "forecast": "",
+   "previous": "1.3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Quarterly Inflation Rate YoY",
+   "impact": "High",
+   "forecast": "",
+   "previous": "3.9%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Quarterly RBA Trimmed Mean CPI QoQ",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Australia-Inflation-ABS Weightd Medn CPI QQ *",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Quarterly RBA Trimmed Mean CPI YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "RBA Weighted Median CPI YoY",
+   "impact": "Low",
+   "forecast": "",
    "previous": "3.6%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T09:00:00.000Z",
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Inflation Rate MoM",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "CPI",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "104.91",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "Inflation Rate YoY",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "4.9%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "RBA Trimmed Mean CPI MoM",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "RBA Trimmed Mean CPI YoY",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.8%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "RBA Weighted Median CPI MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "AUD",
+   "title": "RBA Weighted Median CPI YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "JPY",
+   "title": "S&P Global Composite PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T00:30:00.000Z",
+   "country": "JPY",
+   "title": "S&P Global Services PMI Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T01:45:00.000Z",
+   "country": "CNY",
+   "title": "RatingDog Services PMI",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T05:00:00.000Z",
+   "country": "JPY",
+   "title": "Consumer Confidence",
+   "impact": "High",
+   "forecast": "",
+   "previous": "34.5",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:00:00.000Z",
+   "country": "GBP",
+   "title": "Car Registrations",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "159681",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:00:00.000Z",
    "country": "EUR",
-   "title": "M3 Money Supply YoY",
+   "title": "S&P Global Composite PMI Final",
+   "impact": "Low",
+   "forecast": "51.3",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:00:00.000Z",
+   "country": "EUR",
+   "title": "S&P Global Services PMI Final",
+   "impact": "Low",
+   "forecast": "50.9",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:30:00.000Z",
+   "country": "GBP",
+   "title": "Foreign Exchange Reserves",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "214858 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global Composite PMI Final",
+   "impact": "Low",
+   "forecast": "50.5",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global Services PMI Final",
+   "impact": "Low",
+   "forecast": "50.5",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T10:00:00.000Z",
+   "country": "EUR",
+   "title": "CPI Flash",
    "impact": "Low",
    "forecast": "",
-   "previous": "17764067%",
+   "previous": "104.12",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T09:00:00.000Z",
-   "country": "CHF",
-   "title": "Economic Sentiment Index",
+   "date": "2027-01-06T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Core Inflation Rate YoY Flash",
+   "impact": "Medium",
+   "forecast": "2.4%",
+   "previous": "2.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Core Inflation Rate MoM Flash",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Inflation Rate YoY Flash",
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T10:00:00.000Z",
+   "country": "EUR",
+   "title": "HICP ex Food & Energy YoY Flash",
    "impact": "Low",
    "forecast": "",
-   "previous": "2.3",
-   "actual": "9.8",
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA 5/1 ARM Contract Rate",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "6.39%",
+   "previous": "2.1%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T12:00:00.000Z",
+   "date": "2027-01-06T13:15:00.000Z",
    "country": "USD",
-   "title": "MBA 5/1 ARM Effective Rate",
+   "title": "ADP Employment Change",
    "impact": "Medium",
-   "forecast": "",
-   "previous": "6.68%",
+   "forecast": "40",
+   "previous": "76",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T12:00:00.000Z",
+   "date": "2027-01-06T14:45:00.000Z",
    "country": "USD",
-   "title": "MBA 15-Year Mortgage Contract Rate",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "6.66%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA 15-Year Mortgage Effective Rate",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "6.91%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA 15-Year Mortgage Points",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "0.99%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA Mortgage Applications",
+   "title": "S&P Global Services PMI Final",
    "impact": "Low",
    "forecast": "",
-   "previous": "-6%",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T12:00:00.000Z",
+   "date": "2027-01-06T14:45:00.000Z",
    "country": "USD",
-   "title": "MBA 30-Year Mortgage Rate",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "7.3%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA Mortgage Market Index",
+   "title": "S&P Global Composite PMI Final",
    "impact": "Low",
    "forecast": "",
-   "previous": "188.9",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA Purchase Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "139.9",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA Mortgage Refinance Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "477.6",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T12:00:00.000Z",
-   "country": "USD",
-   "title": "MBA 5/1 ARM Points",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "0.8%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T14:45:00.000Z",
-   "country": "USD",
-   "title": "Chicago PMI",
-   "impact": "Medium",
-   "forecast": "55.9",
-   "previous": "57.4",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Ethanol Production",
    "impact": "Medium",
    "forecast": "",
    "previous": "1190",
-   "actual": "1190",
+   "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Ethanol Stocks",
    "impact": "Medium",
    "forecast": "",
    "previous": "24580",
-   "actual": "24580",
+   "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Cushing Crude Oil Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "1.218",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Crude Oil Imports Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "1.276",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Refinery Crude Runs Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.313",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Distillate Fuel Production Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.027",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Gasoline Production Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.039",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Crude Oil Stocks Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "0.828",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Distillate Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "1.661",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Gasoline Stocks Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "0.877",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Heating Oil Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.438",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*",
    "impact": "Low",
    "forecast": "",
-   "previous": "1190",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Product Imports Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "0.04",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Refinery Utilization Change",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T15:30:00.000Z",
+   "country": "USD",
+   "title": "EIA Crude Oil Exports Change",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T17:00:00.000Z",
+   "country": "CAD",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "9.09",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T17:00:00.000Z",
+   "country": "USD",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "7.68",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:30:00.000Z",
+   "country": "JPY",
+   "title": "Average Cash Earnings YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:30:00.000Z",
+   "country": "JPY",
+   "title": "Overtime Pay YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "4.1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Foreign Bond Investment",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Bond Investment by Foreigners",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Foreign Stock Investment",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-06T23:50:00.000Z",
+   "country": "JPY",
+   "title": "Stock Investment by Foreigners",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Exports YoY",
+   "impact": "High",
+   "forecast": "",
+   "previous": "30.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Imports YoY",
+   "impact": "High",
+   "forecast": "",
+   "previous": "41.8%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Balance of Trade",
+   "impact": "High",
+   "forecast": "",
+   "previous": "117.54 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Exports YoY (CNY)",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "23.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Imports YoY (CNY)",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "34.3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Balance of Trade Yuan",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "791 CNY",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T08:00:00.000Z",
+   "country": "CNY",
+   "title": "Foreign Exchange Reserves",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.384 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T09:00:00.000Z",
+   "country": "GBP",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "8.99",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Business Confidence Index",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.01",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Industrial Sentiment",
+   "impact": "Low",
+   "forecast": "-5.2",
+   "previous": "-5.1",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Consumer Inflation Expectations",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "30",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Consumer Confidence Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-16.9",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Economic Sentiment",
+   "impact": "Medium",
+   "forecast": "96",
+   "previous": "95.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Selling Price Expectations",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "25",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Services Sentiment",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "4.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "PPI MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "PPI YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "13.1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Unemployment Rate",
+   "impact": "Medium",
+   "forecast": "6.6%",
+   "previous": "6.6%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T10:30:00.000Z",
+   "country": "USD",
+   "title": "Challenger Job Cuts",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "75.321",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Jobless Claims 4-week Average",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Initial Jobless Claims",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Continuing Jobless Claims",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Goods Trade Balance",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-149.68 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Balance of Trade",
+   "impact": "Medium",
+   "forecast": "-118.4 $",
+   "previous": "-120.3 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Beef Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Beef Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Meal Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Corn Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Oil Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Oil Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Pork Net Export Sales",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Pork Gross Export Sales",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Soybean Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Upland Cotton Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Upland Cotton Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales Next Year",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Gross Export Sales",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "USDA Wheat Net Export Sales Total",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Exports",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "77.39 C$",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Imports",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "72.85 C$",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Balance of Trade",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "4.55 C$",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T13:30:00.000Z",
+   "country": "USD",
+   "title": "Exports",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "331.355 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "Durable Goods Orders ex Defense MoM Final",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "Durable Goods Orders Ex Transp MoM Final",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "Durable Goods Orders",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "Factory Orders MoM",
+   "impact": "Medium",
+   "forecast": "-0.5%",
+   "previous": "1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "Factory Orders ex Transportation",
    "impact": "Low",
    "forecast": "",
    "previous": "1.3%",
@@ -1324,357 +2088,97 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-30T15:30:00.000Z",
+   "date": "2027-01-07T15:00:00.000Z",
    "country": "USD",
-   "title": "EIA Crude Oil Exports Change",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "-0.323",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T19:00:00.000Z",
-   "country": "USD",
-   "title": "Baker Hughes Gas Rig Count",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "127",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-30T19:00:00.000Z",
-   "country": "USD",
-   "title": "Baker Hughes Oil Rig Count",
+   "title": "Orders For Non-defense Capital Goods Excluding Aircraft",
    "impact": "Low",
    "forecast": "",
-   "previous": "477",
+   "previous": "1.1%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T01:30:00.000Z",
-   "country": "CNY",
-   "title": "NBS Non Manufacturing PMI",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "49.7",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T01:30:00.000Z",
-   "country": "CNY",
-   "title": "NBS General PMI",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "50",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T01:30:00.000Z",
-   "country": "CNY",
-   "title": "NBS Manufacturing PMI",
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "CAD",
+   "title": "Ivey PMI",
    "impact": "High",
-   "forecast": "49.5",
-   "previous": "49.4",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T08:00:00.000Z",
-   "country": "CHF",
-   "title": "Official Reserve Assets",
-   "impact": "Medium",
    "forecast": "",
-   "previous": "878.8 CHF",
+   "previous": "52",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T13:30:00.000Z",
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "CAD",
+   "title": "Ivey PMI s.a",
+   "impact": "High",
+   "forecast": "",
+   "previous": "55.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
    "country": "USD",
-   "title": "USDA Beef Net Export Sales",
+   "title": "ISM Services New Orders",
    "impact": "Low",
    "forecast": "",
-   "previous": "9.6",
+   "previous": "61.9",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T13:30:00.000Z",
+   "date": "2027-01-07T15:00:00.000Z",
    "country": "USD",
-   "title": "USDA Beef Gross Export Sales",
+   "title": "ISM Services Employment",
    "impact": "Low",
    "forecast": "",
-   "previous": "14.2",
+   "previous": "48.9",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T13:30:00.000Z",
+   "date": "2027-01-07T15:00:00.000Z",
    "country": "USD",
-   "title": "USDA Corn Net Export Sales Next Year",
+   "title": "ISM Services PMI",
+   "impact": "High",
+   "forecast": "55.3",
+   "previous": "55.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T15:00:00.000Z",
+   "country": "USD",
+   "title": "ISM Services Business Activity",
    "impact": "Low",
    "forecast": "",
-   "previous": "0",
+   "previous": "59.4",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T13:30:00.000Z",
+   "date": "2027-01-07T15:00:00.000Z",
    "country": "USD",
-   "title": "USDA Corn Net Export Sales Total",
+   "title": "ISM Services Prices",
    "impact": "Low",
    "forecast": "",
-   "previous": "2038.1",
+   "previous": "68.5",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "455.8",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Meal Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "455.8",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "2038.1",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Corn Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "2092.8",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Oil Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "2.2",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Oil Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "2.2",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Pork Net Export Sales",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "-28",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Pork Gross Export Sales",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "27.3",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "9",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "421.6",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "455.5",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Soybean Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "430.6",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Upland Cotton Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "55.7",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Upland Cotton Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "109.4",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales Next Year",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "34",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "458.8",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Gross Export Sales",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "461.4",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "USDA Wheat Net Export Sales Total",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "492.8",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "Jobless Claims 4-week Average",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "184.5",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "Initial Jobless Claims",
-   "impact": "Medium",
-   "forecast": "190",
-   "previous": "181",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T13:30:00.000Z",
-   "country": "USD",
-   "title": "Continuing Jobless Claims",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1652",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T15:30:00.000Z",
+   "date": "2027-01-07T15:30:00.000Z",
    "country": "USD",
    "title": "EIA Natural Gas Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "-101 cf",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T16:30:00.000Z",
+   "date": "2027-01-07T16:30:00.000Z",
    "country": "USD",
    "title": "4-Week Bill Auction Allotted at High",
    "impact": "Medium",
@@ -1684,7 +2188,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T16:30:00.000Z",
+   "date": "2027-01-07T16:30:00.000Z",
    "country": "USD",
    "title": "4-Week Bill Auction Bid-to-Cover",
    "impact": "Medium",
@@ -1694,7 +2198,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T16:30:00.000Z",
+   "date": "2027-01-07T16:30:00.000Z",
    "country": "USD",
    "title": "4-Week Bill Auction",
    "impact": "Low",
@@ -1704,7 +2208,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T16:30:00.000Z",
+   "date": "2027-01-07T16:30:00.000Z",
    "country": "USD",
    "title": "4-Week Bill Auction Total Accepted",
    "impact": "Medium",
@@ -1714,7 +2218,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T17:00:00.000Z",
+   "date": "2027-01-07T17:00:00.000Z",
    "country": "USD",
    "title": "30-Year Mortgage Rate",
    "impact": "Low",
@@ -1724,27 +2228,7 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2026-12-31T21:00:00.000Z",
-   "country": "NZD",
-   "title": "NZIER Capacity Utilization",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "91%",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T21:00:00.000Z",
-   "country": "NZD",
-   "title": "NZIER Business Confidence",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "43",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2026-12-31T21:30:00.000Z",
+   "date": "2027-01-07T21:30:00.000Z",
    "country": "USD",
    "title": "Fed Balance Sheet",
    "impact": "Low",
@@ -1754,42 +2238,432 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2027-01-01T07:30:00.000Z",
-   "country": "CHF",
-   "title": "Retail Sales YoY",
+   "date": "2027-01-07T23:30:00.000Z",
+   "country": "JPY",
+   "title": "Household Spending MoM",
    "impact": "Medium",
-   "forecast": "",
-   "previous": "3.8%",
+   "forecast": "-0.2%",
+   "previous": "1.9%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2027-01-01T09:30:00.000Z",
+   "date": "2027-01-07T23:30:00.000Z",
+   "country": "JPY",
+   "title": "Household Spending YoY",
+   "impact": "Medium",
+   "forecast": "-5.8%",
+   "previous": "-1.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T03:00:00.000Z",
+   "country": "NZD",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "9.43",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T03:00:00.000Z",
+   "country": "CNY",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "2.17",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T03:00:00.000Z",
+   "country": "JPY",
+   "title": "Overall Comprehensive Risk",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "9.16",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T05:00:00.000Z",
+   "country": "JPY",
+   "title": "Coincident Index Prel",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T05:00:00.000Z",
+   "country": "JPY",
+   "title": "Leading Economic Index Prel",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.4",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T07:00:00.000Z",
    "country": "GBP",
-   "title": "Mortgage Rate",
+   "title": "House Price Index MoM",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "0.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T07:00:00.000Z",
+   "country": "GBP",
+   "title": "Lloyds House Price Index YoY",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Retail Sales MoM",
+   "impact": "Medium",
+   "forecast": "0.2%",
+   "previous": "0.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T10:00:00.000Z",
+   "country": "EUR",
+   "title": "Retail Sales YoY",
    "impact": "Low",
    "forecast": "",
-   "previous": "6.73%",
+   "previous": "0.1%",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2027-01-01T15:00:00.000Z",
-   "country": "USD",
-   "title": "Truck Sales",
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Employment Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "13.28",
+   "previous": "23.9",
    "actual": null,
    "quelle": "tradingview"
   },
   {
-   "date": "2027-01-01T15:00:00.000Z",
-   "country": "USD",
-   "title": "Car Sales",
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Full Time Employment Chg",
    "impact": "Medium",
    "forecast": "",
-   "previous": "2.43",
+   "previous": "47.2",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Part Time Employment Chg",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-23.2",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Participation Rate",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "64.7%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Unemployment Rate",
+   "impact": "High",
+   "forecast": "",
+   "previous": "6.4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "CAD",
+   "title": "Average Hourly Wages YoY",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "2.3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Average Hourly Earnings MoM",
+   "impact": "Medium",
+   "forecast": "0.3%",
+   "previous": "0.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Average Hourly Earnings YoY",
+   "impact": "Medium",
+   "forecast": "3.1%",
+   "previous": "3%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Government Payrolls",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-12",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Participation Rate",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "61.8%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Manufacturing Payrolls",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "13",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Non Farm Payrolls",
+   "impact": "High",
+   "forecast": "70",
+   "previous": "-6",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Nonfarm Payrolls Private",
+   "impact": "Low",
+   "forecast": "57",
+   "previous": "6",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "U6 Unemployment Rate",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "7.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Unemployment Rate",
+   "impact": "High",
+   "forecast": "4.1%",
+   "previous": "4%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "Average Weekly Hours",
+   "impact": "Low",
+   "forecast": "34.4",
+   "previous": "34.4",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "United States-Payroll Benchmark-Payrolls B'mark NSA Rev*",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-862",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T13:30:00.000Z",
+   "country": "USD",
+   "title": "United States-Payroll Benchmark SA-Payrolls Benchmark SA*",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-898",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Michigan Inflation Expectations Prel",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.5%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Michigan 5 Year Inflation Expectations Prel",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "3.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Michigan Current Conditions Prel",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "50.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Michigan Consumer Expectations Prel",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "58.8",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Michigan Consumer Sentiment Prel",
+   "impact": "High",
+   "forecast": "55.8",
+   "previous": "55.7",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Wholesale Sales MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1.1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T15:00:00.000Z",
+   "country": "USD",
+   "title": "Wholesale Inventories MoM",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "1%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T16:00:00.000Z",
+   "country": "USD",
+   "title": "United States-NY Fed Consumer Expectation-NY Fed Inflation Expectation 1yr *",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.49%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T19:00:00.000Z",
+   "country": "USD",
+   "title": "Baker Hughes Gas Rig Count",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T19:00:00.000Z",
+   "country": "USD",
+   "title": "Baker Hughes Oil Rig Count",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-08T20:00:00.000Z",
+   "country": "USD",
+   "title": "Consumer Credit Change",
+   "impact": "Low",
+   "forecast": "9 $",
+   "previous": "6.15 $",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-09T01:30:00.000Z",
+   "country": "CNY",
+   "title": "Inflation Rate YoY",
+   "impact": "High",
+   "forecast": "",
+   "previous": "0.6%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-09T01:30:00.000Z",
+   "country": "CNY",
+   "title": "Inflation Rate MoM",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "-0.2%",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-09T01:30:00.000Z",
+   "country": "CNY",
+   "title": "PPI YoY",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "5.3%",
    "actual": null,
    "quelle": "tradingview"
   }
@@ -2450,18 +3324,17 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-25T19:09:26.158Z",
+  "stand": "2026-12-27T11:32:23.808Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.06,
-    "tagProzent": 0,
-    "wocheProzent": -0.21,
+    "wert": 106.12,
+    "tagProzent": 0.06,
+    "wocheProzent": -0.16,
     "renditeDelta": false,
     "verlauf": [
-     103.67,
      104.01,
      104.39,
      104.72,
@@ -2482,7 +3355,7 @@ window.MAKRO_DATA = {
      106.11,
      106.37,
      106.06,
-     106.06
+     106.12
     ]
    },
    "VIX": {
@@ -2522,12 +3395,11 @@ window.MAKRO_DATA = {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 80.93,
+    "wert": 80.63,
     "tagProzent": 0,
-    "wocheProzent": -0.39,
+    "wocheProzent": -0.76,
     "renditeDelta": false,
     "verlauf": [
-     83.68,
      83.08,
      82.4,
      86.41,
@@ -2547,20 +3419,19 @@ window.MAKRO_DATA = {
      81.94,
      84.34,
      81.29,
-     80.93,
-     80.93
+     80.63,
+     80.63
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 88.22,
-    "tagProzent": -2.84,
-    "wocheProzent": -2,
+    "wert": 87.94,
+    "tagProzent": 0,
+    "wocheProzent": -2.31,
     "renditeDelta": false,
     "verlauf": [
-     94.61,
      95.44,
      95.66,
      94.79,
@@ -2580,20 +3451,19 @@ window.MAKRO_DATA = {
      90.61,
      93.9,
      90.65,
-     90.8,
-     88.22
+     87.94,
+     87.94
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3646.7,
+    "wert": 3651.5,
     "tagProzent": 0,
-    "wocheProzent": -0.85,
+    "wocheProzent": -0.72,
     "renditeDelta": false,
     "verlauf": [
-     3535.8,
      3639.6,
      3665.8,
      3627.7,
@@ -2613,8 +3483,8 @@ window.MAKRO_DATA = {
      3635.9,
      3607.3,
      3618.6,
-     3646.7,
-     3646.7
+     3651.5,
+     3651.5
     ]
    },
    "US02Y": {
@@ -2700,13 +3570,11 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 49406.31,
+    "wert": 49767.98,
     "tagProzent": 0,
-    "wocheProzent": 9.83,
+    "wocheProzent": 5.89,
     "renditeDelta": false,
     "verlauf": [
-     43018.34,
-     46408.95,
      47403.43,
      47297.52,
      50420.13,
@@ -2725,8 +3593,10 @@ window.MAKRO_DATA = {
      47983.52,
      46998.79,
      49187.5,
-     49406.31,
-     49406.31
+     49856.13,
+     49297.64,
+     49767.98,
+     49767.98
     ]
    },
    "FEDFUT": {
@@ -2734,11 +3604,10 @@ window.MAKRO_DATA = {
     "einheit": "%",
     "typ": "rendite",
     "wert": 4.17,
-    "tagProzent": 0.1,
+    "tagProzent": 0,
     "wocheProzent": 0.1,
     "renditeDelta": true,
     "verlauf": [
-     3.88,
      3.88,
      3.88,
      4.08,
@@ -2758,7 +3627,7 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
-     4.07,
+     4.17,
      4.17
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
@@ -2855,39 +3724,39 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2026-12-25",
+   "stand": "2026-12-27",
    "werte": {
     "USD": {
      "wert": 4.855,
-     "wocheDelta": 0.134
+     "wocheDelta": 0.051
     },
     "EUR": {
      "wert": 3.086,
-     "wocheDelta": 0.08
+     "wocheDelta": 0.007
     },
     "GBP": {
      "wert": 4.656,
-     "wocheDelta": -0.043
+     "wocheDelta": -0.04
     },
     "JPY": {
      "wert": 1.893,
-     "wocheDelta": 0.088
+     "wocheDelta": -0.007
     },
     "AUD": {
      "wert": 4.593,
-     "wocheDelta": 0.111
+     "wocheDelta": 0.113
     },
     "CAD": {
      "wert": 3.241,
-     "wocheDelta": 0.098
+     "wocheDelta": 0.018
     },
     "CHF": {
      "wert": 0.263,
-     "wocheDelta": 0.075
+     "wocheDelta": 0.027
     },
     "NZD": {
      "wert": 3.925,
-     "wocheDelta": 0.065
+     "wocheDelta": 0.067
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -2915,9 +3784,9 @@ window.MAKRO_DATA = {
    "paar": "GBP/USD",
    "baseScore": -5,
    "tiltCot": -2,
-   "tiltZins": -7,
-   "tiltGesamt": -9,
-   "score": -14,
+   "tiltZins": -4,
+   "tiltGesamt": -6,
+   "score": -11,
    "cotExtrem": null,
    "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
    "istCross": false
@@ -2937,9 +3806,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": 0,
-   "tiltGesamt": -5,
-   "score": -8,
+   "tiltZins": 2,
+   "tiltGesamt": -3,
+   "score": -6,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
    "istCross": false
@@ -2959,9 +3828,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 4,
    "tiltCot": 4,
-   "tiltZins": 2,
-   "tiltGesamt": 6,
-   "score": 10,
+   "tiltZins": 0,
+   "tiltGesamt": 4,
+   "score": 8,
    "cotExtrem": null,
    "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss.",
    "istCross": false
@@ -2970,9 +3839,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -3,
-   "tiltGesamt": -8,
-   "score": -11,
+   "tiltZins": 0,
+   "tiltGesamt": -5,
+   "score": -8,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
@@ -2981,9 +3850,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/GBP",
    "baseScore": 3,
    "tiltCot": 0,
-   "tiltZins": 5,
-   "tiltGesamt": 5,
-   "score": 8,
+   "tiltZins": 2,
+   "tiltGesamt": 2,
+   "score": 5,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -3023,7 +3892,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-26T06:08:08.023Z",
+  "stand": "2026-12-27T11:32:24.729Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -3139,7 +4008,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-25T19:09:26.603Z",
+  "stand": "2026-12-27T11:32:25.442Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -3387,7 +4256,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-25T19:09:26.469Z",
+  "stand": "2026-12-27T11:32:24.276Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
@@ -3563,10 +4432,10 @@ window.MAKRO_DATA = {
   }
  },
  "prognoseQuote": {
-  "wochenAusgewertet": 25,
-  "treffer": 108,
-  "gesamt": 221,
-  "quote": 49,
+  "wochenAusgewertet": 26,
+  "treffer": 110,
+  "gesamt": 231,
+  "quote": 48,
   "wochenErfasst": 27,
   "proPaar": {
    "USD/JPY": {
@@ -3615,15 +4484,9 @@ window.MAKRO_DATA = {
     "pWert": 0.307
    },
    "EUR/USD": {
-    "treffer": 10,
-    "gesamt": 25,
+    "treffer": 11,
+    "gesamt": 26,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": 5,
-      "move": -1.26
-     },
      {
       "woche": "2026-11-16",
       "treffer": true,
@@ -3653,22 +4516,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -5,
       "move": -0.46
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": true,
+      "score": -4,
+      "move": -0.11
      }
     ],
-    "quote": 40,
+    "quote": 42,
     "konfidenz": "mittel",
-    "pWert": 0.424
+    "pWert": 0.557
    },
    "GBP/USD": {
-    "treffer": 16,
-    "gesamt": 24,
+    "treffer": 17,
+    "gesamt": 25,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": true,
-      "score": -2,
-      "move": -1.41
-     },
      {
       "woche": "2026-11-16",
       "treffer": true,
@@ -3698,22 +4561,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -5,
       "move": -0.6
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": true,
+      "score": -14,
+      "move": -0.08
      }
     ],
-    "quote": 67,
+    "quote": 68,
     "konfidenz": "mittel",
-    "pWert": 0.152
+    "pWert": 0.108
    },
    "AUD/USD": {
     "treffer": 13,
-    "gesamt": 24,
+    "gesamt": 25,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": 2,
-      "move": -1.57
-     },
      {
       "woche": "2026-11-16",
       "treffer": true,
@@ -3743,22 +4606,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -4,
       "move": -0.25
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": -11,
+      "move": 0.53
      }
     ],
-    "quote": 54,
+    "quote": 52,
     "konfidenz": "mittel",
-    "pWert": 0.839
+    "pWert": 1
    },
    "NZD/USD": {
     "treffer": 15,
-    "gesamt": 23,
+    "gesamt": 24,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": true,
-      "score": -1,
-      "move": -1.44
-     },
      {
       "woche": "2026-11-16",
       "treffer": true,
@@ -3788,22 +4651,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -4,
       "move": -0.2
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": -6,
+      "move": 0.38
      }
     ],
-    "quote": 65,
+    "quote": 63,
     "konfidenz": "mittel",
-    "pWert": 0.21
+    "pWert": 0.307
    },
    "USD/CAD": {
     "treffer": 11,
-    "gesamt": 25,
+    "gesamt": 26,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": true,
-      "score": 5,
-      "move": 1.1
-     },
      {
       "woche": "2026-11-16",
       "treffer": true,
@@ -3833,22 +4696,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": 11,
       "move": 0.12
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": 13,
+      "move": -0.34
      }
     ],
-    "quote": 44,
+    "quote": 42,
     "konfidenz": "mittel",
-    "pWert": 0.69
+    "pWert": 0.557
    },
    "USD/CHF": {
     "treffer": 11,
-    "gesamt": 24,
+    "gesamt": 25,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": -9,
-      "move": 2.4
-     },
      {
       "woche": "2026-11-16",
       "treffer": false,
@@ -3878,22 +4741,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": 3,
       "move": 0.33
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": 11,
+      "move": -0.19
      }
     ],
-    "quote": 46,
+    "quote": 44,
     "konfidenz": "mittel",
-    "pWert": 0.839
+    "pWert": 0.69
    },
    "EUR/GBP": {
     "treffer": 5,
-    "gesamt": 13,
+    "gesamt": 14,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": true,
-      "score": 5,
-      "move": 0.15
-     },
      {
       "woche": "2026-11-16",
       "treffer": false,
@@ -3923,22 +4786,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": -2,
       "move": 0.13
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": 11,
+      "move": -0.03
      }
     ],
-    "quote": 38,
+    "quote": 36,
     "konfidenz": "mittel",
-    "pWert": 0.581
+    "pWert": 0.424
    },
    "EUR/JPY": {
     "treffer": 6,
-    "gesamt": 14,
+    "gesamt": 15,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": -1,
-      "move": 0.02
-     },
      {
       "woche": "2026-11-16",
       "treffer": false,
@@ -3968,22 +4831,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -10,
       "move": -0.69
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": -1,
+      "move": 0.09
      }
     ],
-    "quote": 43,
+    "quote": 40,
     "konfidenz": "mittel",
-    "pWert": 0.791
+    "pWert": 0.607
    },
    "AUD/NZD": {
     "treffer": 4,
-    "gesamt": 13,
+    "gesamt": 14,
     "letzte": [
-     {
-      "woche": "2026-11-02",
-      "treffer": false,
-      "score": 13,
-      "move": -0.49
-     },
      {
       "woche": "2026-11-09",
       "treffer": false,
@@ -4013,22 +4876,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -2,
       "move": -0.06
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": -4,
+      "move": 0.15
      }
     ],
-    "quote": 31,
+    "quote": 29,
     "konfidenz": "mittel",
-    "pWert": 0.267
+    "pWert": 0.18
    },
    "EUR/CHF": {
     "treffer": 8,
-    "gesamt": 12,
+    "gesamt": 13,
     "letzte": [
-     {
-      "woche": "2026-10-26",
-      "treffer": false,
-      "score": 1,
-      "move": -0.53
-     },
      {
       "woche": "2026-11-09",
       "treffer": false,
@@ -4058,20 +4921,26 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -2,
       "move": -0.14
+     },
+     {
+      "woche": "2026-12-21",
+      "treffer": false,
+      "score": 9,
+      "move": -0.3
      }
     ],
-    "quote": 67,
+    "quote": 62,
     "konfidenz": "mittel",
-    "pWert": 0.388
+    "pWert": 0.581
    }
   },
   "kalibrierung": {
    "schwach": {
     "min": 1,
     "max": 25,
-    "treffer": 105,
-    "gesamt": 214,
-    "quote": 49
+    "treffer": 107,
+    "gesamt": 224,
+    "quote": 48
    },
    "mittel": {
     "min": 26,
@@ -4090,36 +4959,30 @@ window.MAKRO_DATA = {
   },
   "wochenWette": {
    "treffer": 13,
-   "gesamt": 25,
-   "quote": 52,
-   "konzentration": 84,
-   "usdWertungen": 169,
+   "gesamt": 26,
+   "quote": 50,
+   "konzentration": 85,
+   "usdWertungen": 175,
    "zufallsband": [
     8,
-    17
+    18
    ],
    "vomZufallUnterscheidbar": false
   },
   "overlayVergleich": {
    "seit": "2026-07-22",
    "mitOverlay": {
-    "treffer": 86,
-    "gesamt": 164,
-    "quote": 52
+    "treffer": 88,
+    "gesamt": 174,
+    "quote": 51
    },
    "nurBase": {
-    "treffer": 85,
-    "gesamt": 164,
-    "quote": 52
+    "treffer": 89,
+    "gesamt": 174,
+    "quote": 51
    }
   },
   "letzte": [
-   {
-    "woche": "2026-11-09",
-    "quote": 36,
-    "treffer": 4,
-    "gesamt": 11
-   },
    {
     "woche": "2026-11-16",
     "quote": 50,
@@ -4149,6 +5012,12 @@ window.MAKRO_DATA = {
     "quote": 91,
     "treffer": 10,
     "gesamt": 11
+   },
+   {
+    "woche": "2026-12-21",
+    "quote": 20,
+    "treffer": 2,
+    "gesamt": 10
    }
   ]
  },
@@ -4754,5 +5623,5 @@ window.MAKRO_DATA = {
    "notiz": null
   }
  ],
- "anzahlGespeichert": 2931
+ "anzahlGespeichert": 2968
 };

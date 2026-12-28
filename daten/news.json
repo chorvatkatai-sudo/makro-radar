@@ -1,11 +1,35 @@
 {
-  "stand": "2026-12-28T13:50:23.947Z",
+  "stand": "2026-12-28T17:36:57.198Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
+      "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
+      "datum": "2026-12-28T15:37:16.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump: Strikes were a complete success on Cuba",
+      "link": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
+      "datum": "2026-12-28T15:05:48.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump says there \"could be more\" strikes against Cuba",
+      "link": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
+      "datum": "2026-12-28T14:35:41.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "US advanced good trade balance -162.7B vs -147.2B estimate",
+      "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+      "datum": "2026-12-28T13:32:10.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US attack on Cuba more of a headline risk than a macro risk, for now",
@@ -53,30 +77,6 @@
       "titel": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
       "link": "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/",
       "datum": "2026-12-23T23:56:21.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
-      "link": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-      "datum": "2026-12-23T22:08:27.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
-      "datum": "2026-12-23T21:45:21.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
-      "link": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
-      "datum": "2026-12-23T20:11:44.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
-      "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/",
-      "datum": "2026-12-23T18:13:09.000Z"
     },
     {
       "quelle": "Fed",

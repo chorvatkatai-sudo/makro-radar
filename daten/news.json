@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-27T11:32:24.276Z",
+  "stand": "2026-12-28T06:10:15.305Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+      "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+      "datum": "2026-12-27T23:54:32.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Trump says he will sign sweeping chip export controls. US stocks move lower",
@@ -71,12 +77,6 @@
       "titel": "US November core PCE price index 3.4% y/y vs 3.4% expected",
       "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
       "datum": "2026-12-23T13:32:52.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Canada October GDP +0.2% vs +0.2% expected",
-      "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
-      "datum": "2026-12-23T13:32:32.000Z"
     },
     {
       "quelle": "Fed",

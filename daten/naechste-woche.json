@@ -74,7 +74,7 @@
     "country": "CNY",
     "title": "RatingDog Manufacturing PMI",
     "impact": "High",
-    "forecast": "51.3",
+    "forecast": "51.1",
     "previous": "",
     "actual": null,
     "quelle": "tradingview"
@@ -704,7 +704,7 @@
     "country": "AUD",
     "title": "Inflation Rate MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "-0.4%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -724,7 +724,7 @@
     "country": "AUD",
     "title": "Inflation Rate YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "4.5%",
     "previous": "4.9%",
     "actual": null,
     "quelle": "tradingview"
@@ -734,7 +734,7 @@
     "country": "AUD",
     "title": "RBA Trimmed Mean CPI MoM",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "0.3%",
     "previous": "0.5%",
     "actual": null,
     "quelle": "tradingview"
@@ -744,7 +744,7 @@
     "country": "AUD",
     "title": "RBA Trimmed Mean CPI YoY",
     "impact": "Medium",
-    "forecast": "",
+    "forecast": "3.8%",
     "previous": "3.8%",
     "actual": null,
     "quelle": "tradingview"

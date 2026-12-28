@@ -29680,6 +29680,16 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2026-12-28T09:30:00-05:00|USD|President Trump Speaks": {
+      "datum": "2026-12-28T09:30:00-05:00",
+      "land": "USD",
+      "titel": "President Trump Speaks",
+      "impact": "Medium",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

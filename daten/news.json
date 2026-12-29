@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-29T01:39:35.930Z",
+  "stand": "2026-12-29T06:10:52.479Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+      "datum": "2026-12-29T04:33:10.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
@@ -71,12 +77,6 @@
       "titel": "Heads up: Which markets are closed over the Christmas holidays?",
       "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
       "datum": "2026-12-24T07:14:23.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-      "datum": "2026-12-24T03:50:07.000Z"
     },
     {
       "quelle": "Fed",

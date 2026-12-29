@@ -505,7 +505,7 @@
     "title": "API Cushing Number",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.411",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -515,7 +515,7 @@
     "title": "API Crude Oil Stock Change",
     "impact": "Medium",
     "forecast": "",
-    "previous": "",
+    "previous": "8.508",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -525,7 +525,7 @@
     "title": "API Distillate Stocks",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "1.127",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -535,7 +535,7 @@
     "title": "API Gasoline Stocks",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-2.066",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -545,7 +545,7 @@
     "title": "API Heating Oil",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.565",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -555,7 +555,7 @@
     "title": "API Crude Imports",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-0.32",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -565,7 +565,7 @@
     "title": "API Product Imports",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.041",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -575,7 +575,7 @@
     "title": "API Crude Runs",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "0.014",
     "actual": null,
     "quelle": "tradingview"
   },

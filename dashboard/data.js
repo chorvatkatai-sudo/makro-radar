@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-29T13:14:26.459Z",
+ "erstellt": "2026-12-29T22:05:58.551Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -178,7 +178,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.5M",
    "previous": "0.8M",
    "actual": null
   },
@@ -852,7 +852,7 @@ window.MAKRO_DATA = {
    "title": "API Cushing Number",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.411",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -862,7 +862,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Oil Stock Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "8.508",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -872,7 +872,7 @@ window.MAKRO_DATA = {
    "title": "API Distillate Stocks",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "1.127",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -882,7 +882,7 @@ window.MAKRO_DATA = {
    "title": "API Gasoline Stocks",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-2.066",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -892,7 +892,7 @@ window.MAKRO_DATA = {
    "title": "API Heating Oil",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.565",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -902,7 +902,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Imports",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.32",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -912,7 +912,7 @@ window.MAKRO_DATA = {
    "title": "API Product Imports",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.041",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -922,7 +922,7 @@ window.MAKRO_DATA = {
    "title": "API Crude Runs",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.014",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3443,15 +3443,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-29T13:14:25.596Z",
+  "stand": "2026-12-29T22:05:57.369Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.47,
+    "wert": 106.8,
     "tagProzent": 0,
-    "wocheProzent": 0.34,
+    "wocheProzent": 0.65,
     "renditeDelta": false,
     "verlauf": [
      104.39,
@@ -3474,17 +3474,17 @@ window.MAKRO_DATA = {
      106.37,
      106.06,
      106.4,
-     106.47,
-     106.47
+     106.8,
+     106.8
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 15.85,
+    "wert": 15.55,
     "tagProzent": 0,
-    "wocheProzent": -8.65,
+    "wocheProzent": -10.37,
     "renditeDelta": false,
     "verlauf": [
      21.96,
@@ -3507,17 +3507,17 @@ window.MAKRO_DATA = {
      15.68,
      14.82,
      15.43,
-     15.85,
-     15.85
+     15.55,
+     15.55
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 79.88,
+    "wert": 78.73,
     "tagProzent": 0,
-    "wocheProzent": -5.29,
+    "wocheProzent": -6.65,
     "renditeDelta": false,
     "verlauf": [
      82.4,
@@ -3540,17 +3540,17 @@ window.MAKRO_DATA = {
      81.29,
      80.93,
      79.89,
-     79.88,
-     79.88
+     78.73,
+     78.73
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 87.96,
+    "wert": 86.88,
     "tagProzent": 0,
-    "wocheProzent": -6.33,
+    "wocheProzent": -7.48,
     "renditeDelta": false,
     "verlauf": [
      95.66,
@@ -3573,17 +3573,17 @@ window.MAKRO_DATA = {
      90.65,
      90.8,
      90.15,
-     87.96,
-     87.96
+     86.88,
+     86.88
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3600.1,
+    "wert": 3556.9,
     "tagProzent": 0,
-    "wocheProzent": -0.2,
+    "wocheProzent": -1.4,
     "renditeDelta": false,
     "verlauf": [
      3665.8,
@@ -3606,8 +3606,8 @@ window.MAKRO_DATA = {
      3618.6,
      3646.7,
      3603.1,
-     3600.1,
-     3600.1
+     3556.9,
+     3556.9
     ]
    },
    "US02Y": {
@@ -3627,9 +3627,9 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.036,
+    "wert": 5.064,
     "tagProzent": 0,
-    "wocheProzent": 0.03,
+    "wocheProzent": 0.05,
     "renditeDelta": true,
     "verlauf": [
      4.923,
@@ -3652,16 +3652,17 @@ window.MAKRO_DATA = {
      5.028,
      5.028,
      5.036,
-     5.036
+     5.064,
+     5.064
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.438,
+    "wert": 5.46,
     "tagProzent": 0,
-    "wocheProzent": 0.04,
+    "wocheProzent": 0.05,
     "renditeDelta": true,
     "verlauf": [
      5.301,
@@ -3684,16 +3685,17 @@ window.MAKRO_DATA = {
      5.426,
      5.432,
      5.438,
-     5.438
+     5.46,
+     5.46
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48262.95,
+    "wert": 48026.96,
     "tagProzent": 0,
-    "wocheProzent": -3.2,
+    "wocheProzent": -3.67,
     "renditeDelta": false,
     "verlauf": [
      50420.13,
@@ -3716,8 +3718,8 @@ window.MAKRO_DATA = {
      49297.64,
      49236.99,
      48965.03,
-     48262.95,
-     48262.95
+     48026.96,
+     48026.96
     ]
    },
    "FEDFUT": {
@@ -3755,7 +3757,7 @@ window.MAKRO_DATA = {
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
   },
-  "kurve2s10s": 0.22,
+  "kurve2s10s": 0.24,
   "cot": {
    "stand": "2026-12-21",
    "waehrungen": {
@@ -3849,36 +3851,36 @@ window.MAKRO_DATA = {
    "stand": "2026-12-29",
    "werte": {
     "USD": {
-     "wert": 4.874,
-     "wocheDelta": 0.052
+     "wert": 4.868,
+     "wocheDelta": 0.046
     },
     "EUR": {
-     "wert": 3.094,
-     "wocheDelta": 0.045
+     "wert": 3.082,
+     "wocheDelta": 0.033
     },
     "GBP": {
-     "wert": 4.695,
-     "wocheDelta": 0.043
+     "wert": 4.684,
+     "wocheDelta": 0.032
     },
     "JPY": {
-     "wert": 1.933,
-     "wocheDelta": 0.072
+     "wert": 1.918,
+     "wocheDelta": 0.057
     },
     "AUD": {
-     "wert": 4.606,
-     "wocheDelta": 0.054
+     "wert": 4.61,
+     "wocheDelta": 0.058
     },
     "CAD": {
      "wert": 3.26,
      "wocheDelta": 0.001
     },
     "CHF": {
-     "wert": 0.29,
-     "wocheDelta": 0.063
+     "wert": 0.261,
+     "wocheDelta": 0.034
     },
     "NZD": {
-     "wert": 3.923,
-     "wocheDelta": 0.013
+     "wert": 3.94,
+     "wocheDelta": 0.03
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -3961,9 +3963,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -2,
-   "tiltGesamt": -7,
-   "score": -10,
+   "tiltZins": 0,
+   "tiltGesamt": -5,
+   "score": -8,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
@@ -3994,9 +3996,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/NZD",
    "baseScore": 0,
    "tiltCot": 0,
-   "tiltZins": 2,
-   "tiltGesamt": 2,
-   "score": 2,
+   "tiltZins": 0,
+   "tiltGesamt": 0,
+   "score": 0,
    "cotExtrem": null,
    "treiber": "",
    "istCross": true
@@ -4014,7 +4016,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-29T13:14:26.070Z",
+  "stand": "2026-12-29T22:05:57.731Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -4130,7 +4132,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-29T13:14:26.458Z",
+  "stand": "2026-12-29T22:05:58.550Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4378,13 +4380,37 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-29T13:14:26.056Z",
+  "stand": "2026-12-29T22:05:57.721Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
+    "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+    "datum": "2026-12-29T21:11:06.000Z"
+   },
+   {
+    "quelle": "Fed",
+    "titel": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "datum": "2026-12-29T19:00:00.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+    "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
+    "datum": "2026-12-29T14:27:30.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+    "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+    "datum": "2026-12-29T13:32:12.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
@@ -4440,24 +4466,6 @@ window.MAKRO_DATA = {
     "datum": "2026-12-27T23:54:32.000Z"
    },
    {
-    "quelle": "ForexLive",
-    "titel": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-    "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-    "datum": "2026-12-24T17:58:00.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
-    "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
-    "datum": "2026-12-24T15:35:28.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Heads up: Which markets are closed over the Christmas holidays?",
-    "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-    "datum": "2026-12-24T07:14:23.000Z"
-   },
-   {
     "quelle": "Fed",
     "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -4486,12 +4494,6 @@ window.MAKRO_DATA = {
     "titel": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
     "datum": "2026-12-11T16:00:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-    "datum": "2026-12-10T16:45:00.000Z"
    }
   ]
  },

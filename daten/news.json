@@ -1,11 +1,35 @@
 {
-  "stand": "2026-12-29T13:14:26.056Z",
+  "stand": "2026-12-29T22:05:57.721Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+      "datum": "2026-12-29T21:11:06.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "datum": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
+      "datum": "2026-12-29T14:27:30.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+      "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+      "datum": "2026-12-29T13:32:12.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
@@ -61,24 +85,6 @@
       "datum": "2026-12-27T23:54:32.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-      "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-      "datum": "2026-12-24T17:58:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
-      "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
-      "datum": "2026-12-24T15:35:28.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Heads up: Which markets are closed over the Christmas holidays?",
-      "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-      "datum": "2026-12-24T07:14:23.000Z"
-    },
-    {
       "quelle": "Fed",
       "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -107,12 +113,6 @@
       "titel": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "datum": "2026-12-11T16:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "datum": "2026-12-10T16:45:00.000Z"
     }
   ]
 }

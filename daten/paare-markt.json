@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29T13:14:26.059Z",
+  "stand": "2026-12-29T22:05:57.723Z",
   "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
@@ -73,9 +73,9 @@
       "paar": "NZD/USD",
       "baseScore": -3,
       "tiltCot": -5,
-      "tiltZins": -2,
-      "tiltGesamt": -7,
-      "score": -10,
+      "tiltZins": 0,
+      "tiltGesamt": -5,
+      "score": -8,
       "cotExtrem": null,
       "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
       "istCross": false
@@ -106,9 +106,9 @@
       "paar": "AUD/NZD",
       "baseScore": 0,
       "tiltCot": 0,
-      "tiltZins": 2,
-      "tiltGesamt": 2,
-      "score": 2,
+      "tiltZins": 0,
+      "tiltGesamt": 0,
+      "score": 0,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true

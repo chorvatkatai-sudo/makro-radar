@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-28T17:36:57.198Z",
+  "stand": "2026-12-29T01:39:35.930Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
+      "datum": "2026-12-28T21:29:19.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
@@ -71,12 +77,6 @@
       "titel": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
       "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
       "datum": "2026-12-24T03:50:07.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
-      "link": "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/",
-      "datum": "2026-12-23T23:56:21.000Z"
     },
     {
       "quelle": "Fed",

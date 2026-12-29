@@ -360,16 +360,6 @@
     "quelle": "tradingview"
   },
   {
-    "date": "2027-01-05T08:30:00.000Z",
-    "country": "EUR",
-    "title": "S&P Global Construction PMI",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": "",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
     "date": "2027-01-05T09:30:00.000Z",
     "country": "GBP",
     "title": "BoE Consumer Credit",
@@ -416,26 +406,6 @@
     "impact": "Medium",
     "forecast": "3.95 £",
     "previous": "3.987 £",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
-    "date": "2027-01-05T09:30:00.000Z",
-    "country": "GBP",
-    "title": "S&P Global All-Sector PMI",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": "",
-    "actual": null,
-    "quelle": "tradingview"
-  },
-  {
-    "date": "2027-01-05T09:30:00.000Z",
-    "country": "GBP",
-    "title": "S&P Global Construction PMI",
-    "impact": "Medium",
-    "forecast": "42",
-    "previous": "",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1250,12 +1220,42 @@
     "quelle": "tradingview"
   },
   {
+    "date": "2027-01-07T08:30:00.000Z",
+    "country": "EUR",
+    "title": "S&P Global Construction PMI",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
     "date": "2027-01-07T09:00:00.000Z",
     "country": "GBP",
     "title": "Overall Comprehensive Risk",
     "impact": "Medium",
     "forecast": "",
     "previous": "8.99",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2027-01-07T09:30:00.000Z",
+    "country": "GBP",
+    "title": "S&P Global All-Sector PMI",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "",
+    "actual": null,
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2027-01-07T09:30:00.000Z",
+    "country": "GBP",
+    "title": "S&P Global Construction PMI",
+    "impact": "Medium",
+    "forecast": "42",
+    "previous": "",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1895,7 +1895,7 @@
     "title": "Fed Balance Sheet",
     "impact": "Low",
     "forecast": "",
-    "previous": "6.74968 $",
+    "previous": "6.75806 $",
     "actual": null,
     "quelle": "tradingview"
   },

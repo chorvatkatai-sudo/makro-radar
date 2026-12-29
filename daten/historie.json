@@ -29436,7 +29436,7 @@
       "land": "GBP",
       "titel": "Nationwide HPI m/m",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-0.1%",
       "vorher": "-0.2%",
       "actual": null,
       "notiz": null
@@ -29486,7 +29486,7 @@
       "land": "USD",
       "titel": "Chicago PMI",
       "impact": "Low",
-      "prognose": "56.1",
+      "prognose": "56.2",
       "vorher": "57.4",
       "actual": null,
       "notiz": null
@@ -29526,7 +29526,7 @@
       "land": "CNY",
       "titel": "Manufacturing PMI",
       "impact": "Low",
-      "prognose": "49.3",
+      "prognose": "49.4",
       "vorher": "49.4",
       "actual": null,
       "notiz": null
@@ -29556,7 +29556,7 @@
       "land": "USD",
       "titel": "Unemployment Claims",
       "impact": "Low",
-      "prognose": "189K",
+      "prognose": "188K",
       "vorher": "181K",
       "actual": null,
       "notiz": null

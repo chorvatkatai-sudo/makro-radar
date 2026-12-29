@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-28T17:36:57.518Z",
+ "erstellt": "2026-12-29T01:39:36.381Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -124,7 +124,7 @@ window.MAKRO_DATA = {
    "country": "GBP",
    "date": "2026-12-30T02:00:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.1%",
    "previous": "-0.2%",
    "actual": null
   },
@@ -169,7 +169,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "date": "2026-12-30T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "56.1",
+   "forecast": "56.2",
    "previous": "57.4",
    "actual": null
   },
@@ -205,7 +205,7 @@ window.MAKRO_DATA = {
    "country": "CNY",
    "date": "2026-12-30T20:30:00-05:00",
    "impact": "Low",
-   "forecast": "49.3",
+   "forecast": "49.4",
    "previous": "49.4",
    "actual": null
   },
@@ -232,7 +232,7 @@ window.MAKRO_DATA = {
    "country": "USD",
    "date": "2026-12-31T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "189K",
+   "forecast": "188K",
    "previous": "181K",
    "actual": null
   },
@@ -707,16 +707,6 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
-   "date": "2027-01-05T08:30:00.000Z",
-   "country": "EUR",
-   "title": "S&P Global Construction PMI",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
    "date": "2027-01-05T09:30:00.000Z",
    "country": "GBP",
    "title": "BoE Consumer Credit",
@@ -763,26 +753,6 @@ window.MAKRO_DATA = {
    "impact": "Medium",
    "forecast": "3.95 £",
    "previous": "3.987 £",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2027-01-05T09:30:00.000Z",
-   "country": "GBP",
-   "title": "S&P Global All-Sector PMI",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2027-01-05T09:30:00.000Z",
-   "country": "GBP",
-   "title": "S&P Global Construction PMI",
-   "impact": "Medium",
-   "forecast": "42",
-   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1597,12 +1567,42 @@ window.MAKRO_DATA = {
    "quelle": "tradingview"
   },
   {
+   "date": "2027-01-07T08:30:00.000Z",
+   "country": "EUR",
+   "title": "S&P Global Construction PMI",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
    "date": "2027-01-07T09:00:00.000Z",
    "country": "GBP",
    "title": "Overall Comprehensive Risk",
    "impact": "Medium",
    "forecast": "",
    "previous": "8.99",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global All-Sector PMI",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "quelle": "tradingview"
+  },
+  {
+   "date": "2027-01-07T09:30:00.000Z",
+   "country": "GBP",
+   "title": "S&P Global Construction PMI",
+   "impact": "Medium",
+   "forecast": "42",
+   "previous": "",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2242,7 +2242,7 @@ window.MAKRO_DATA = {
    "title": "Fed Balance Sheet",
    "impact": "Low",
    "forecast": "",
-   "previous": "6.74968 $",
+   "previous": "6.75806 $",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3333,15 +3333,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-28T17:36:56.586Z",
+  "stand": "2026-12-29T01:39:35.509Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.46,
+    "wert": 106.36,
     "tagProzent": 0,
-    "wocheProzent": 0.28,
+    "wocheProzent": 0.19,
     "renditeDelta": false,
     "verlauf": [
      104.39,
@@ -3363,17 +3363,17 @@ window.MAKRO_DATA = {
      106.11,
      106.37,
      106.06,
-     106.46,
-     106.46
+     106.36,
+     106.36
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 15.94,
+    "wert": 15.43,
     "tagProzent": 0,
-    "wocheProzent": -6.24,
+    "wocheProzent": -9.24,
     "renditeDelta": false,
     "verlauf": [
      21.96,
@@ -3395,17 +3395,17 @@ window.MAKRO_DATA = {
      17.35,
      15.68,
      14.82,
-     15.94,
-     15.94
+     15.43,
+     15.43
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 79.55,
+    "wert": 80.76,
     "tagProzent": 0,
-    "wocheProzent": -2.92,
+    "wocheProzent": -1.44,
     "renditeDelta": false,
     "verlauf": [
      82.4,
@@ -3427,17 +3427,17 @@ window.MAKRO_DATA = {
      84.34,
      81.29,
      80.93,
-     79.55,
-     79.55
+     80.76,
+     80.76
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 87.58,
+    "wert": 88.9,
     "tagProzent": 0,
-    "wocheProzent": -3.34,
+    "wocheProzent": -1.89,
     "renditeDelta": false,
     "verlauf": [
      95.66,
@@ -3459,17 +3459,17 @@ window.MAKRO_DATA = {
      93.9,
      90.65,
      90.8,
-     87.58,
-     87.58
+     88.9,
+     88.9
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3604,
+    "wert": 3625,
     "tagProzent": 0,
-    "wocheProzent": -0.88,
+    "wocheProzent": -0.3,
     "renditeDelta": false,
     "verlauf": [
      3665.8,
@@ -3491,8 +3491,8 @@ window.MAKRO_DATA = {
      3607.3,
      3618.6,
      3646.7,
-     3604,
-     3604
+     3625,
+     3625
     ]
    },
    "US02Y": {
@@ -3544,7 +3544,7 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.442,
+    "wert": 5.438,
     "tagProzent": 0,
     "wocheProzent": 0.04,
     "renditeDelta": true,
@@ -3568,17 +3568,17 @@ window.MAKRO_DATA = {
      5.41,
      5.426,
      5.432,
-     5.442,
-     5.442
+     5.438,
+     5.438
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48527.33,
+    "wert": 48966.04,
     "tagProzent": 0,
-    "wocheProzent": -1.34,
+    "wocheProzent": -0.45,
     "renditeDelta": false,
     "verlauf": [
      47297.52,
@@ -3601,17 +3601,17 @@ window.MAKRO_DATA = {
      49856.13,
      49297.64,
      49236.99,
-     48527.33,
-     48527.33
+     48966.04,
+     48966.04
     ]
    },
    "FEDFUT": {
     "name": "Fed-Erwartung (FF-Futures)",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 4.36,
+    "wert": 4.35,
     "tagProzent": 0,
-    "wocheProzent": 0.29,
+    "wocheProzent": 0.28,
     "renditeDelta": true,
     "verlauf": [
      3.88,
@@ -3633,8 +3633,8 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
-     4.36,
-     4.36
+     4.35,
+     4.35
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
@@ -3730,27 +3730,27 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2026-12-28",
+   "stand": "2026-12-29",
    "werte": {
     "USD": {
-     "wert": 4.871,
-     "wocheDelta": 0.049
+     "wert": 4.868,
+     "wocheDelta": 0.046
     },
     "EUR": {
-     "wert": 3.075,
-     "wocheDelta": 0.026
+     "wert": 3.074,
+     "wocheDelta": 0.025
     },
     "GBP": {
      "wert": 4.656,
      "wocheDelta": 0.004
     },
     "JPY": {
-     "wert": 1.908,
-     "wocheDelta": 0.047
+     "wert": 1.899,
+     "wocheDelta": 0.038
     },
     "AUD": {
-     "wert": 4.568,
-     "wocheDelta": 0.016
+     "wert": 4.607,
+     "wocheDelta": 0.055
     },
     "CAD": {
      "wert": 3.241,
@@ -3761,8 +3761,8 @@ window.MAKRO_DATA = {
      "wocheDelta": 0.081
     },
     "NZD": {
-     "wert": 3.925,
-     "wocheDelta": 0.015
+     "wert": 3.913,
+     "wocheDelta": 0.003
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -3812,9 +3812,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -1,
-   "tiltGesamt": -6,
-   "score": -9,
+   "tiltZins": 0,
+   "tiltGesamt": -5,
+   "score": -8,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
    "istCross": false
@@ -3845,9 +3845,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -1,
-   "tiltGesamt": -6,
-   "score": -9,
+   "tiltZins": -2,
+   "tiltGesamt": -7,
+   "score": -10,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
@@ -3878,9 +3878,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/NZD",
    "baseScore": 0,
    "tiltCot": 0,
-   "tiltZins": 0,
-   "tiltGesamt": 0,
-   "score": 0,
+   "tiltZins": 2,
+   "tiltGesamt": 2,
+   "score": 2,
    "cotExtrem": null,
    "treiber": "",
    "istCross": true
@@ -3898,7 +3898,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-28T17:36:57.207Z",
+  "stand": "2026-12-29T01:39:35.944Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -4014,7 +4014,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-28T17:36:57.513Z",
+  "stand": "2026-12-29T01:39:36.380Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4262,13 +4262,19 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-28T17:36:57.198Z",
+  "stand": "2026-12-29T01:39:35.930Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
+    "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
+    "datum": "2026-12-28T21:29:19.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
@@ -4334,12 +4340,6 @@ window.MAKRO_DATA = {
     "titel": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
     "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
     "datum": "2026-12-24T03:50:07.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
-    "link": "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/",
-    "datum": "2026-12-23T23:56:21.000Z"
    },
    {
     "quelle": "Fed",

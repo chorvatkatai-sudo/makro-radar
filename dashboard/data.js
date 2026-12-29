@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-29T01:39:36.381Z",
+ "erstellt": "2026-12-29T06:10:03.075Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -2846,24 +2846,24 @@ window.MAKRO_DATA = {
    "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
   ],
   "tagesnews": {
-   "stand": "2026-12-28",
-   "wochentag": "Montag",
-   "tenor": "Zwischen den Jahren läuft der Handel wieder an, aber extrem dünn – kaum Termine; der Dollar hält sein Mehr-Monats-Hoch, echte Bewegung kommt erst mit den großen Zahlen im Januar.",
+   "stand": "2026-12-29",
+   "wochentag": "Dienstag",
+   "tenor": "Ruhiger Jahresausklang – heute leer, aber morgen Abend verrät das Protokoll der US-Notenbank, wie entschlossen sie im Januar weiter erhöhen will; der Dollar hält sein Mehr-Monats-Hoch.",
    "heute": [
-    "🗓️ Montag: Der Handel läuft nach den Weihnachtsfeiertagen wieder an – aber die Woche zwischen den Jahren ist extrem dünn. Heute kein wichtiger Wirtschaftstermin, viele Händler noch im Urlaub = wenig Bewegung zu erwarten.",
-    "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106), über die Woche kaum verändert. Das Pfund bleibt der Verlierer (schwächelt seit dem überraschenden Zins-Halt der Bank von England), der Yen weiter schwach (rund 161).",
-    "😌 Die Nerven bleiben entspannt: Das Angst-Barometer liegt sehr tief (rund 15) = ruhiger Jahresausklang, volle Risikofreude. Bitcoin hat sich über die Woche erholt (rund +6%)."
+    "🗓️ Dienstag zwischen den Jahren: praktisch kein wichtiger Termin, viele Händler noch im Urlaub = sehr dünner Handel. Kleine Kursbewegungen heute haben wenig Aussagekraft.",
+    "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106, über die Woche minimal fester). Auffällig: Über die Feiertage hat der Markt die Wette auf eine weitere US-Zinserhöhung Ende Januar sogar noch etwas nach oben geschraubt – der kurzfristige US-Zinsvorsprung bleibt das klare Standbein des Dollars (bei dünnem Handel aber mit Vorsicht zu lesen).",
+    "📅 Morgen (Mittwoch) wird es interessant: nachmittags der Chicagoer Einkaufsmanager-Index, abends das Protokoll der letzten US-Notenbank-Sitzung vom 9.12. – es zeigt, wie viele Mitglieder für 2027 noch weitere Erhöhungen wollen.",
+    "😌 Die Nerven bleiben entspannt: Angst-Barometer sehr tief (rund 15), Gold flach-weich (rund 3.625 Dollar) trotz starkem Dollar, Bitcoin über die Woche praktisch unverändert (rund 49.000 Dollar)."
    ],
    "gestern": [
-    "🎄 Am Wochenende (Samstag/Sonntag direkt nach Weihnachten) ruhte der Handel komplett – kein Termin, keine Bewegung an den Märkten.",
-    "🇺🇸 Die letzte echte Nachricht bleibt von Mittwoch vor Weihnachten: Der Lieblings-Inflationswert der US-Notenbank (Kern-PCE) kam im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – dem höchsten Stand seit Ende 2023. Der hartnäckige Kern klebt über dem Ziel.",
-    "📊 Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar (rund 85%) am Leben – der kurzfristige US-Zins-Vorsprung ist das echte Standbein des Dollars.",
-    "🗓️ Ebenfalls Mittwoch: Das endgültige US-Sommer-Wachstum blieb sehr stark (+4,3% aufs Jahr) – die US-Konjunktur läuft weiter rund."
+    "🎄 Montag und Wochenende: komplett ruhiger Handel, kein wichtiger Termin, kaum Bewegung an den Märkten – klassische Feiertags-Dünnwoche.",
+    "🇺🇸 Die letzte harte Zahl bleibt der Kern-PCE von vor Weihnachten (Lieblings-Inflationswert der US-Notenbank): im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – dem höchsten Stand seit Ende 2023. Der hartnäckige Kern klebt über dem Ziel und hält die Januar-Zinswette am Leben.",
+    "🇬🇧 Das Pfund bleibt der Schwächste im Feld (Nachwirkung des überraschenden Zins-Halts der Bank von England Mitte Dezember), der Yen weiter schwach (rund 161)."
    ],
    "ausblick": [
     "🗓️ Die Woche zwischen den Jahren bleibt extrem dünn – erst ab Januar kommen wieder die großen Zahlen (die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027).",
-    "🇺🇸 US-Termine nur leicht: Di 29.12. Hauspreise (Case-Shiller), Mi 30.12. Einkaufsmanager Chicago + das Protokoll der letzten Fed-Sitzung (vom 9.12., als die Notenbank erhöhte), Do 31.12. US-Erstanträge Arbeitslosenhilfe.",
-    "🇨🇳 Do 31.12. die offizielle chinesische Industrie-Stimmung (Konsens knapp an der Schrumpfungsgrenze) – der einzige wirklich wichtige Termin der Woche.",
+    "🇺🇸 Mi 30.12.: Einkaufsmanager Chicago (15:45 Wien) + abends das Protokoll der letzten Fed-Sitzung (20:00 Wien, von der Erhöhung am 9.12.) = der einzige US-Höhepunkt der Woche. Do 31.12.: US-Erstanträge Arbeitslosenhilfe.",
+    "🇨🇳 Do 31.12. früh (rund 02:30 Wien): die offizielle chinesische Industrie-Stimmung (Konsens knapp an der Schrumpfungsgrenze) – der einzige echte Hochkaräter der Woche.",
     "🎆 Fr 1.1. Neujahr: Börsen weltweit geschlossen. Bis dahin tragen vor allem die Zins-Wette und das Öl den Dollar."
    ]
   }
@@ -3898,7 +3898,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-29T01:39:35.944Z",
+  "stand": "2026-12-29T06:10:03.075Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,

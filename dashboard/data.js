@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-30T06:11:17.299Z",
+ "erstellt": "2026-12-30T19:59:51.507Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -1379,20 +1379,10 @@ window.MAKRO_DATA = {
   {
    "date": "2027-01-06T15:30:00.000Z",
    "country": "USD",
-   "title": "EIA Ethanol Production",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "1190",
-   "actual": null,
-   "quelle": "tradingview"
-  },
-  {
-   "date": "2027-01-06T15:30:00.000Z",
-   "country": "USD",
    "title": "EIA Ethanol Stocks",
    "impact": "Medium",
    "forecast": "",
-   "previous": "24580",
+   "previous": "25288",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1402,7 +1392,7 @@ window.MAKRO_DATA = {
    "title": "EIA Cushing Crude Oil Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.039",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1412,7 +1402,7 @@ window.MAKRO_DATA = {
    "title": "EIA Crude Oil Imports Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.335",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1422,7 +1412,7 @@ window.MAKRO_DATA = {
    "title": "EIA Refinery Crude Runs Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.225",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1432,7 +1422,7 @@ window.MAKRO_DATA = {
    "title": "EIA Distillate Fuel Production Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.028",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1442,7 +1432,7 @@ window.MAKRO_DATA = {
    "title": "EIA Gasoline Production Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.096",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1452,7 +1442,7 @@ window.MAKRO_DATA = {
    "title": "EIA Crude Oil Stocks Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "4.96",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1462,7 +1452,7 @@ window.MAKRO_DATA = {
    "title": "EIA Distillate Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "4.383",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1472,7 +1462,7 @@ window.MAKRO_DATA = {
    "title": "EIA Gasoline Stocks Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.463",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1482,7 +1472,7 @@ window.MAKRO_DATA = {
    "title": "EIA Heating Oil Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.785",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1492,7 +1482,7 @@ window.MAKRO_DATA = {
    "title": "United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.003",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1502,7 +1492,7 @@ window.MAKRO_DATA = {
    "title": "EIA Product Imports Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "0.045",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1512,7 +1502,7 @@ window.MAKRO_DATA = {
    "title": "EIA Refinery Utilization Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.9%",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -1522,7 +1512,7 @@ window.MAKRO_DATA = {
    "title": "EIA Crude Oil Exports Change",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "-0.085",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2732,7 +2722,7 @@ window.MAKRO_DATA = {
    "title": "Baker Hughes Gas Rig Count",
    "impact": "Medium",
    "forecast": "",
-   "previous": "",
+   "previous": "127",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2742,7 +2732,7 @@ window.MAKRO_DATA = {
    "title": "Baker Hughes Oil Rig Count",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "477",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3443,15 +3433,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-30T06:11:16.571Z",
+  "stand": "2026-12-30T19:59:50.567Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 106.77,
+    "wert": 106.96,
     "tagProzent": 0,
-    "wocheProzent": 0.38,
+    "wocheProzent": 0.56,
     "renditeDelta": false,
     "verlauf": [
      104.72,
@@ -3474,20 +3464,19 @@ window.MAKRO_DATA = {
      106.06,
      106.4,
      106.81,
-     106.77,
-     106.77
+     106.96,
+     106.96
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 15.55,
+    "wert": 17.26,
     "tagProzent": 0,
-    "wocheProzent": -10.37,
+    "wocheProzent": 10.08,
     "renditeDelta": false,
     "verlauf": [
-     21.96,
      19.26,
      18.38,
      18.46,
@@ -3508,16 +3497,17 @@ window.MAKRO_DATA = {
      14.82,
      15.43,
      15.55,
-     15.55
+     17.26,
+     17.26
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 78.21,
+    "wert": 76.63,
     "tagProzent": 0,
-    "wocheProzent": -3.79,
+    "wocheProzent": -5.73,
     "renditeDelta": false,
     "verlauf": [
      86.41,
@@ -3540,17 +3530,17 @@ window.MAKRO_DATA = {
      80.93,
      79.89,
      78.93,
-     78.21,
-     78.21
+     76.63,
+     76.63
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 86.38,
+    "wert": 84.61,
     "tagProzent": 0,
-    "wocheProzent": -4.71,
+    "wocheProzent": -6.66,
     "renditeDelta": false,
     "verlauf": [
      94.79,
@@ -3573,17 +3563,17 @@ window.MAKRO_DATA = {
      90.8,
      90.15,
      89.37,
-     86.38,
-     86.38
+     84.61,
+     84.61
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3574.7,
+    "wert": 3539.8,
     "tagProzent": 0,
-    "wocheProzent": -1.21,
+    "wocheProzent": -2.18,
     "renditeDelta": false,
     "verlauf": [
      3627.7,
@@ -3606,8 +3596,8 @@ window.MAKRO_DATA = {
      3646.7,
      3603.1,
      3564.2,
-     3574.7,
-     3574.7
+     3539.8,
+     3539.8
     ]
    },
    "US02Y": {
@@ -3627,12 +3617,11 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.064,
+    "wert": 5.06,
     "tagProzent": 0,
-    "wocheProzent": 0.05,
+    "wocheProzent": 0.03,
     "renditeDelta": true,
     "verlauf": [
-     4.923,
      5.054,
      5.076,
      5.076,
@@ -3653,19 +3642,19 @@ window.MAKRO_DATA = {
      5.028,
      5.036,
      5.064,
-     5.064
+     5.06,
+     5.06
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.46,
+    "wert": 5.475,
     "tagProzent": 0,
     "wocheProzent": 0.05,
     "renditeDelta": true,
     "verlauf": [
-     5.301,
      5.415,
      5.425,
      5.418,
@@ -3686,19 +3675,19 @@ window.MAKRO_DATA = {
      5.432,
      5.438,
      5.46,
-     5.46
+     5.475,
+     5.475
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 48708.83,
+    "wert": 48355.7,
     "tagProzent": 0,
-    "wocheProzent": -2.3,
+    "wocheProzent": -1.91,
     "renditeDelta": false,
     "verlauf": [
-     50420.13,
      46876.63,
      46930.45,
      47602.06,
@@ -3718,8 +3707,9 @@ window.MAKRO_DATA = {
      49297.64,
      49236.99,
      48965.03,
-     48708.83,
-     48708.83
+     48033.08,
+     48355.7,
+     48355.7
     ]
    },
    "FEDFUT": {
@@ -3727,11 +3717,10 @@ window.MAKRO_DATA = {
     "einheit": "%",
     "typ": "rendite",
     "wert": 4.35,
-    "tagProzent": 0.28,
+    "tagProzent": 0,
     "wocheProzent": 0.28,
     "renditeDelta": true,
     "verlauf": [
-     3.88,
      4.08,
      4.07,
      4.07,
@@ -3752,6 +3741,7 @@ window.MAKRO_DATA = {
      4.07,
      4.07,
      4.07,
+     4.35,
      4.35
     ],
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
@@ -3851,36 +3841,36 @@ window.MAKRO_DATA = {
    "stand": "2026-12-30",
    "werte": {
     "USD": {
-     "wert": 4.868,
-     "wocheDelta": 0.046
+     "wert": 4.839,
+     "wocheDelta": 0.017
     },
     "EUR": {
-     "wert": 3.082,
-     "wocheDelta": 0.033
+     "wert": 3.063,
+     "wocheDelta": 0.014
     },
     "GBP": {
-     "wert": 4.684,
-     "wocheDelta": 0.032
+     "wert": 4.656,
+     "wocheDelta": 0.004
     },
     "JPY": {
-     "wert": 1.928,
-     "wocheDelta": 0.067
+     "wert": 1.92,
+     "wocheDelta": 0.059
     },
     "AUD": {
-     "wert": 4.628,
-     "wocheDelta": 0.076
+     "wert": 4.613,
+     "wocheDelta": 0.061
     },
     "CAD": {
-     "wert": 3.26,
-     "wocheDelta": 0.001
+     "wert": 3.237,
+     "wocheDelta": -0.022
     },
     "CHF": {
-     "wert": 0.261,
-     "wocheDelta": 0.034
+     "wert": 0.282,
+     "wocheDelta": 0.055
     },
     "NZD": {
-     "wert": 3.93,
-     "wocheDelta": 0.02
+     "wert": 3.923,
+     "wocheDelta": 0.013
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -3919,9 +3909,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": -1,
-   "tiltZins": 0,
-   "tiltGesamt": -1,
-   "score": 2,
+   "tiltZins": -2,
+   "tiltGesamt": -3,
+   "score": 0,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
    "istCross": false
@@ -3930,9 +3920,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": 1,
-   "tiltGesamt": -4,
-   "score": -7,
+   "tiltZins": 2,
+   "tiltGesamt": -3,
+   "score": -6,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
    "istCross": false
@@ -3952,9 +3942,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 5,
    "tiltCot": 4,
-   "tiltZins": 0,
-   "tiltGesamt": 4,
-   "score": 9,
+   "tiltZins": -2,
+   "tiltGesamt": 2,
+   "score": 7,
    "cotExtrem": null,
    "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb.",
    "istCross": false
@@ -3985,9 +3975,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/JPY",
    "baseScore": 1,
    "tiltCot": -3,
-   "tiltZins": -1,
-   "tiltGesamt": -4,
-   "score": -3,
+   "tiltZins": -2,
+   "tiltGesamt": -5,
+   "score": -4,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -4007,16 +3997,16 @@ window.MAKRO_DATA = {
    "paar": "EUR/CHF",
    "baseScore": 2,
    "tiltCot": 2,
-   "tiltZins": 0,
-   "tiltGesamt": 2,
-   "score": 4,
+   "tiltZins": -2,
+   "tiltGesamt": 0,
+   "score": 2,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-30T06:11:17.016Z",
+  "stand": "2026-12-30T19:59:51.004Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -4132,7 +4122,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-30T06:11:17.298Z",
+  "stand": "2026-12-30T19:59:51.506Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4380,13 +4370,49 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-30T06:11:17.003Z",
+  "stand": "2026-12-30T19:59:50.990Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "European stocks rise as US stocks slide",
+    "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
+    "datum": "2026-12-30T17:11:24.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
+    "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
+    "datum": "2026-12-30T15:37:40.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+    "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+    "datum": "2026-12-30T13:22:31.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+    "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
+    "datum": "2026-12-30T11:06:47.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Spain inflation eases more than expected in December but core pressures persist",
+    "link": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+    "datum": "2026-12-30T08:00:52.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
+    "link": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+    "datum": "2026-12-30T07:00:58.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
@@ -4398,12 +4424,6 @@ window.MAKRO_DATA = {
     "titel": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
     "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
     "datum": "2026-12-29T21:11:06.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-    "datum": "2026-12-29T19:00:00.000Z"
    },
    {
     "quelle": "ForexLive",
@@ -4428,72 +4448,6 @@ window.MAKRO_DATA = {
     "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
     "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
     "datum": "2026-12-28T21:29:19.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
-    "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
-    "datum": "2026-12-28T15:37:16.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Trump: Strikes were a complete success on Cuba",
-    "link": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
-    "datum": "2026-12-28T15:05:48.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Trump says there \"could be more\" strikes against Cuba",
-    "link": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
-    "datum": "2026-12-28T14:35:41.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US advanced good trade balance -162.7B vs -147.2B estimate",
-    "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
-    "datum": "2026-12-28T13:32:10.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "US attack on Cuba more of a headline risk than a macro risk, for now",
-    "link": "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/",
-    "datum": "2026-12-28T07:50:42.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
-    "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
-    "datum": "2026-12-28T07:34:34.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "datum": "2026-12-21T21:00:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "datum": "2026-12-17T20:30:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "datum": "2026-12-17T16:00:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-    "datum": "2026-12-17T16:00:00.000Z"
-   },
-   {
-    "quelle": "Fed",
-    "titel": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-    "datum": "2026-12-11T16:00:00.000Z"
    }
   ]
  },

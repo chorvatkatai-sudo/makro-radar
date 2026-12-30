@@ -1,11 +1,47 @@
 {
-  "stand": "2026-12-30T06:11:17.003Z",
+  "stand": "2026-12-30T19:59:50.990Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "European stocks rise as US stocks slide",
+      "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
+      "datum": "2026-12-30T17:11:24.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
+      "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
+      "datum": "2026-12-30T15:37:40.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+      "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+      "datum": "2026-12-30T13:22:31.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
+      "datum": "2026-12-30T11:06:47.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Spain inflation eases more than expected in December but core pressures persist",
+      "link": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+      "datum": "2026-12-30T08:00:52.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
+      "link": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+      "datum": "2026-12-30T07:00:58.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
@@ -17,12 +53,6 @@
       "titel": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
       "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
       "datum": "2026-12-29T21:11:06.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-      "datum": "2026-12-29T19:00:00.000Z"
     },
     {
       "quelle": "ForexLive",
@@ -47,72 +77,6 @@
       "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
       "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
       "datum": "2026-12-28T21:29:19.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
-      "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
-      "datum": "2026-12-28T15:37:16.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump: Strikes were a complete success on Cuba",
-      "link": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/",
-      "datum": "2026-12-28T15:05:48.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump says there \"could be more\" strikes against Cuba",
-      "link": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
-      "datum": "2026-12-28T14:35:41.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US advanced good trade balance -162.7B vs -147.2B estimate",
-      "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
-      "datum": "2026-12-28T13:32:10.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "US attack on Cuba more of a headline risk than a macro risk, for now",
-      "link": "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/",
-      "datum": "2026-12-28T07:50:42.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
-      "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
-      "datum": "2026-12-28T07:34:34.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "datum": "2026-12-21T21:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "datum": "2026-12-17T20:30:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "datum": "2026-12-17T16:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "datum": "2026-12-17T16:00:00.000Z"
-    },
-    {
-      "quelle": "Fed",
-      "titel": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "datum": "2026-12-11T16:00:00.000Z"
     }
   ]
 }

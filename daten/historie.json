@@ -29496,7 +29496,7 @@
       "land": "USD",
       "titel": "Crude Oil Inventories",
       "impact": "Low",
-      "prognose": "-0.5M",
+      "prognose": "0.5M",
       "vorher": "0.8M",
       "actual": null,
       "notiz": null
@@ -29566,7 +29566,7 @@
       "land": "USD",
       "titel": "Natural Gas Storage",
       "impact": "Low",
-      "prognose": "",
+      "prognose": "-92B",
       "vorher": "-101B",
       "actual": null,
       "notiz": null

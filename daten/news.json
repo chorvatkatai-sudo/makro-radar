@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-29T22:05:57.721Z",
+  "stand": "2026-12-30T06:11:17.003Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+      "datum": "2026-12-30T03:57:37.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
@@ -77,12 +83,6 @@
       "titel": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
       "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
       "datum": "2026-12-28T07:34:34.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-      "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-      "datum": "2026-12-27T23:54:32.000Z"
     },
     {
       "quelle": "Fed",

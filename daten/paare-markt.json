@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T06:10:07.365Z",
+  "stand": "2026-12-30T06:11:17.005Z",
   "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
@@ -40,9 +40,9 @@
       "paar": "AUD/USD",
       "baseScore": -3,
       "tiltCot": -5,
-      "tiltZins": 0,
-      "tiltGesamt": -5,
-      "score": -8,
+      "tiltZins": 1,
+      "tiltGesamt": -4,
+      "score": -7,
       "cotExtrem": null,
       "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
       "istCross": false
@@ -95,9 +95,9 @@
       "paar": "EUR/JPY",
       "baseScore": 1,
       "tiltCot": -3,
-      "tiltZins": 0,
-      "tiltGesamt": -3,
-      "score": -2,
+      "tiltZins": -1,
+      "tiltGesamt": -4,
+      "score": -3,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -106,9 +106,9 @@
       "paar": "AUD/NZD",
       "baseScore": 0,
       "tiltCot": 0,
-      "tiltZins": 0,
-      "tiltGesamt": 0,
-      "score": 0,
+      "tiltZins": 2,
+      "tiltGesamt": 2,
+      "score": 2,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true

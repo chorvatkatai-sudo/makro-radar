@@ -14,8 +14,8 @@
   "waehrungen": {
     "USD": {
       "stimmung": "bullisch",
-      "score": 5,
-      "grund": "Hält das Mehr-Monats-Hoch mit echtem Zins-Bein (kurzer US-Zins stieg am stärksten, Januar-Erhöhung rund 85% eingepreist, Kern-Inflation klebt bei 3,4%). Gedeckelt durch dünnen Feiertags-Handel und extrem volle Long-Wetten = Korrekturrisiko; der Dollar stieg zuletzt nicht weiter."
+      "score": 7,
+      "grund": "Brach über die Feiertage auf ein neues Mehr-Monats-Hoch aus; die Markt-Wette auf eine Januar-Zinserhöhung stieg kräftig (echtes, steigendes Zins-Bein). Gedeckelt durch dünnen Feiertags-Handel + sehr volle Dollar-Wetten = Rückschlag-Gefahr."
     },
     "EUR": {
       "stimmung": "neutral",
@@ -38,9 +38,9 @@
       "grund": "Null-Zins der Schweizer Notenbank + volle Risikofreude (Angst-Barometer tief) nimmt dem Franken den Hafen-Zufluss; der Dollar gewann das Hafen-Rennen."
     },
     "CAD": {
-      "stimmung": "neutral",
-      "score": -2,
-      "grund": "Zwiespältig: Öl gab nach (Brent −2%) und die Bank von Kanada hat nach dem Inflations-Sturz Senkungs-Spielraum; große Spekulanten bauen den stärksten Loonie-Short auf. Dagegen stieg der kanadische Kurzzins ordentlich mit."
+      "stimmung": "bärisch",
+      "score": -4,
+      "grund": "Öl stürzte über die Woche rund 7% ab = Rückenwind weg; zugleich stieg der kanadische Kurzzins als einzige Währung praktisch nicht (schwächstes Zins-Momentum). Senkungs-Spielraum der Bank von Kanada. Dagegen: großer Short schon aufgebaut = Rückschlag-Reserve."
     },
     "AUD": {
       "stimmung": "neutral",
@@ -56,8 +56,8 @@
   "paare": [
     {
       "paar": "EUR/USD",
-      "score": -2,
-      "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker."
+      "score": -3,
+      "treiber": "Starker Dollar nach dem Feiertags-Ausbruch; der Euro-Zinsnachteil überwiegt den milden Rückenwind aus Zentralbank-Erhöhung und Risikofreude."
     },
     {
       "paar": "GBP/USD",
@@ -76,13 +76,13 @@
     },
     {
       "paar": "USD/CAD",
-      "score": 4,
-      "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve)."
+      "score": 6,
+      "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve)."
     },
     {
       "paar": "USD/CHF",
-      "score": 4,
-      "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss."
+      "score": 5,
+      "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb."
     },
     {
       "paar": "NZD/USD",
@@ -167,19 +167,19 @@
     "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
   ],
   "tagesnews": {
-    "stand": "2026-12-29",
-    "wochentag": "Dienstag",
-    "tenor": "Ruhiger Jahresausklang – heute leer, aber morgen Abend verrät das Protokoll der US-Notenbank, wie entschlossen sie im Januar weiter erhöhen will; der Dollar hält sein Mehr-Monats-Hoch.",
+    "stand": "2026-12-30",
+    "wochentag": "Mittwoch",
+    "tenor": "Heute Abend das Protokoll der US-Notenbank ist das Wochen-Highlight; über die Feiertage kletterte der Dollar auf ein neues Hoch – der Markt wettet stärker auf eine Januar-Zinserhöhung.",
     "heute": [
-      "🗓️ Dienstag zwischen den Jahren: praktisch kein wichtiger Termin, viele Händler noch im Urlaub = sehr dünner Handel. Kleine Kursbewegungen heute haben wenig Aussagekraft.",
-      "💵 Der Dollar hält sein Mehr-Monats-Hoch (Dollar-Index rund 106, über die Woche minimal fester). Auffällig: Über die Feiertage hat der Markt die Wette auf eine weitere US-Zinserhöhung Ende Januar sogar noch etwas nach oben geschraubt – der kurzfristige US-Zinsvorsprung bleibt das klare Standbein des Dollars (bei dünnem Handel aber mit Vorsicht zu lesen).",
-      "📅 Morgen (Mittwoch) wird es interessant: nachmittags der Chicagoer Einkaufsmanager-Index, abends das Protokoll der letzten US-Notenbank-Sitzung vom 9.12. – es zeigt, wie viele Mitglieder für 2027 noch weitere Erhöhungen wollen.",
-      "😌 Die Nerven bleiben entspannt: Angst-Barometer sehr tief (rund 15), Gold flach-weich (rund 3.625 Dollar) trotz starkem Dollar, Bitcoin über die Woche praktisch unverändert (rund 49.000 Dollar)."
+      "🇺🇸 Heute Abend (20:00 Wien) kommt das Protokoll der letzten US-Notenbank-Sitzung vom 9. Dezember – das einzige wichtige Ereignis dieser Feiertagswoche. Es zeigt, wie entschlossen die Notenbank weiter erhöhen will und wie viele Mitglieder für 2027 noch zwei oder drei Zinsschritte sehen. Nachmittags vorab der Chicagoer Einkaufsmanager-Index (15:45 Wien).",
+      "💵 Der Dollar hat über die Feiertage einen Satz nach oben gemacht (Dollar-Index rund 106,8, +0,7% über die Woche = neues Mehr-Monats-Hoch). Auffällig: Obwohl kaum Händler am Schreibtisch sind, hat der Markt die Wette auf eine weitere Zinserhöhung Ende Januar spürbar erhöht (der eingepreiste Satz stieg über die Woche kräftig). Vorsicht bleibt: Bei so dünnem Handel sind solche Bewegungen mit Vorsicht zu lesen, und sehr viele setzen schon auf einen starken Dollar – dreht es, kann es schnell zurückgehen.",
+      "🛢️ Öl ist deutlich gefallen (rund −7% über die Woche, Sorte Brent rund 87 Dollar) – das nimmt dem kanadischen Dollar Rückenwind. Gold gab trotz starkem Dollar weiter nach (rund 3.557 Dollar).",
+      "😌 Die Nerven bleiben sehr entspannt: Angst-Barometer rund 15,5 = volle Risikofreude, Bitcoin über die Woche leicht schwächer (rund 48.000 Dollar)."
     ],
     "gestern": [
-      "🎄 Montag und Wochenende: komplett ruhiger Handel, kein wichtiger Termin, kaum Bewegung an den Märkten – klassische Feiertags-Dünnwoche.",
-      "🇺🇸 Die letzte harte Zahl bleibt der Kern-PCE von vor Weihnachten (Lieblings-Inflationswert der US-Notenbank): im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – dem höchsten Stand seit Ende 2023. Der hartnäckige Kern klebt über dem Ziel und hält die Januar-Zinswette am Leben.",
-      "🇬🇧 Das Pfund bleibt der Schwächste im Feld (Nachwirkung des überraschenden Zins-Halts der Bank von England Mitte Dezember), der Yen weiter schwach (rund 161)."
+      "🗓️ Dienstag zwischen den Jahren: praktisch kein wichtiger Termin, sehr dünner Feiertags-Handel – kleine Kursbewegungen haben kaum Aussagekraft.",
+      "🇺🇸 Die letzte harte Zahl bleibt der Kern-PCE von vor Weihnachten (Lieblings-Inflationswert der US-Notenbank): im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – dem höchsten Stand seit drei Jahren. Der hartnäckige Kern klebt über dem Ziel und hält die Januar-Zinswette am Leben.",
+      "🇬🇧 Das Pfund bleibt der Schwächste im Feld (Nachwirkung des überraschenden Zins-Halts der Bank von England Mitte Dezember). Der Yen bleibt schwach (rund 161), obwohl die Bank von Japan vor Kurzem erhöht hat."
     ],
     "ausblick": [
       "🗓️ Die Woche zwischen den Jahren bleibt extrem dünn – erst ab Januar kommen wieder die großen Zahlen (die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027).",

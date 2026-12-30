@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-29T22:05:57.723Z",
+  "stand": "2026-12-30T06:10:07.365Z",
   "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
     {
       "paar": "EUR/USD",
-      "baseScore": -2,
+      "baseScore": -3,
       "tiltCot": -2,
       "tiltZins": 0,
       "tiltGesamt": -2,
-      "score": -4,
+      "score": -5,
       "cotExtrem": "erhoeht",
-      "treiber": "Der Euro bekommt mild Rückenwind (Zentralbank-Erhöhung + volle Short-Wetten), aber der Dollar bleibt mit echtem Zins-Vorsprung stärker.",
+      "treiber": "Starker Dollar nach dem Feiertags-Ausbruch; der Euro-Zinsnachteil überwiegt den milden Rückenwind aus Zentralbank-Erhöhung und Risikofreude.",
       "istCross": false
     },
     {
@@ -49,24 +49,24 @@
     },
     {
       "paar": "USD/CAD",
-      "baseScore": 4,
+      "baseScore": 6,
       "tiltCot": 5,
       "tiltZins": 2,
       "tiltGesamt": 7,
-      "score": 11,
+      "score": 13,
       "cotExtrem": null,
-      "treiber": "Starker Dollar + weiches Öl + Senkungs-Spielraum der Bank von Kanada; Spannung: große Spekulanten sind bereits stark Loonie-short (Squeeze-Reserve).",
+      "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
       "istCross": false
     },
     {
       "paar": "USD/CHF",
-      "baseScore": 4,
+      "baseScore": 5,
       "tiltCot": 4,
       "tiltZins": 0,
       "tiltGesamt": 4,
-      "score": 8,
+      "score": 9,
       "cotExtrem": null,
-      "treiber": "Dollar gewinnt das Hafen-Rennen, dem Franken fehlt bei voller Risikofreude der Zufluss.",
+      "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb.",
       "istCross": false
     },
     {

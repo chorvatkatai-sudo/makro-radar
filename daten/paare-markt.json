@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T02:21:01.993Z",
+  "stand": "2026-12-31T06:12:38.182Z",
   "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
@@ -27,24 +27,24 @@
     },
     {
       "paar": "USD/JPY",
-      "baseScore": 3,
+      "baseScore": 2,
       "tiltCot": 0,
       "tiltZins": -1,
       "tiltGesamt": -1,
-      "score": 2,
+      "score": 1,
       "cotExtrem": null,
-      "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
+      "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken).",
       "istCross": false
     },
     {
       "paar": "AUD/USD",
-      "baseScore": -3,
+      "baseScore": -2,
       "tiltCot": -5,
       "tiltZins": 2,
       "tiltGesamt": -3,
-      "score": -6,
+      "score": -5,
       "cotExtrem": null,
-      "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
+      "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch).",
       "istCross": false
     },
     {
@@ -55,7 +55,7 @@
       "tiltGesamt": 8,
       "score": 14,
       "cotExtrem": null,
-      "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
+      "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
       "istCross": false
     },
     {
@@ -93,22 +93,22 @@
     },
     {
       "paar": "EUR/JPY",
-      "baseScore": 1,
+      "baseScore": 0,
       "tiltCot": -2,
       "tiltZins": -2,
       "tiltGesamt": -4,
-      "score": -3,
+      "score": -4,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
     },
     {
       "paar": "AUD/NZD",
-      "baseScore": 0,
+      "baseScore": 1,
       "tiltCot": 0,
       "tiltZins": 3,
       "tiltGesamt": 3,
-      "score": 3,
+      "score": 4,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true

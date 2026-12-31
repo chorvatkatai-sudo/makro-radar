@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-31T02:21:02.632Z",
+ "erstellt": "2026-12-31T06:12:38.197Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -171,7 +171,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "56.2",
    "previous": "57.4",
-   "actual": null
+   "actual": "53.9"
   },
   {
    "title": "Crude Oil Inventories",
@@ -207,7 +207,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "49.4",
    "previous": "49.4",
-   "actual": null
+   "actual": "49.5"
   },
   {
    "title": "Non-Manufacturing PMI",
@@ -216,7 +216,7 @@ window.MAKRO_DATA = {
    "impact": "Low",
    "forecast": "49.7",
    "previous": "49.7",
-   "actual": null
+   "actual": "50.0"
   },
   {
    "title": "German Bank Holiday",
@@ -2804,7 +2804,7 @@ window.MAKRO_DATA = {
    "USD": {
     "stimmung": "bullisch",
     "score": 7,
-    "grund": "Brach über die Feiertage auf ein neues Mehr-Monats-Hoch aus; die Markt-Wette auf eine Januar-Zinserhöhung stieg kräftig (echtes, steigendes Zins-Bein). Gedeckelt durch dünnen Feiertags-Handel + sehr volle Dollar-Wetten = Rückschlag-Gefahr."
+    "grund": "Das Fed-Protokoll bestätigte den harten Inflations-Kurs → Januar-Zinserhöhung fast sicher eingepreist, Dollar über 107 (Mehr-Monats-Hoch). ABER: Der 2-Jahres-Zinsvorsprung weitete sich kaum (Aussie- und Yen-Kurzzins stiegen diese Woche mehr) = erwartungs-/flucht-getrieben; sehr volle Dollar-Wetten = Rückschlag-Gefahr."
    },
    "EUR": {
     "stimmung": "neutral",
@@ -2818,8 +2818,8 @@ window.MAKRO_DATA = {
    },
    "JPY": {
     "stimmung": "neutral",
-    "score": 0,
-    "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt nur langsam; dagegen baut sich die überfüllte Yen-Kauf-Wette wieder auf (Rückschlag-Risiko steigt), der Yen bleibt schwach (rund 161) und die volle Risikofreude belebt Zins-Geschäfte gegen den Yen."
+    "score": 1,
+    "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt langsam, und der Yen-Kurzzins stieg diese Woche spürbar (zweitstärkster Zuwachs); die zuvor überfüllte Yen-Kauf-Wette wurde zuletzt abgebaut = Rückschlag-Risiko gesunken. Dagegen: Yen bleibt schwach und Risikofreude belebt Zins-Geschäfte gegen den Yen. Unterm Strich leicht stützend."
    },
    "CHF": {
     "stimmung": "bärisch",
@@ -2833,8 +2833,8 @@ window.MAKRO_DATA = {
    },
    "AUD": {
     "stimmung": "neutral",
-    "score": 0,
-    "grund": "Kurzzins stieg + volle Risikofreude stützen; dagegen bauen große Spekulanten ihren Aussie-Short wieder auf – der Squeeze der Vorwoche ist verpufft. Unterm Strich kein klarer Treiber."
+    "score": 1,
+    "grund": "Der Aussie-Kurzzins stieg diese Woche am stärksten, und Chinas Fabrik-Stimmung kam wie erwartet (Gesamtindex Halbjahreshoch) = milder Rückenwind. Dagegen starker Dollar + großer Aussie-Short wieder aufgebaut. Leicht positiv, bewusst vom Dollar-Block gelöst."
    },
    "NZD": {
     "stimmung": "neutral",
@@ -2855,18 +2855,18 @@ window.MAKRO_DATA = {
    },
    {
     "paar": "USD/JPY",
-    "score": 3,
-    "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko)."
+    "score": 2,
+    "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken)."
    },
    {
     "paar": "AUD/USD",
-    "score": -3,
-    "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft."
+    "score": -2,
+    "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch)."
    },
    {
     "paar": "USD/CAD",
     "score": 6,
-    "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve)."
+    "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve)."
    },
    {
     "paar": "USD/CHF",
@@ -2956,25 +2956,24 @@ window.MAKRO_DATA = {
    "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
   ],
   "tagesnews": {
-   "stand": "2026-12-30",
-   "wochentag": "Mittwoch",
-   "tenor": "Heute Abend das Protokoll der US-Notenbank ist das Wochen-Highlight; über die Feiertage kletterte der Dollar auf ein neues Hoch – der Markt wettet stärker auf eine Januar-Zinserhöhung.",
+   "stand": "2026-12-31",
+   "wochentag": "Donnerstag",
+   "tenor": "Der Dollar klettert zum Jahresende auf ein neues Hoch: Das Protokoll der US-Notenbank klang hart gegen die Inflation, eine Januar-Zinserhöhung gilt jetzt als fast sicher.",
    "heute": [
-    "🇺🇸 Heute Abend (20:00 Wien) kommt das Protokoll der letzten US-Notenbank-Sitzung vom 9. Dezember – das einzige wichtige Ereignis dieser Feiertagswoche. Es zeigt, wie entschlossen die Notenbank weiter erhöhen will und wie viele Mitglieder für 2027 noch zwei oder drei Zinsschritte sehen. Nachmittags vorab der Chicagoer Einkaufsmanager-Index (15:45 Wien).",
-    "💵 Der Dollar hat über die Feiertage einen Satz nach oben gemacht (Dollar-Index rund 106,8, +0,7% über die Woche = neues Mehr-Monats-Hoch). Auffällig: Obwohl kaum Händler am Schreibtisch sind, hat der Markt die Wette auf eine weitere Zinserhöhung Ende Januar spürbar erhöht (der eingepreiste Satz stieg über die Woche kräftig). Vorsicht bleibt: Bei so dünnem Handel sind solche Bewegungen mit Vorsicht zu lesen, und sehr viele setzen schon auf einen starken Dollar – dreht es, kann es schnell zurückgehen.",
-    "🛢️ Öl ist deutlich gefallen (rund −7% über die Woche, Sorte Brent rund 87 Dollar) – das nimmt dem kanadischen Dollar Rückenwind. Gold gab trotz starkem Dollar weiter nach (rund 3.557 Dollar).",
-    "😌 Die Nerven bleiben sehr entspannt: Angst-Barometer rund 15,5 = volle Risikofreude, Bitcoin über die Woche leicht schwächer (rund 48.000 Dollar)."
+    "🇨🇳 Chinas offizielle Fabrik-Stimmung (Industrie-Einkaufsmanagerindex) kam bei 49,5 – dritter Monat ganz leichter Schrumpfung, aber genau wie erwartet. Dienstleistungen und Gesamtindex zogen dagegen auf ein Halbjahreshoch an (Dienstleistungen 50,0). Unterm Strich: Die Fabriken schrumpfen nur noch knapp, die Binnennachfrage bleibt die Schwachstelle.",
+    "🇺🇸 Heute Nachmittag (14:30 Wien) die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe (erwartet rund 190.000) – die einzige nennenswerte US-Zahl an Silvester.",
+    "🗓️ Die Märkte fahren das Jahr herunter; morgen (Neujahr) bleiben die Börsen weltweit geschlossen. Erst ab Januar kommen wieder die großen Zahlen – die nächste US-Notenbank-Sitzung ist am 27. Januar.",
+    "💵 Der Dollar steht über 107 (Mehr-Monats-Hoch), Gold rutschte weiter unter 3.550 Dollar (eine harte Notenbank drückt es), Bitcoin erholte sich über 50.000. Vorsicht bleibt: Sehr viele setzen schon auf einen starken Dollar – dreht es, kann es schnell zurückgehen."
    ],
    "gestern": [
-    "🗓️ Dienstag zwischen den Jahren: praktisch kein wichtiger Termin, sehr dünner Feiertags-Handel – kleine Kursbewegungen haben kaum Aussagekraft.",
-    "🇺🇸 Die letzte harte Zahl bleibt der Kern-PCE von vor Weihnachten (Lieblings-Inflationswert der US-Notenbank): im Monat wie erwartet (+0,2%), im Jahr aber zäh bei 3,4% – dem höchsten Stand seit drei Jahren. Der hartnäckige Kern klebt über dem Ziel und hält die Januar-Zinswette am Leben.",
-    "🇬🇧 Das Pfund bleibt der Schwächste im Feld (Nachwirkung des überraschenden Zins-Halts der Bank von England Mitte Dezember). Der Yen bleibt schwach (rund 161), obwohl die Bank von Japan vor Kurzem erhöht hat."
+    "🇺🇸 Das gestern Abend veröffentlichte Protokoll der US-Notenbank klang hart: Der Fortschritt beim Senken der Inflation stockt. Der Markt preist die Januar-Zinserhöhung nun noch fester ein (die eingepreiste Zins-Erwartung sprang über die Woche kräftig nach oben).",
+    "🇺🇸 Das Chicagoer Konjunkturbarometer fiel überraschend auf 53,9 und verfehlte die Erwartung (rund 56) – die US-Konjunktur kühlt ab. Trotzdem stieg der Dollar, weil das harte Fed-Protokoll die Oberhand behielt.",
+    "📊 Zum Jahreswechsel stieg die Nervosität leicht (Angst-Barometer von rund 15 auf 17), bleibt aber niedrig = Risikofreude weitgehend intakt. Öl war über die Woche schwach (Sorte Brent rund 86 Dollar, rund 5% tiefer) – das nimmt dem kanadischen Dollar Rückenwind."
    ],
    "ausblick": [
-    "🗓️ Die Woche zwischen den Jahren bleibt extrem dünn – erst ab Januar kommen wieder die großen Zahlen (die nächste US-Notenbank-Sitzung ist erst Ende Januar 2027).",
-    "🇺🇸 Mi 30.12.: Einkaufsmanager Chicago (15:45 Wien) + abends das Protokoll der letzten Fed-Sitzung (20:00 Wien, von der Erhöhung am 9.12.) = der einzige US-Höhepunkt der Woche. Do 31.12.: US-Erstanträge Arbeitslosenhilfe.",
-    "🇨🇳 Do 31.12. früh (rund 02:30 Wien): die offizielle chinesische Industrie-Stimmung (Konsens knapp an der Schrumpfungsgrenze) – der einzige echte Hochkaräter der Woche.",
-    "🎆 Fr 1.1. Neujahr: Börsen weltweit geschlossen. Bis dahin tragen vor allem die Zins-Wette und das Öl den Dollar."
+    "🗓️ Mit dem Jahreswechsel endet die Dünn-Phase: Ab der ersten Januarwoche kommen wieder die großen Zahlen (unter anderem der US-Jobbericht).",
+    "🇺🇸 Die nächste US-Notenbank-Sitzung ist erst am 27. Januar 2027 – bis dahin tragen vor allem die Januar-Zinswette und das Öl den Dollar.",
+    "🎆 Fr 1.1. Neujahr: Börsen weltweit geschlossen."
    ]
   }
  },
@@ -3917,24 +3916,24 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "USD/JPY",
-   "baseScore": 3,
+   "baseScore": 2,
    "tiltCot": 0,
    "tiltZins": -1,
    "tiltGesamt": -1,
-   "score": 2,
+   "score": 1,
    "cotExtrem": null,
-   "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
+   "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken).",
    "istCross": false
   },
   {
    "paar": "AUD/USD",
-   "baseScore": -3,
+   "baseScore": -2,
    "tiltCot": -5,
    "tiltZins": 2,
    "tiltGesamt": -3,
-   "score": -6,
+   "score": -5,
    "cotExtrem": null,
-   "treiber": "Starker Dollar gegen einen Aussie ohne eigenen Treiber; der Short-Squeeze der Vorwoche ist verpufft.",
+   "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch).",
    "istCross": false
   },
   {
@@ -3945,7 +3944,7 @@ window.MAKRO_DATA = {
    "tiltGesamt": 8,
    "score": 14,
    "cotExtrem": null,
-   "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
+   "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
    "istCross": false
   },
   {
@@ -3983,22 +3982,22 @@ window.MAKRO_DATA = {
   },
   {
    "paar": "EUR/JPY",
-   "baseScore": 1,
+   "baseScore": 0,
    "tiltCot": -2,
    "tiltZins": -2,
    "tiltGesamt": -4,
-   "score": -3,
+   "score": -4,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   },
   {
    "paar": "AUD/NZD",
-   "baseScore": 0,
+   "baseScore": 1,
    "tiltCot": 0,
    "tiltZins": 3,
    "tiltGesamt": 3,
-   "score": 3,
+   "score": 4,
    "cotExtrem": null,
    "treiber": "",
    "istCross": true
@@ -4016,7 +4015,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-31T02:21:02.001Z",
+  "stand": "2026-12-31T06:12:38.197Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,

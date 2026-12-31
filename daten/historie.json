@@ -29488,7 +29488,7 @@
       "impact": "Low",
       "prognose": "56.2",
       "vorher": "57.4",
-      "actual": null,
+      "actual": "53.9",
       "notiz": null
     },
     "2026-12-30T10:30:00-05:00|USD|Crude Oil Inventories": {
@@ -29528,7 +29528,7 @@
       "impact": "Low",
       "prognose": "49.4",
       "vorher": "49.4",
-      "actual": null,
+      "actual": "49.5",
       "notiz": null
     },
     "2026-12-30T20:30:00-05:00|CNY|Non-Manufacturing PMI": {
@@ -29538,7 +29538,7 @@
       "impact": "Low",
       "prognose": "49.7",
       "vorher": "49.7",
-      "actual": null,
+      "actual": "50.0",
       "notiz": null
     },
     "2026-12-31T02:02:00-05:00|EUR|German Bank Holiday": {

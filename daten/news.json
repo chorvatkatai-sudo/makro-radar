@@ -1,11 +1,23 @@
 {
-  "stand": "2026-12-31T12:50:14.539Z",
+  "stand": "2026-12-31T15:10:16.258Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US initial jobless claims 188K vs 190K estimate",
+      "link": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+      "datum": "2026-12-31T13:30:28.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/",
+      "datum": "2026-12-31T12:33:08.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "Heads up: German markets are closed today for New Year's Eve",
@@ -71,18 +83,6 @@
       "titel": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
       "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
       "datum": "2026-12-30T11:06:47.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Spain inflation eases more than expected in December but core pressures persist",
-      "link": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
-      "datum": "2026-12-30T08:00:52.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
-      "link": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
-      "datum": "2026-12-30T07:00:58.000Z"
     },
     {
       "quelle": "Fed",

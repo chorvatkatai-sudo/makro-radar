@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T20:21:29.736Z",
+  "stand": "2026-12-31T21:46:10.332Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
@@ -38,9 +38,9 @@
       "name": "VIX (Angst-Barometer)",
       "einheit": "",
       "typ": "index",
-      "wert": 18.15,
+      "wert": 17.69,
       "tagProzent": 0,
-      "wocheProzent": 22.47,
+      "wocheProzent": 19.37,
       "renditeDelta": false,
       "verlauf": [
         18.38,
@@ -63,17 +63,17 @@
         15.43,
         15.55,
         16.82,
-        18.15,
-        18.15
+        17.69,
+        17.69
       ]
     },
     "WTI": {
       "name": "Öl WTI",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 80.7,
+      "wert": 80.63,
       "tagProzent": 0,
-      "wocheProzent": -0.28,
+      "wocheProzent": -0.37,
       "renditeDelta": false,
       "verlauf": [
         86.99,
@@ -96,8 +96,8 @@
         79.89,
         78.93,
         76.36,
-        80.7,
-        80.7
+        80.63,
+        80.63
       ]
     },
     "Brent": {
@@ -137,9 +137,9 @@
       "name": "Gold",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 3587.8,
+      "wert": 3584.8,
       "tagProzent": 0,
-      "wocheProzent": -1.62,
+      "wocheProzent": -1.7,
       "renditeDelta": false,
       "verlauf": [
         3679.5,
@@ -162,8 +162,8 @@
         3603.1,
         3564.2,
         3533.6,
-        3587.8,
-        3587.8
+        3584.8,
+        3584.8
       ]
     },
     "US02Y": {
@@ -249,9 +249,9 @@
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 49226.3,
+      "wert": 49387.8,
       "tagProzent": 0,
-      "wocheProzent": -0.02,
+      "wocheProzent": 0.31,
       "renditeDelta": false,
       "verlauf": [
         46930.45,
@@ -274,8 +274,8 @@
         48965.03,
         48033.08,
         49938.2,
-        49226.3,
-        49226.3
+        49387.8,
+        49387.8
       ]
     },
     "FEDFUT": {

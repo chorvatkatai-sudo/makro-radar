@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-31T20:21:31.029Z",
+ "erstellt": "2026-12-31T21:46:11.557Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -2352,7 +2352,7 @@ window.MAKRO_DATA = {
    "title": "Fed Balance Sheet",
    "impact": "Low",
    "forecast": "",
-   "previous": "6.75806 $",
+   "previous": "6.75064 $",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3442,7 +3442,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-31T20:21:29.736Z",
+  "stand": "2026-12-31T21:46:10.332Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -3481,9 +3481,9 @@ window.MAKRO_DATA = {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 18.15,
+    "wert": 17.69,
     "tagProzent": 0,
-    "wocheProzent": 22.47,
+    "wocheProzent": 19.37,
     "renditeDelta": false,
     "verlauf": [
      18.38,
@@ -3506,17 +3506,17 @@ window.MAKRO_DATA = {
      15.43,
      15.55,
      16.82,
-     18.15,
-     18.15
+     17.69,
+     17.69
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 80.7,
+    "wert": 80.63,
     "tagProzent": 0,
-    "wocheProzent": -0.28,
+    "wocheProzent": -0.37,
     "renditeDelta": false,
     "verlauf": [
      86.99,
@@ -3539,8 +3539,8 @@ window.MAKRO_DATA = {
      79.89,
      78.93,
      76.36,
-     80.7,
-     80.7
+     80.63,
+     80.63
     ]
    },
    "Brent": {
@@ -3580,9 +3580,9 @@ window.MAKRO_DATA = {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3587.8,
+    "wert": 3584.8,
     "tagProzent": 0,
-    "wocheProzent": -1.62,
+    "wocheProzent": -1.7,
     "renditeDelta": false,
     "verlauf": [
      3679.5,
@@ -3605,8 +3605,8 @@ window.MAKRO_DATA = {
      3603.1,
      3564.2,
      3533.6,
-     3587.8,
-     3587.8
+     3584.8,
+     3584.8
     ]
    },
    "US02Y": {
@@ -3692,9 +3692,9 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 49226.3,
+    "wert": 49387.8,
     "tagProzent": 0,
-    "wocheProzent": -0.02,
+    "wocheProzent": 0.31,
     "renditeDelta": false,
     "verlauf": [
      46930.45,
@@ -3717,8 +3717,8 @@ window.MAKRO_DATA = {
      48965.03,
      48033.08,
      49938.2,
-     49226.3,
-     49226.3
+     49387.8,
+     49387.8
     ]
    },
    "FEDFUT": {
@@ -4015,7 +4015,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-31T20:21:30.801Z",
+  "stand": "2026-12-31T21:46:10.913Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -4131,7 +4131,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-31T20:21:31.028Z",
+  "stand": "2026-12-31T21:46:11.556Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4379,7 +4379,7 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-31T20:21:30.790Z",
+  "stand": "2026-12-31T21:46:10.902Z",
   "quellen": [
    "ForexLive",
    "FXStreet",

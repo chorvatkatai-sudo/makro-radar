@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30T19:59:50.993Z",
+  "stand": "2026-12-31T02:21:01.993Z",
   "ausBriefing": "2026-12-25",
   "overlayAktiv": true,
   "paare": [
@@ -17,10 +17,10 @@
     {
       "paar": "GBP/USD",
       "baseScore": -5,
-      "tiltCot": -2,
+      "tiltCot": -1,
       "tiltZins": 0,
-      "tiltGesamt": -2,
-      "score": -7,
+      "tiltGesamt": -1,
+      "score": -6,
       "cotExtrem": null,
       "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
       "istCross": false
@@ -28,10 +28,10 @@
     {
       "paar": "USD/JPY",
       "baseScore": 3,
-      "tiltCot": -1,
-      "tiltZins": -2,
-      "tiltGesamt": -3,
-      "score": 0,
+      "tiltCot": 0,
+      "tiltZins": -1,
+      "tiltGesamt": -1,
+      "score": 2,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Bein zieht nach oben; gedeckelt, weil sich die überfüllte Yen-Kauf-Wette wieder aufbaut (Rückschlag-Risiko).",
       "istCross": false
@@ -51,9 +51,9 @@
       "paar": "USD/CAD",
       "baseScore": 6,
       "tiltCot": 5,
-      "tiltZins": 2,
-      "tiltGesamt": 7,
-      "score": 13,
+      "tiltZins": 3,
+      "tiltGesamt": 8,
+      "score": 14,
       "cotExtrem": null,
       "treiber": "Starker Dollar + Öl-Absturz (rund −7% Woche) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
       "istCross": false
@@ -62,9 +62,9 @@
       "paar": "USD/CHF",
       "baseScore": 5,
       "tiltCot": 4,
-      "tiltZins": -2,
-      "tiltGesamt": 2,
-      "score": 7,
+      "tiltZins": 0,
+      "tiltGesamt": 4,
+      "score": 9,
       "cotExtrem": null,
       "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb.",
       "istCross": false
@@ -83,10 +83,10 @@
     {
       "paar": "EUR/GBP",
       "baseScore": 3,
-      "tiltCot": 0,
+      "tiltCot": -1,
       "tiltZins": 0,
-      "tiltGesamt": 0,
-      "score": 3,
+      "tiltGesamt": -1,
+      "score": 2,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -94,10 +94,10 @@
     {
       "paar": "EUR/JPY",
       "baseScore": 1,
-      "tiltCot": -3,
+      "tiltCot": -2,
       "tiltZins": -2,
-      "tiltGesamt": -5,
-      "score": -4,
+      "tiltGesamt": -4,
+      "score": -3,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true
@@ -106,9 +106,9 @@
       "paar": "AUD/NZD",
       "baseScore": 0,
       "tiltCot": 0,
-      "tiltZins": 2,
-      "tiltGesamt": 2,
-      "score": 2,
+      "tiltZins": 3,
+      "tiltGesamt": 3,
+      "score": 3,
       "cotExtrem": null,
       "treiber": "",
       "istCross": true
@@ -117,9 +117,9 @@
       "paar": "EUR/CHF",
       "baseScore": 2,
       "tiltCot": 2,
-      "tiltZins": -2,
-      "tiltGesamt": 0,
-      "score": 2,
+      "tiltZins": -1,
+      "tiltGesamt": 1,
+      "score": 3,
       "cotExtrem": "erhoeht",
       "treiber": "",
       "istCross": true

@@ -1,11 +1,41 @@
 {
-  "stand": "2026-12-30T19:59:50.990Z",
+  "stand": "2026-12-31T02:21:01.991Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "China's factories shrink for a third month, but high-tech makers are still growing",
+      "link": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
+      "datum": "2026-12-31T01:47:28.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)",
+      "link": "https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/",
+      "datum": "2026-12-31T01:32:21.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
+      "datum": "2026-12-30T21:21:47.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+      "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+      "datum": "2026-12-30T19:39:29.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "datum": "2026-12-30T19:00:00.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "European stocks rise as US stocks slide",
@@ -55,28 +85,34 @@
       "datum": "2026-12-29T21:11:06.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
-      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
-      "datum": "2026-12-29T14:27:30.000Z"
+      "quelle": "Fed",
+      "titel": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "datum": "2026-12-29T19:00:00.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
-      "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
-      "datum": "2026-12-29T13:32:12.000Z"
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "datum": "2026-12-21T21:00:00.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
-      "datum": "2026-12-29T04:33:10.000Z"
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "datum": "2026-12-17T20:30:00.000Z"
     },
     {
-      "quelle": "ForexLive",
-      "titel": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
-      "datum": "2026-12-28T21:29:19.000Z"
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "datum": "2026-12-17T16:00:00.000Z"
+    },
+    {
+      "quelle": "Fed",
+      "titel": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "datum": "2026-12-17T16:00:00.000Z"
     }
   ]
 }

@@ -1032,6 +1032,16 @@
   {
     "date": "2027-01-06T15:30:00.000Z",
     "country": "USD",
+    "title": "EIA Ethanol Production",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": "1125",
+    "actual": "1125",
+    "quelle": "tradingview"
+  },
+  {
+    "date": "2027-01-06T15:30:00.000Z",
+    "country": "USD",
     "title": "EIA Ethanol Stocks",
     "impact": "Medium",
     "forecast": "",

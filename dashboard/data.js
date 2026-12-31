@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2026-12-31T15:10:16.973Z",
+ "erstellt": "2026-12-31T20:21:31.029Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -2292,7 +2292,7 @@ window.MAKRO_DATA = {
    "title": "EIA Natural Gas Stocks Change",
    "impact": "Low",
    "forecast": "",
-   "previous": "",
+   "previous": "-79 cf",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -2342,7 +2342,7 @@ window.MAKRO_DATA = {
    "title": "30-Year Mortgage Rate",
    "impact": "Low",
    "forecast": "",
-   "previous": "7.21%",
+   "previous": "7.25%",
    "actual": null,
    "quelle": "tradingview"
   },
@@ -3442,15 +3442,15 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2026-12-31T15:10:15.743Z",
+  "stand": "2026-12-31T20:21:29.736Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
     "einheit": "",
     "typ": "index",
-    "wert": 107.18,
+    "wert": 107.47,
     "tagProzent": 0,
-    "wocheProzent": 1.06,
+    "wocheProzent": 1.33,
     "renditeDelta": false,
     "verlauf": [
      104.84,
@@ -3473,17 +3473,17 @@ window.MAKRO_DATA = {
      106.4,
      106.81,
      107,
-     107.18,
-     107.18
+     107.47,
+     107.47
     ]
    },
    "VIX": {
     "name": "VIX (Angst-Barometer)",
     "einheit": "",
     "typ": "index",
-    "wert": 17.82,
+    "wert": 18.15,
     "tagProzent": 0,
-    "wocheProzent": 20.24,
+    "wocheProzent": 22.47,
     "renditeDelta": false,
     "verlauf": [
      18.38,
@@ -3506,17 +3506,17 @@ window.MAKRO_DATA = {
      15.43,
      15.55,
      16.82,
-     17.82,
-     17.82
+     18.15,
+     18.15
     ]
    },
    "WTI": {
     "name": "Öl WTI",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 80.39,
+    "wert": 80.7,
     "tagProzent": 0,
-    "wocheProzent": -0.67,
+    "wocheProzent": -0.28,
     "renditeDelta": false,
     "verlauf": [
      86.99,
@@ -3539,17 +3539,17 @@ window.MAKRO_DATA = {
      79.89,
      78.93,
      76.36,
-     80.39,
-     80.39
+     80.7,
+     80.7
     ]
    },
    "Brent": {
     "name": "Öl Brent",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 88.99,
+    "wert": 90.16,
     "tagProzent": 0,
-    "wocheProzent": -1.99,
+    "wocheProzent": -0.7,
     "renditeDelta": false,
     "verlauf": [
      95.33,
@@ -3572,17 +3572,17 @@ window.MAKRO_DATA = {
      90.15,
      89.37,
      87.03,
-     88.99,
-     88.99
+     90.16,
+     90.16
     ]
    },
    "Gold": {
     "name": "Gold",
     "einheit": "$",
     "typ": "rohstoff",
-    "wert": 3583.6,
+    "wert": 3587.8,
     "tagProzent": 0,
-    "wocheProzent": -1.73,
+    "wocheProzent": -1.62,
     "renditeDelta": false,
     "verlauf": [
      3679.5,
@@ -3605,8 +3605,8 @@ window.MAKRO_DATA = {
      3603.1,
      3564.2,
      3533.6,
-     3583.6,
-     3583.6
+     3587.8,
+     3587.8
     ]
    },
    "US02Y": {
@@ -3626,9 +3626,9 @@ window.MAKRO_DATA = {
     "name": "US-Rendite 10 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.171,
+    "wert": 5.2,
     "tagProzent": 0,
-    "wocheProzent": 0.14,
+    "wocheProzent": 0.17,
     "renditeDelta": true,
     "verlauf": [
      5.076,
@@ -3651,17 +3651,17 @@ window.MAKRO_DATA = {
      5.036,
      5.064,
      5.056,
-     5.171,
-     5.171
+     5.2,
+     5.2
     ]
    },
    "US30Y": {
     "name": "US-Rendite 30 Jahre",
     "einheit": "%",
     "typ": "rendite",
-    "wert": 5.564,
+    "wert": 5.581,
     "tagProzent": 0,
-    "wocheProzent": 0.13,
+    "wocheProzent": 0.15,
     "renditeDelta": true,
     "verlauf": [
      5.425,
@@ -3684,17 +3684,17 @@ window.MAKRO_DATA = {
      5.438,
      5.46,
      5.471,
-     5.564,
-     5.564
+     5.581,
+     5.581
     ]
    },
    "BTC": {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 50353.33,
+    "wert": 49226.3,
     "tagProzent": 0,
-    "wocheProzent": 2.27,
+    "wocheProzent": -0.02,
     "renditeDelta": false,
     "verlauf": [
      46930.45,
@@ -3717,8 +3717,8 @@ window.MAKRO_DATA = {
      48965.03,
      48033.08,
      49938.2,
-     50353.33,
-     50353.33
+     49226.3,
+     49226.3
     ]
    },
    "FEDFUT": {
@@ -3756,7 +3756,7 @@ window.MAKRO_DATA = {
     "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
    }
   },
-  "kurve2s10s": 0.35,
+  "kurve2s10s": 0.38,
   "cot": {
    "stand": "2026-12-28",
    "waehrungen": {
@@ -3850,8 +3850,8 @@ window.MAKRO_DATA = {
    "stand": "2026-12-31",
    "werte": {
     "USD": {
-     "wert": 4.931,
-     "wocheDelta": 0.079
+     "wert": 4.983,
+     "wocheDelta": 0.131
     },
     "EUR": {
      "wert": 3.063,
@@ -3870,8 +3870,8 @@ window.MAKRO_DATA = {
      "wocheDelta": 0.077
     },
     "CAD": {
-     "wert": 3.341,
-     "wocheDelta": 0.049
+     "wert": 3.332,
+     "wocheDelta": 0.04
     },
     "CHF": {
      "wert": 0.282,
@@ -3896,9 +3896,9 @@ window.MAKRO_DATA = {
    "paar": "EUR/USD",
    "baseScore": -3,
    "tiltCot": -2,
-   "tiltZins": -3,
-   "tiltGesamt": -5,
-   "score": -8,
+   "tiltZins": -5,
+   "tiltGesamt": -7,
+   "score": -10,
    "cotExtrem": "erhoeht",
    "treiber": "Starker Dollar nach dem Feiertags-Ausbruch; der Euro-Zinsnachteil überwiegt den milden Rückenwind aus Zentralbank-Erhöhung und Risikofreude.",
    "istCross": false
@@ -3907,9 +3907,9 @@ window.MAKRO_DATA = {
    "paar": "GBP/USD",
    "baseScore": -5,
    "tiltCot": -1,
-   "tiltZins": 0,
-   "tiltGesamt": -1,
-   "score": -6,
+   "tiltZins": -3,
+   "tiltGesamt": -4,
+   "score": -9,
    "cotExtrem": null,
    "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
    "istCross": false
@@ -3918,9 +3918,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 2,
    "tiltCot": 0,
-   "tiltZins": 0,
-   "tiltGesamt": 0,
-   "score": 2,
+   "tiltZins": 3,
+   "tiltGesamt": 3,
+   "score": 5,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken).",
    "istCross": false
@@ -3929,9 +3929,9 @@ window.MAKRO_DATA = {
    "paar": "AUD/USD",
    "baseScore": -2,
    "tiltCot": -5,
-   "tiltZins": 0,
-   "tiltGesamt": -5,
-   "score": -7,
+   "tiltZins": -2,
+   "tiltGesamt": -7,
+   "score": -9,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch).",
    "istCross": false
@@ -3940,9 +3940,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 6,
    "tiltCot": 5,
-   "tiltZins": 1,
-   "tiltGesamt": 6,
-   "score": 12,
+   "tiltZins": 4,
+   "tiltGesamt": 9,
+   "score": 15,
    "cotExtrem": null,
    "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
    "istCross": false
@@ -3951,9 +3951,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 5,
    "tiltCot": 4,
-   "tiltZins": 2,
-   "tiltGesamt": 6,
-   "score": 11,
+   "tiltZins": 4,
+   "tiltGesamt": 8,
+   "score": 13,
    "cotExtrem": null,
    "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb.",
    "istCross": false
@@ -3962,9 +3962,9 @@ window.MAKRO_DATA = {
    "paar": "NZD/USD",
    "baseScore": -3,
    "tiltCot": -5,
-   "tiltZins": -3,
-   "tiltGesamt": -8,
-   "score": -11,
+   "tiltZins": -5,
+   "tiltGesamt": -10,
+   "score": -13,
    "cotExtrem": null,
    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
@@ -4015,7 +4015,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2026-12-31T15:10:16.559Z",
+  "stand": "2026-12-31T20:21:30.801Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 111,
   "gewertet": 50,
@@ -4131,7 +4131,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2026-12-31T15:10:16.963Z",
+  "stand": "2026-12-31T20:21:31.028Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4379,13 +4379,19 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2026-12-31T15:10:16.258Z",
+  "stand": "2026-12-31T20:21:30.790Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+    "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+    "datum": "2026-12-31T19:10:53.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "US initial jobless claims 188K vs 190K estimate",
@@ -4457,12 +4463,6 @@ window.MAKRO_DATA = {
     "titel": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
     "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
     "datum": "2026-12-30T13:22:31.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
-    "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
-    "datum": "2026-12-30T11:06:47.000Z"
    },
    {
     "quelle": "Fed",

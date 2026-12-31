@@ -1945,7 +1945,7 @@
     "title": "EIA Natural Gas Stocks Change",
     "impact": "Low",
     "forecast": "",
-    "previous": "",
+    "previous": "-79 cf",
     "actual": null,
     "quelle": "tradingview"
   },
@@ -1995,7 +1995,7 @@
     "title": "30-Year Mortgage Rate",
     "impact": "Low",
     "forecast": "",
-    "previous": "7.21%",
+    "previous": "7.25%",
     "actual": null,
     "quelle": "tradingview"
   },

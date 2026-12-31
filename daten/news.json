@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-31T15:10:16.258Z",
+  "stand": "2026-12-31T20:21:30.790Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+      "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+      "datum": "2026-12-31T19:10:53.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US initial jobless claims 188K vs 190K estimate",
@@ -77,12 +83,6 @@
       "titel": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
       "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
       "datum": "2026-12-30T13:22:31.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/",
-      "datum": "2026-12-30T11:06:47.000Z"
     },
     {
       "quelle": "Fed",

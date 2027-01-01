@@ -1,13 +1,13 @@
 {
-  "stand": "2026-12-31T21:46:10.332Z",
+  "stand": "2027-01-01T13:21:12.954Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
       "einheit": "",
       "typ": "index",
-      "wert": 107.47,
-      "tagProzent": 0,
-      "wocheProzent": 1.33,
+      "wert": 107.45,
+      "tagProzent": 0.01,
+      "wocheProzent": 1.31,
       "renditeDelta": false,
       "verlauf": [
         104.84,
@@ -30,8 +30,8 @@
         106.4,
         106.81,
         107,
-        107.47,
-        107.47
+        107.44,
+        107.45
       ]
     },
     "VIX": {
@@ -71,9 +71,9 @@
       "name": "Öl WTI",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 80.63,
-      "tagProzent": 0,
-      "wocheProzent": -0.37,
+      "wert": 80.64,
+      "tagProzent": -0.28,
+      "wocheProzent": -0.36,
       "renditeDelta": false,
       "verlauf": [
         86.99,
@@ -96,17 +96,17 @@
         79.89,
         78.93,
         76.36,
-        80.63,
-        80.63
+        80.87,
+        80.64
       ]
     },
     "Brent": {
       "name": "Öl Brent",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 90.16,
-      "tagProzent": 0,
-      "wocheProzent": -0.7,
+      "wert": 90.26,
+      "tagProzent": -0.08,
+      "wocheProzent": -0.59,
       "renditeDelta": false,
       "verlauf": [
         95.33,
@@ -129,17 +129,17 @@
         90.15,
         89.37,
         87.03,
-        90.16,
-        90.16
+        90.33,
+        90.26
       ]
     },
     "Gold": {
       "name": "Gold",
       "einheit": "$",
       "typ": "rohstoff",
-      "wert": 3584.8,
-      "tagProzent": 0,
-      "wocheProzent": -1.7,
+      "wert": 3588.9,
+      "tagProzent": -0.22,
+      "wocheProzent": -1.58,
       "renditeDelta": false,
       "verlauf": [
         3679.5,
@@ -162,8 +162,8 @@
         3603.1,
         3564.2,
         3533.6,
-        3584.8,
-        3584.8
+        3596.7,
+        3588.9
       ]
     },
     "US02Y": {
@@ -249,12 +249,11 @@
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 49387.8,
+      "wert": 49457.08,
       "tagProzent": 0,
-      "wocheProzent": 0.31,
+      "wocheProzent": 1,
       "renditeDelta": false,
       "verlauf": [
-        46930.45,
         47602.06,
         47585.77,
         45696.64,
@@ -274,8 +273,9 @@
         48965.03,
         48033.08,
         49938.2,
-        49387.8,
-        49387.8
+        49323.19,
+        49457.08,
+        49457.08
       ]
     },
     "FEDFUT": {
@@ -283,7 +283,7 @@
       "einheit": "%",
       "typ": "rendite",
       "wert": 4.36,
-      "tagProzent": 0,
+      "tagProzent": 0.29,
       "wocheProzent": 0.29,
       "renditeDelta": true,
       "verlauf": [
@@ -307,7 +307,7 @@
         4.07,
         4.07,
         4.07,
-        4.36,
+        4.07,
         4.36
       ],
       "quelle": "CME ZQ=F via Yahoo (impliziter Satz = 100 − Preis)"
@@ -404,39 +404,39 @@
     }
   },
   "zinsen2j": {
-    "stand": "2026-12-31",
+    "stand": "2027-01-01",
     "werte": {
       "USD": {
         "wert": 4.983,
-        "wocheDelta": 0.131
+        "wocheDelta": 0.14
       },
       "EUR": {
         "wert": 3.063,
-        "wocheDelta": -0.001
+        "wocheDelta": -0.006
       },
       "GBP": {
         "wert": 4.72,
-        "wocheDelta": 0.057
+        "wocheDelta": 0.069
       },
       "JPY": {
-        "wert": 1.918,
-        "wocheDelta": 0.052
+        "wert": 1.92,
+        "wocheDelta": 0.047
       },
       "AUD": {
         "wert": 4.626,
-        "wocheDelta": 0.077
+        "wocheDelta": 0.037
       },
       "CAD": {
         "wert": 3.332,
-        "wocheDelta": 0.04
+        "wocheDelta": 0.05
       },
       "CHF": {
         "wert": 0.282,
-        "wocheDelta": 0.033
+        "wocheDelta": 0.054
       },
       "NZD": {
         "wert": 3.908,
-        "wocheDelta": -0.002
+        "wocheDelta": -0.022
       }
     },
     "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"

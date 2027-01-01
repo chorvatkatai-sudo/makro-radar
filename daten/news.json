@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-31T21:46:10.902Z",
+  "stand": "2027-01-01T13:21:13.410Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+      "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+      "datum": "2026-12-31T22:02:17.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "US yields surge in 2026 as the Fed/Markets gets it wrong",
@@ -77,12 +83,6 @@
       "titel": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
       "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
       "datum": "2026-12-30T15:37:40.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
-      "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
-      "datum": "2026-12-30T13:22:31.000Z"
     },
     {
       "quelle": "Fed",

@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2027-01-01T13:21:14.093Z",
+ "erstellt": "2027-01-01T14:13:42.922Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -2788,187 +2788,215 @@ window.MAKRO_DATA = {
   }
  ],
  "briefing": {
-  "datum": "2026-12-25",
+  "datum": "2027-01-01",
   "typ": "freitag",
-  "titel": "Weihnachts-Dünnwoche: US-Kern-Inflation klebt bei 3,4%, Dollar hält Mehr-Monats-Hoch – Jahreswechsel bringt fast keine Termine",
+  "titel": "Jahreswechsel: Dollar bricht auf neues Mehr-Monats-Hoch aus – Falken-Protokoll befeuert die Januar-Zinswette; nächste Woche der US-Jobbericht als erster großer Test",
   "lage": [
-   "Weihnachts-Dünnwoche: Das einzige echte Event war die US-Kern-Teuerung (PCE) am Mittwoch – alles wegen der Feiertage vorgezogen.",
-   "Sie kam gemischt: im Monat wie erwartet (+0,2%), im Jahr aber auf 3,4% gestiegen (höchster Stand seit Ende 2023). Der hartnäckige Kern klebt über dem Ziel, die Schlagzeilen-Teuerung (3,8% im Jahr) kühlte dagegen.",
-   "Das hält die Wette auf eine weitere US-Zinserhöhung Ende Januar am Leben (rund 85%). Der kurze US-Zinsvorsprung legte diese Woche sogar am stärksten von allen Währungen zu – der Dollar hat also ein echtes Zins-Bein, nicht nur Stimmung.",
-   "Trotzdem stieg der Dollar nicht weiter: Im dünnen Feiertags-Handel hielt er sein Mehr-Monats-Hoch (Dollar-Index rund 106) nur flach. Die Wetten auf einen starken Dollar sind inzwischen so voll, dass Analysten (Rabobank) vor einer Gegenbewegung warnen.",
-   "Volle Risikofreude: Das Angst-Barometer fiel auf rund 15 (tiefster Stand seit Langem), Bitcoin sprang über die Woche +12%. Gold blieb dagegen flach bis weich (−0,9%).",
-   "Das Pfund bleibt der klare Verlierer – als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Öl gab leicht nach (Brent −2%).",
-   "Nächste Woche (Jahreswechsel) ist noch dünner: das einzige nennenswerte Event ist Chinas Industrie-Stimmung am Donnerstag; kein Zinsentscheid (nächste US-Notenbank-Sitzung Ende Januar)."
+   "Jahreswechsel-Dünnwoche – aber der Dollar machte Ernst: Er brach auf ein neues Mehr-Monats-Hoch aus (Dollar-Index rund 107,5, +1,3% in der Woche). Diesmal hielt er nicht nur flach wie über Weihnachten, sondern stieg weiter – mit echtem Zins-Schub.",
+   "Auslöser war das Protokoll der Dezember-Notenbank-Sitzung (veröffentlicht Mittwoch 30.12.): Es bestätigte den harten Kurs. Die Wette auf eine US-Zinserhöhung am 27. Januar verstärkte sich weiter (rund 85%+), die langen US-Renditen stiegen über 5,2%, und der kurze US-Zinsvorsprung legte diese Woche am stärksten von allen Währungen zu.",
+   "Die einzige echte Zahl der Woche – Chinas offizielle Fabrik-Stimmung am Donnerstag – kam mit 49,5 genau wie erwartet: dritter Monat ganz knapp unter der Wachstumsschwelle (50). Die China-Schwäche hält an, aber ohne neue Verschlechterung.",
+   "Erster kleiner Riss im starken US-Bild: Die regionale Chicago-Industrie-Stimmung (Mittwoch) fiel auf 53,9 – deutlich unter den erwarteten 55,9. Der große Test kommt nächste Woche mit dem US-Jobbericht.",
+   "Gegenprobe zum starken Dollar: Gold fiel weiter (rund 3.589 Dollar, −1,6% in der Woche) und Bitcoin blieb flach (~49.000). Zugleich kroch etwas Nervosität aus der Feiertagsruhe zurück (Angst-Barometer +19% auf knapp 18).",
+   "Das Pfund ist nicht mehr der klare Verlierer: Sein Zinsvorsprung stieg diese Woche wieder, und große Spekulanten deckten ihre Pfund-Short-Wetten kräftig ein – die eigene Schwäche-Story ebbt ab. Die zuvor überfüllte Yen-Kauf-Wette hat sich über den Jahreswechsel fast vollständig aufgelöst (Rückschlag-Risiko beim Yen gesunken).",
+   "Warnung bleibt: Die Wetten auf einen starken Dollar sind sehr voll (Rabobank warnte vor einer Gegenbewegung). In der dünnen Feiertags-Liquidität können schon kleine Nachrichten übertrieben große Ausschläge auslösen."
   ],
   "waehrungen": {
    "USD": {
     "stimmung": "bullisch",
-    "score": 7,
-    "grund": "Das Fed-Protokoll bestätigte den harten Inflations-Kurs → Januar-Zinserhöhung fast sicher eingepreist, Dollar über 107 (Mehr-Monats-Hoch). ABER: Der 2-Jahres-Zinsvorsprung weitete sich kaum (Aussie- und Yen-Kurzzins stiegen diese Woche mehr) = erwartungs-/flucht-getrieben; sehr volle Dollar-Wetten = Rückschlag-Gefahr."
+    "score": 6,
+    "grund": "Der Dollar brach diesmal wirklich weiter aus (Index rund 107,5, neues Mehr-Monats-Hoch) – und mit echtem Zins-Bein: Das Falken-Protokoll befeuerte die Januar-Zinswette, der kurze US-Zins stieg am stärksten von allen, die langen Renditen über 5,2%. Gedeckelt durch sehr volle Dollar-Wetten (Rückschlag-Gefahr), einen ersten Aktivitäts-Riss (Chicago-Stimmung schwach) und wieder etwas Nervosität."
    },
    "EUR": {
     "stimmung": "neutral",
     "score": 1,
-    "grund": "Nachlauf der Zins-Erhöhung der Europäischen Zentralbank + zweitstärkster Zins-Zuwachs der Woche; dagegen Zinsnachteil zum Dollar. Die vollen Euro-Short-Wetten (erhöht) sind eine Rückschlag-Reserve nach oben."
+    "grund": "Zins-Nachlauf der Zentralbank-Erhöhung, aber der Euro-Kurzzins war diese Woche der einzige (knappe) Rückgang = Zinsnachteil zum Dollar weitet sich. Dagegen: volle Euro-Short-Wetten (erhöht) sind eine Rückschlag-Reserve nach oben. Unterm Strich fast neutral."
    },
    "GBP": {
-    "stimmung": "bärisch",
-    "score": -5,
-    "grund": "Klarer Verlierer: als einzige Währung fiel ihr Zinsvorsprung weiter (Nachwirkung des überraschenden Zins-Halts der Bank von England). Große Spekulanten bauen ihre Pfund-Short-Wetten aus. Eigene Schwäche-Story, löst sich vom Dollar-Block."
+    "stimmung": "neutral",
+    "score": 0,
+    "grund": "Die eigene Schwäche-Story ebbt ab: Der Pfund-Kurzzins stieg diese Woche wieder spürbar, und große Spekulanten deckten ihre Short-Wetten kräftig ein (jetzt fast ausgeglichen). Dagegen wirkt der weiche Ton der Bank von England nach. Kein frischer Antrieb in eine Richtung = neutral."
    },
    "JPY": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt langsam, und der Yen-Kurzzins stieg diese Woche spürbar (zweitstärkster Zuwachs); die zuvor überfüllte Yen-Kauf-Wette wurde zuletzt abgebaut = Rückschlag-Risiko gesunken. Dagegen: Yen bleibt schwach und Risikofreude belebt Zins-Geschäfte gegen den Yen. Unterm Strich leicht stützend."
+    "score": 0,
+    "grund": "Die Zins-Erhöhung der Bank von Japan (1,50%) stützt langsam, der Yen-Kurzzins stieg leicht, und die zuvor überfüllte Yen-Kauf-Wette ist fast vollständig aufgelöst = Rückschlag-Risiko deutlich gesunken. Dagegen bleibt der Yen fundamental schwach. Ausgewogen."
    },
    "CHF": {
-    "stimmung": "bärisch",
-    "score": -3,
-    "grund": "Null-Zins der Schweizer Notenbank + volle Risikofreude (Angst-Barometer tief) nimmt dem Franken den Hafen-Zufluss; der Dollar gewann das Hafen-Rennen."
+    "stimmung": "neutral",
+    "score": -2,
+    "grund": "Null-Zins der Schweizer Notenbank, und der Dollar gewann das Hafen-Rennen. Die wieder leicht gestiegene Nervosität gibt dem Franken nur einen kleinen Hafen-Zufluss zurück. Leicht negativ."
    },
    "CAD": {
-    "stimmung": "bärisch",
-    "score": -4,
-    "grund": "Öl stürzte über die Woche rund 7% ab = Rückenwind weg; zugleich stieg der kanadische Kurzzins als einzige Währung praktisch nicht (schwächstes Zins-Momentum). Senkungs-Spielraum der Bank von Kanada. Dagegen: großer Short schon aufgebaut = Rückschlag-Reserve."
+    "stimmung": "neutral",
+    "score": -2,
+    "grund": "Öl lag diese Woche flach (kein Rückenwind, aber auch kein Absturz mehr wie in der Vorwoche). Senkungs-Spielraum der Bank von Kanada drückt. Dagegen: der größte Short aller Währungen ist schon aufgebaut = Rückschlag-Reserve. Leicht negativ, weniger klar als in der Vorwoche."
    },
    "AUD": {
     "stimmung": "neutral",
-    "score": 1,
-    "grund": "Der Aussie-Kurzzins stieg diese Woche am stärksten, und Chinas Fabrik-Stimmung kam wie erwartet (Gesamtindex Halbjahreshoch) = milder Rückenwind. Dagegen starker Dollar + großer Aussie-Short wieder aufgebaut. Leicht positiv, bewusst vom Dollar-Block gelöst."
+    "score": 0,
+    "grund": "Der Aussie-Kurzzins stieg nur leicht, Chinas Fabrik-Stimmung stabilisierte sich wie erwartet (keine Verschlechterung). Dagegen: starker Dollar und ein wieder aufgebauter Aussie-Short. Nächste Woche die australische Quartals-Teuerung. Neutral."
    },
    "NZD": {
     "stimmung": "neutral",
-    "score": 0,
-    "grund": "Volle Risikofreude und ein weiterhin voller Short (Rückschlag-Reserve) gegen keinen eigenen Antrieb – neutral."
+    "score": -1,
+    "grund": "Der Kiwi-Kurzzins fiel diese Woche leicht (mit dem Euro der schwächste) = milder Gegenwind, dazu kein eigener Antrieb und starker Dollar. Der volle Short federt den Abwärtsdruck leicht ab. Leicht negativ."
    }
   },
   "paare": [
    {
     "paar": "EUR/USD",
     "score": -3,
-    "treiber": "Starker Dollar nach dem Feiertags-Ausbruch; der Euro-Zinsnachteil überwiegt den milden Rückenwind aus Zentralbank-Erhöhung und Risikofreude."
+    "treiber": "Starker Dollar mit frischem Zins-Bein gegen einen Euro, dessen Kurzzins als einziger (knapp) fiel = klarster Zins-Verlierer der Woche. Die vollen Euro-Shorts (Rückschlag-Reserve) federn leicht ab."
    },
    {
     "paar": "GBP/USD",
-    "score": -5,
-    "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar."
+    "score": -2,
+    "treiber": "Vor allem Dollar-Stärke – die eigene Pfund-Schwäche ebbte ab (Kurzzins stieg wieder, Shorts kräftig gedeckt). Deshalb bewusst der am wenigsten negative der Nicht-Dollar-Blöcke."
    },
    {
     "paar": "USD/JPY",
-    "score": 2,
-    "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken)."
+    "score": 3,
+    "treiber": "Dollar-Zins-Wette zieht oben; weniger gedeckelt als zuletzt, weil sich die überfüllte Yen-Kauf-Wette fast vollständig aufgelöst hat (Rückschlag-Risiko beim Yen gesunken). Gegenkraft bleibt die Zins-Erhöhung der Bank von Japan."
    },
    {
     "paar": "AUD/USD",
-    "score": -2,
-    "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch)."
+    "score": -3,
+    "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil Chinas Fabrik-Daten wie erwartet kamen (keine Verschlechterung) und der Aussie-Short als Reserve drin ist."
    },
    {
     "paar": "USD/CAD",
-    "score": 6,
-    "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve)."
+    "score": 4,
+    "treiber": "Starker Dollar + kein Öl-Rückenwind (flach) + Senkungs-Spielraum der Bank von Kanada. Gedeckelt, weil der Markt mit Abstand am stärksten short Loonie ist = Rückschlag-Reserve (transparente Spannung)."
    },
    {
     "paar": "USD/CHF",
-    "score": 5,
-    "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb."
+    "score": 4,
+    "treiber": "Dollar gewinnt das Hafen-Rennen; dem Franken fehlt bei Null-Zins der Antrieb. Die wieder leicht gestiegene Nervosität gibt dem Franken nur einen kleinen Hafen-Bid zurück."
    },
    {
     "paar": "NZD/USD",
-    "score": -3,
-    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab."
+    "score": -4,
+    "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb, dessen Kurzzins diese Woche sogar leicht fiel. Der volle Short federt den Abwärtsdruck leicht ab."
    }
   ],
   "wochenausblick": {
    "text": [
-    "Zwischen den Jahren – extrem dünn. Am Freitag (1.1.) sind die Börsen weltweit geschlossen.",
-    "Das einzige echte Event: Chinas offizielle Industrie-Stimmung am Donnerstag, die seit Monaten knapp unter der Wachstumsschwelle (50) hängt.",
-    "Sonst nur zweitrangige US-Daten (Chicago-Einkaufsmanager am Mittwoch, Erstanträge auf Arbeitslosenhilfe am Donnerstag), Hauspreise und der Schweizer KOF-Frühindikator.",
-    "Kein Zinsentscheid. In der dünnen Feiertags-Liquidität bestimmen der Dollar-Trend und die Positionierung die Kurse – kleine Nachrichten können übertrieben große Ausschläge auslösen."
+    "Erste volle Handelswoche des Jahres – und gleich eine gut gefüllte. Höhepunkt ist der US-Jobbericht am Freitag: der erste große Test vor der US-Zinsentscheidung am 27. Januar.",
+    "Davor: US-Industrie-Stimmung (ISM) am Dienstag, Euro-Inflation am Mittwoch, US-Dienstleistungs-Stimmung und Chinas Außenhandel am Donnerstag.",
+    "Nach dem November-Schock (−6.000 Stellen) erwartet der Markt beim Jobbericht einen Rückpraller auf +67.000. Kommt er deutlich stärker, festigt das die Januar-Zinserhöhungs-Wette und den Dollar; kommt er schwächer oder erneut negativ, wackelt die Dollar-Stärke.",
+    "Kein Zinsentscheid diese Woche. Bis zum Freitag bestimmen weiter der Dollar-Trend und die (sehr vollen) Wetten die Kurse – die dünne Jahresstart-Liquidität kann die Ausschläge verstärken."
    ],
    "termine": [
     {
-     "tag": "Di 29.12.",
-     "land": "USD",
-     "titel": "US-Hauspreise Case-Shiller (15:00 Wien)",
-     "warum": "Nebenrangig, Konsens +0,1% im Monat / +2,4% im Jahr. Bewegt die Kurse kaum."
-    },
-    {
-     "tag": "Mi 30.12.",
-     "land": "USD",
-     "titel": "Chicago-Einkaufsmanager-Index (15:45 Wien)",
-     "warum": "Regionale US-Industrie-Stimmung, Konsens 55,9 (Wachstum). Volatil, aber zweitrangig."
-    },
-    {
-     "tag": "Do 31.12.",
+     "tag": "Mo 4.1.",
      "land": "CNY",
-     "titel": "Chinas offizielle Industrie-Stimmung NBS-PMI (~02:30 Wien)",
-     "warum": "Einziges High-Impact-Event der Woche. Konsens 49,5 = knapp Schrumpfung. Taktgeber für die Rohstoff-Währungen (Aussie/Kiwi) und die Stimmung zum Jahresstart."
+     "titel": "China Caixin/RatingDog Industrie-Stimmung (02:45 Wien)",
+     "warum": "Privat erhobene Fabrik-Stimmung, Konsens 51,1 (Wachstum). Taktgeber für die Rohstoff-Währungen zum Jahresstart."
     },
     {
-     "tag": "Do 31.12.",
+     "tag": "Di 5.1.",
      "land": "USD",
-     "titel": "Erstanträge Arbeitslosenhilfe (14:30 Wien)",
-     "warum": "Wöchentlicher Arbeitsmarkt-Puls, Konsens 190.000. Zum Jahreswechsel saisonal verrauscht."
+     "titel": "US-Industrie-Stimmung ISM + offene Stellen JOLTS (16:00 Wien)",
+     "warum": "ISM-Industrie Konsens 55,0 (Vormonat 55,4). Erster harter US-Aktivitäts-Puls der Woche – nach der schwachen Chicago-Stimmung genau beobachtet."
     },
     {
-     "tag": "Fr 1.1.",
-     "land": "All",
-     "titel": "Neujahr – Börsen weltweit geschlossen",
-     "warum": "Kein Handel."
+     "tag": "Mi 6.1.",
+     "land": "AUD",
+     "titel": "Australien Quartals-Teuerung (01:30 Wien)",
+     "warum": "Wichtigster Inflationswert für die australische Notenbank (Sitzung Februar). Vormonat Jahresrate 3,9%."
+    },
+    {
+     "tag": "Mi 6.1.",
+     "land": "EUR",
+     "titel": "Euro-Inflation Vorab-Schätzung (11:00 Wien)",
+     "warum": "Euro-Event. Konsens 3,7% im Jahr (unverändert). Bestätigt, ob die Euro-Teuerung über dem Ziel klebt."
+    },
+    {
+     "tag": "Do 7.1.",
+     "land": "CNY",
+     "titel": "China Außenhandel (04:00 Wien)",
+     "warum": "Export-/Importdaten – Gradmesser für die chinesische Nachfrage und die Rohstoff-Währungen."
+    },
+    {
+     "tag": "Do 7.1.",
+     "land": "USD",
+     "titel": "US-Dienstleistungs-Stimmung ISM (16:00 Wien)",
+     "warum": "Konsens 55,0 (Vormonat 55,8). Der Dienstleistungssektor ist der robustere Teil der US-Wirtschaft – wichtiger Stimmungs-Check vor dem Jobbericht."
+    },
+    {
+     "tag": "Fr 8.1.",
+     "land": "USD",
+     "titel": "US-Jobbericht + Arbeitslosenquote (14:30 Wien) = DAS Event",
+     "warum": "Konsens +67.000 (nach −6.000 im November) / Quote 4,1%. Der erste große Test vor der Zinsentscheidung am 27. Januar."
+    },
+    {
+     "tag": "Fr 8.1.",
+     "land": "CAD",
+     "titel": "Kanadischer Arbeitsmarkt (14:30 Wien)",
+     "warum": "Zeitgleich mit dem US-Bericht. Vormonats-Quote 6,4% – wichtig für den Senkungs-Spielraum der Bank von Kanada."
     }
    ]
   },
   "prognosen": [
    {
-    "event": "China offizielle Industrie-Stimmung (NBS-PMI) Dezember",
-    "termin": "Donnerstag 31.12., ~02:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: 49,5 (knapp unter der Wachstumsschwelle 50).",
-    "meineEinschaetzung": "Ich neige leicht zu einem Tick UNTER dem Konsens. Konkreter Grund: Die chinesische Binnennachfrage bleibt schwach und der Immobiliensektor drückt weiter (zuletzt rund −20%), was die Industrie belastet. Gegenargument: Pekinger Jahresend-Stützen könnten den Wert knapp halten. Kleine, unsichere Wette.",
-    "richtung": "niedriger",
-    "wennHoeher": "Über 49,5 oder zurück an 50 → etwas Rückenwind für Aussie/Kiwi und die Risiko-Stimmung zum Jahresstart.",
-    "wennNiedriger": "Klar unter 49,5 → bestätigt die China-Schwäche, belastet die Rohstoff-Währungen."
-   },
-   {
-    "event": "US Chicago-Einkaufsmanager-Index Dezember",
-    "termin": "Mittwoch 30.12., 15:45 Wiener Zeit",
-    "prognoseMarkt": "Konsens: 55,9 (Wachstum).",
-    "meineEinschaetzung": "Ich neige leicht zu einem Tick ÜBER dem Konsens. Konkreter Grund: Der US-Aktivitäts-Lauf war zuletzt robust (starkes Sommer-Wachstum +4,3%, Industrie-Stimmungen über Konsens). Ehrlich: Dieser regionale Index ist stark schwankend, deshalb nur eine kleine Wette.",
+    "event": "US-Jobbericht (Non-Farm Payrolls) Dezember",
+    "termin": "Freitag 8.1., 14:30 Wiener Zeit",
+    "prognoseMarkt": "Konsens: +67.000 neue Stellen (Vormonat −6.000).",
+    "meineEinschaetzung": "Ich neige leicht ÜBER den Konsens. Konkreter Grund: Die wöchentlichen Erstanträge auf Arbeitslosenhilfe blieben über den Jahreswechsel niedrig (fester Arbeitsmarkt), und der November-Wert (−6k) war ein Ausreißer, der erfahrungsgemäß zur Mitte zurückkehrt. Bewusst tippe ich NICHT auf „erneut schwach“ (eigene Lehre: nach einem Ausreißer-Tief nicht auf „niedriger“ setzen). Ehrlich: kleine, unsichere Wette – der Unterbau (Erwerbsquote, Abwärts-Revisionen) kühlt, ein Untertreffer ist gut möglich.",
     "richtung": "hoeher",
-    "wennHoeher": "Über 55,9 → stützt die Erzählung der starken US-Konjunktur und damit die Falken-Fed-Wette.",
-    "wennNiedriger": "Deutlich unter 55,9 → erster Riss im starken US-Aktivitätsbild."
+    "wennHoeher": "Deutlich über +67.000 → festigt den festen Arbeitsmarkt und die Januar-Zinserhöhungs-Wette, stützt den Dollar.",
+    "wennNiedriger": "Schwach oder erneut negativ → der erste echte Riss; die sehr vollen Dollar-Wetten könnten kippen (Gegenbewegung)."
    },
    {
-    "event": "US Erstanträge auf Arbeitslosenhilfe",
-    "termin": "Donnerstag 31.12., 14:30 Wiener Zeit",
-    "prognoseMarkt": "Konsens: 190.000.",
-    "meineEinschaetzung": "Ich erwarte den Wert nahe dem Konsens. Konkreter Grund: Der US-Arbeitsmarkt ist weiter robust, die Erstanträge liegen seit Wochen niedrig. Einschränkung: Zum Jahreswechsel sind die Zahlen saisonal verrauscht und schwer zu glätten – ein einmaliger Ausreißer in die eine oder andere Richtung ist gut möglich.",
+    "event": "Euro-Inflation Vorab-Schätzung (Dezember)",
+    "termin": "Mittwoch 6.1., 11:00 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 3,7% im Jahr (unverändert zum Vormonat).",
+    "meineEinschaetzung": "Ich erwarte sie nahe dem Konsens bei 3,7% – es gibt keinen neuen Treiber, und die Energie-Basiseffekte heben sich grob auf. Einschränkung: Vorab-Schätzungen landen oft einen Tick daneben, und das feste Öl (Brent rund 90 Dollar) ist ein leichtes Aufwärtsrisiko.",
     "richtung": "wie_erwartet",
-    "wennHoeher": "Deutlich über 190.000 → erster Hinweis auf einen kühleren Arbeitsmarkt, leicht dollar-dämpfend.",
-    "wennNiedriger": "Klar unter 190.000 → bestätigt den festen Arbeitsmarkt, stützt die Falken-Fed-Wette."
+    "wennHoeher": "Über 3,7% → bestätigt die klebende Euro-Teuerung, stützt den Euro etwas gegen den Zinsnachteil.",
+    "wennNiedriger": "Unter 3,7% → Entspannungssignal für die Europäische Zentralbank, leicht euro-dämpfend."
+   },
+   {
+    "event": "US-Industrie-Stimmung (ISM Manufacturing) Dezember",
+    "termin": "Dienstag 5.1., 16:00 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 55,0 (Vormonat 55,4).",
+    "meineEinschaetzung": "Ich neige leicht UNTER den Konsens. Konkreter Grund: Die regionale Chicago-Industrie-Stimmung fiel diese Woche überraschend auf 53,9 – ein früher Hinweis, dass die starke US-Industrie etwas abkühlt. Einschränkung: Chicago und die landesweite ISM laufen nicht immer gleich, die Reihe ist volatil – kleine Wette.",
+    "richtung": "niedriger",
+    "wennHoeher": "Über 55,0 → die starke US-Industrie hält, stützt die Falken-Fed-Wette und den Dollar.",
+    "wennNiedriger": "Unter 55,0 → bestätigt den Chicago-Riss, erster Dämpfer für das starke US-Aktivitätsbild."
+   },
+   {
+    "event": "US-Dienstleistungs-Stimmung (ISM Services) Dezember",
+    "termin": "Donnerstag 7.1., 16:00 Wiener Zeit",
+    "prognoseMarkt": "Konsens: 55,0 (Vormonat 55,8).",
+    "meineEinschaetzung": "Ich neige leicht ÜBER den Konsens. Konkreter Grund: Die Dienstleistungen waren in diesem Zyklus der robustere Teil der US-Wirtschaft, und ein fester Arbeitsmarkt stützt die Nachfrage – den erwarteten leichten Rückgang halte ich für etwas zu pessimistisch. Bewusst anders als meine Industrie-Prognose (Zwei-Geschwindigkeiten-Bild: Fabriken kühlen, Dienstleistungen halten). Kleine Wette, volatile Reihe.",
+    "richtung": "hoeher",
+    "wennHoeher": "Über 55,0 → der Konsummotor läuft, stützt die Erzählung der robusten US-Wirtschaft und den Dollar.",
+    "wennNiedriger": "Unter 55,0 → auch die Dienstleistungen kühlen, das zweite Standbein der US-Stärke bröckelt."
    }
   ],
   "lehren": [
-   "Kern-PCE-Prognose: Ich tippte leicht über dem Konsens (+0,3%). Im Monat kam exakt +0,2% (unrundiert 0,25% vs. Konsens 0,23% – haarscharf drüber, gerundet aber auf Linie) → auf der gerundeten Monatszahl DANEBEN. Qualitativ war der zähe Kern richtig (Jahr auf 3,4% = 3-Jahres-Hoch gestiegen), aber die konkrete Richtungswette gegen den Konsens trug nicht. Maßstab bleibt strikt die Monatszahl.",
-   "US-BIP Q3 endgültig: `wie_erwartet` (+4,3%) exakt getroffen ✓ – Endschätzungen waren wie erwartet stabil.",
-   "US-Auftragseingänge langlebige Güter: `wie_erwartet` DANEBEN ✗ – kamen −1,6% statt rund −0,7% Konsens (Transport-getrieben, ohne Transport nur −0,2%). Diese Reihe ist notorisch sprunghaft; eine `wie_erwartet`-Wette auf einen so volatilen Punktwert ist riskant.",
-   "Ehrlich: In einer Weihnachts-Dünnwoche mit 3 bewertbaren Zahlen (1 klar getroffen = BIP) sagt die Bilanz wenig. Der Gesamt-Track bleibt Münzwurf – keine belegte Treffsicherheit, Scores bewusst klein gehalten.",
-   "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
+   "China-Fabrik-Stimmung `niedriger` DANEBEN ✗ – kam 49,5, exakt auf Konsens (stabilisierte sich knapp unter 50, fiel nicht darunter). Qualitativ richtig (China-Schwäche hält an, 3. Monat unter 50), aber die Richtungswette gegen den Konsens trug nicht.",
+   "US Chicago-Industrie-Stimmung `hoeher` DANEBEN ✗ – kam 53,9, deutlich UNTER Konsens 55,9 (Gegenrichtung). Die Wette auf „robuste US-Aktivität“ ging nach hinten los; tatsächlich ein erster Riss im starken Bild. Lehre: Diese regionale Reihe ist sehr sprunghaft, und ich habe den starken Aktivitäts-Lauf überschrieben.",
+   "US-Erstanträge `wie_erwartet` – nicht bewertbar (im Feiertags-Lauf kein Ist-Wert gefüllt; blieben laut Lage niedrig, aber ohne Zahl).",
+   "Ehrlich: 0 von 2 bewertbaren Zahlen in einer Jahreswechsel-Dünnwoche → sagt fast nichts. Der Gesamt-Track bleibt Münzwurf (Wochen-Wette 13/26 = 50%, Zufallsband [8,18], nicht vom Zufall unterscheidbar); Scores bewusst klein gehalten.",
+   "Meta-Lehre gegenüber Weihnachten: In der Vorwoche notierte ich „Dollar stieg NICHT weiter = Momentum erschöpft“. Diese Woche brach er doch weiter aus – MIT echtem Zins-Bein (Falken-Protokoll, US-Kurzzins stärkster Steiger, weiteres Hike-Repricing). Lehre: Einen Trend nicht für erschöpft erklären, nur weil er über einen dünnen Feiertag pausiert; das Zins-Repricing hatte noch Luft.",
+   "Klumpen-Hinweis: Alle 7 Dollar-Paare zeigen dollar-stark – im Kern EINE Wette. Vertretbar, weil es ein echtes Zins-/Falken-Regime ist, aber bewusst klein gehalten und teils gelöst: Pfund-Schwäche ebbte ab (Zins stieg, Shorts gedeckt → am wenigsten negativ), USD/JPY weniger gedeckelt (Yen-Kauf-Wette aufgelöst), USD/CAD mit großem Loonie-Short als Rückschlag-Reserve."
   ],
   "tagesnews": {
    "stand": "2027-01-01",
    "wochentag": "Freitag",
-   "tenor": "Neujahr, die Börsen sind weltweit geschlossen. Der Dollar beendete das Jahr auf einem Mehr-Monats-Hoch, getrieben von der fast sicheren US-Zinserhöhung Ende Januar.",
+   "tenor": "Neujahr — die Börsen sind weltweit geschlossen; der Dollar geht auf einem Mehr-Monats-Hoch ins neue Jahr, getrieben von der fast sicheren US-Zinserhöhung Ende Januar.",
    "heute": [
     "🗓️ Neujahr: Die Börsen sind weltweit geschlossen, es gibt keine Wirtschaftsdaten. Ein ruhiger Start ins neue Jahr.",
-    "💵 Jahreswechsel-Bild: Der Dollar ist zum Jahresende kräftig gestiegen (Dollar-Index rund 107,5, neues Mehr-Monats-Hoch, gut 1 Prozent in der Woche). Treiber ist fast nur die Zinserwartung: Die Wette auf eine US-Zinserhöhung am 27. Januar hat sich weiter verstärkt, die Renditen langer US-Anleihen liegen über 5,2 Prozent.",
-    "🥇 Gegenprobe: Gold fiel weiter (rund 3.585 Dollar, −1,7 Prozent in der Woche) – schwach trotz und gerade wegen des starken Dollars. Zugleich kroch etwas Nervosität zurück: Das Angstbarometer sprang um rund 19 Prozent auf knapp 18, von der Feiertagsruhe kommend.",
-    "📅 Ausblick erste Januar-Woche: Di US-Industrie-Stimmung, Mi Euro-Inflation (erwartet 3,7 Prozent), Do US-Dienstleistungs-Stimmung + China-Außenhandel, Fr der US-Jobbericht (erwartet nur +67.000) – der erste große Test vor der Januar-Zinsentscheidung."
+    "💵 Jahreswechsel-Bild: Der Dollar ist zum Jahresende kräftig gestiegen (Dollar-Index rund 107,5, neues Mehr-Monats-Hoch, gut 1 Prozent in der Woche). Treiber ist fast nur die Zinserwartung: Das Protokoll der Dezember-Sitzung (Mittwoch) bestätigte den harten Kurs, die Wette auf eine US-Zinserhöhung am 27. Januar hat sich weiter verstärkt, die Renditen langer US-Anleihen liegen über 5,2 Prozent.",
+    "🥇 Gegenprobe: Gold fiel weiter (rund 3.589 Dollar, −1,6 Prozent in der Woche) – schwach trotz und gerade wegen des starken Dollars. Zugleich kroch etwas Nervosität zurück: Das Angstbarometer sprang um rund 19 Prozent auf knapp 18, aus der Feiertagsruhe kommend.",
+    "📅 Ausblick erste Januar-Woche: Di US-Industrie-Stimmung, Mi Euro-Inflation (erwartet 3,7 Prozent), Do US-Dienstleistungs-Stimmung + China-Außenhandel, Fr der US-Jobbericht (erwartet +67.000 nach −6.000) – der erste große Test vor der Januar-Zinsentscheidung."
    ],
    "gestern": [
-    "🇨🇳 Chinas offizielle Fabrik-Stimmung kam am 31.12. bei 49,5 (leicht hoch von 49,4) – dritter Monat ganz knapp unter der Wachstumsschwelle, aber genau wie erwartet; die Dienstleistungen stabilisierten sich bei 50,0. Die Binnennachfrage bleibt Chinas Schwachstelle.",
-    "🇺🇸 Die US-Erstanträge auf Arbeitslosenhilfe blieben an Silvester niedrig – der Arbeitsmarkt wirkt weiter fest, passend zur harten Zinslinie der Notenbank.",
-    "💷 Das Pfund blieb der Wochenverlierer der Vorwochen (Nachwirkung der überraschend ausgebliebenen Zinserhöhung der Bank von England); die große Yen-Wette vieler Spekulanten hat sich über den Jahreswechsel fast vollständig aufgelöst – das senkt das Risiko einer plötzlichen Yen-Gegenbewegung."
+    "🇨🇳 Chinas offizielle Fabrik-Stimmung kam am 31.12. bei 49,5 – dritter Monat ganz knapp unter der Wachstumsschwelle, aber genau wie erwartet; die Dienstleistungen stabilisierten sich bei 50,0. Die Binnennachfrage bleibt Chinas Schwachstelle.",
+    "🇺🇸 Erster kleiner Riss: Die regionale Chicago-Industrie-Stimmung fiel auf 53,9 – deutlich unter die erwarteten 55,9. Die US-Erstanträge auf Arbeitslosenhilfe blieben an Silvester niedrig (fester Arbeitsmarkt).",
+    "💷 Das Pfund ist nicht mehr der klare Verlierer: Sein Zinsvorsprung stieg diese Woche wieder, und große Spekulanten deckten ihre Pfund-Short-Wetten kräftig ein. Die große Yen-Wette vieler Spekulanten hat sich über den Jahreswechsel fast vollständig aufgelöst – das senkt das Risiko einer plötzlichen Yen-Gegenbewegung."
    ]
   }
  },
@@ -3895,93 +3923,93 @@ window.MAKRO_DATA = {
    "tiltGesamt": -8,
    "score": -11,
    "cotExtrem": "erhoeht",
-   "treiber": "Starker Dollar nach dem Feiertags-Ausbruch; der Euro-Zinsnachteil überwiegt den milden Rückenwind aus Zentralbank-Erhöhung und Risikofreude.",
+   "treiber": "Starker Dollar mit frischem Zins-Bein gegen einen Euro, dessen Kurzzins als einziger (knapp) fiel = klarster Zins-Verlierer der Woche. Die vollen Euro-Shorts (Rückschlag-Reserve) federn leicht ab.",
    "istCross": false
   },
   {
    "paar": "GBP/USD",
-   "baseScore": -5,
+   "baseScore": -2,
    "tiltCot": -1,
    "tiltZins": -3,
    "tiltGesamt": -4,
-   "score": -9,
+   "score": -6,
    "cotExtrem": null,
-   "treiber": "Eigene Pfund-Schwäche: als einzige Währung fiel ihr Zinsvorsprung weiter (Bank von England hält überraschend), dazu starker Dollar.",
+   "treiber": "Vor allem Dollar-Stärke – die eigene Pfund-Schwäche ebbte ab (Kurzzins stieg wieder, Shorts kräftig gedeckt). Deshalb bewusst der am wenigsten negative der Nicht-Dollar-Blöcke.",
    "istCross": false
   },
   {
    "paar": "USD/JPY",
-   "baseScore": 2,
+   "baseScore": 3,
    "tiltCot": 0,
    "tiltZins": 4,
    "tiltGesamt": 4,
-   "score": 6,
+   "score": 7,
    "cotExtrem": null,
-   "treiber": "Dollar-Zins-Wette zieht oben; gedeckelt, weil der Yen-Kurzzins diese Woche spürbar stieg (Bank-von-Japan-Kurs) und die überfüllte Yen-Kauf-Wette abgebaut wurde (Rückschlag-Risiko gesunken).",
+   "treiber": "Dollar-Zins-Wette zieht oben; weniger gedeckelt als zuletzt, weil sich die überfüllte Yen-Kauf-Wette fast vollständig aufgelöst hat (Rückschlag-Risiko beim Yen gesunken). Gegenkraft bleibt die Zins-Erhöhung der Bank von Japan.",
    "istCross": false
   },
   {
    "paar": "AUD/USD",
-   "baseScore": -2,
+   "baseScore": -3,
    "tiltCot": -5,
    "tiltZins": -4,
    "tiltGesamt": -9,
-   "score": -11,
+   "score": -12,
    "cotExtrem": null,
-   "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil der Aussie-Kurzzins am stärksten stieg und Chinas Fabrik-Daten wie erwartet kamen (Gesamtindex Halbjahreshoch).",
+   "treiber": "Starker Dollar gegen den Aussie; leicht abgefedert, weil Chinas Fabrik-Daten wie erwartet kamen (keine Verschlechterung) und der Aussie-Short als Reserve drin ist.",
    "istCross": false
   },
   {
    "paar": "USD/CAD",
-   "baseScore": 6,
+   "baseScore": 4,
    "tiltCot": 5,
    "tiltZins": 4,
    "tiltGesamt": 9,
-   "score": 15,
+   "score": 13,
    "cotExtrem": null,
-   "treiber": "Starker Dollar + schwaches Öl (rund −5% Woche, Brent) + schwächstes kanadisches Zins-Momentum = klarster Dollar-Long. Gedeckelt, weil der Markt schon stark short Loonie ist (Rückschlag-Reserve).",
+   "treiber": "Starker Dollar + kein Öl-Rückenwind (flach) + Senkungs-Spielraum der Bank von Kanada. Gedeckelt, weil der Markt mit Abstand am stärksten short Loonie ist = Rückschlag-Reserve (transparente Spannung).",
    "istCross": false
   },
   {
    "paar": "USD/CHF",
-   "baseScore": 5,
+   "baseScore": 4,
    "tiltCot": 4,
    "tiltZins": 3,
    "tiltGesamt": 7,
-   "score": 12,
+   "score": 11,
    "cotExtrem": null,
-   "treiber": "Dollar gewinnt das Rennen nach dem Ausbruch; dem Franken fehlt bei voller Risikofreude und Null-Zins jeder Antrieb.",
+   "treiber": "Dollar gewinnt das Hafen-Rennen; dem Franken fehlt bei Null-Zins der Antrieb. Die wieder leicht gestiegene Nervosität gibt dem Franken nur einen kleinen Hafen-Bid zurück.",
    "istCross": false
   },
   {
    "paar": "NZD/USD",
-   "baseScore": -3,
+   "baseScore": -4,
    "tiltCot": -5,
    "tiltZins": -6,
    "tiltGesamt": -11,
-   "score": -14,
+   "score": -15,
    "cotExtrem": null,
-   "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb; voller Short federt den Abwärtsdruck leicht ab.",
+   "treiber": "Starker Dollar gegen einen Kiwi ohne eigenen Antrieb, dessen Kurzzins diese Woche sogar leicht fiel. Der volle Short federt den Abwärtsdruck leicht ab.",
    "istCross": false
   },
   {
    "paar": "EUR/GBP",
-   "baseScore": 3,
+   "baseScore": 1,
    "tiltCot": -1,
    "tiltZins": -3,
    "tiltGesamt": -4,
-   "score": -1,
+   "score": -3,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
   },
   {
    "paar": "EUR/JPY",
-   "baseScore": 0,
+   "baseScore": 1,
    "tiltCot": -2,
    "tiltZins": -2,
    "tiltGesamt": -4,
-   "score": -4,
+   "score": -3,
    "cotExtrem": "erhoeht",
    "treiber": "",
    "istCross": true
@@ -4010,11 +4038,11 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2027-01-01T13:21:13.421Z",
+  "stand": "2027-01-01T14:13:42.922Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
-  "gefunden": 111,
+  "gefunden": 115,
   "gewertet": 50,
-  "nichtWertbar": 61,
+  "nichtWertbar": 65,
   "treffer": 23,
   "quote": 46,
   "zinsentscheide": {
@@ -4554,7 +4582,7 @@ window.MAKRO_DATA = {
   "treffer": 110,
   "gesamt": 231,
   "quote": 48,
-  "wochenErfasst": 27,
+  "wochenErfasst": 28,
   "proPaar": {
    "USD/JPY": {
     "treffer": 9,

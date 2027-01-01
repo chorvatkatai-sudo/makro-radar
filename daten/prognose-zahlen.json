@@ -1,9 +1,9 @@
 {
-  "stand": "2027-01-01T13:21:13.421Z",
+  "stand": "2027-01-01T14:13:42.922Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
-  "gefunden": 111,
+  "gefunden": 115,
   "gewertet": 50,
-  "nichtWertbar": 61,
+  "nichtWertbar": 65,
   "treffer": 23,
   "quote": 46,
   "zinsentscheide": {

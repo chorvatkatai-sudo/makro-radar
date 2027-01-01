@@ -167,24 +167,19 @@
     "Klumpen-Hinweis beachtet: 5 von 7 Dollar-Paaren zeigen dollar-stark, aber bewusst gelöst – Pfund eigene Schwäche (Bank von England + einziger fallender Zinsvorsprung), Loonie Öl-Schwäche + voller Short, USD/JPY gedeckelt (Yen-Kauf-Wetten bauen sich wieder auf = Rückschlag-Risiko)."
   ],
   "tagesnews": {
-    "stand": "2026-12-31",
-    "wochentag": "Donnerstag",
-    "tenor": "Der Dollar klettert zum Jahresende auf ein neues Hoch: Das Protokoll der US-Notenbank klang hart gegen die Inflation, eine Januar-Zinserhöhung gilt jetzt als fast sicher.",
+    "stand": "2027-01-01",
+    "wochentag": "Freitag",
+    "tenor": "Neujahr, die Börsen sind weltweit geschlossen. Der Dollar beendete das Jahr auf einem Mehr-Monats-Hoch, getrieben von der fast sicheren US-Zinserhöhung Ende Januar.",
     "heute": [
-      "🇨🇳 Chinas offizielle Fabrik-Stimmung (Industrie-Einkaufsmanagerindex) kam bei 49,5 – dritter Monat ganz leichter Schrumpfung, aber genau wie erwartet. Dienstleistungen und Gesamtindex zogen dagegen auf ein Halbjahreshoch an (Dienstleistungen 50,0). Unterm Strich: Die Fabriken schrumpfen nur noch knapp, die Binnennachfrage bleibt die Schwachstelle.",
-      "🇺🇸 Heute Nachmittag (14:30 Wien) die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe (erwartet rund 190.000) – die einzige nennenswerte US-Zahl an Silvester.",
-      "🗓️ Die Märkte fahren das Jahr herunter; morgen (Neujahr) bleiben die Börsen weltweit geschlossen. Erst ab Januar kommen wieder die großen Zahlen – die nächste US-Notenbank-Sitzung ist am 27. Januar.",
-      "💵 Der Dollar steht über 107 (Mehr-Monats-Hoch), Gold rutschte weiter unter 3.550 Dollar (eine harte Notenbank drückt es), Bitcoin erholte sich über 50.000. Vorsicht bleibt: Sehr viele setzen schon auf einen starken Dollar – dreht es, kann es schnell zurückgehen."
+      "🗓️ Neujahr: Die Börsen sind weltweit geschlossen, es gibt keine Wirtschaftsdaten. Ein ruhiger Start ins neue Jahr.",
+      "💵 Jahreswechsel-Bild: Der Dollar ist zum Jahresende kräftig gestiegen (Dollar-Index rund 107,5, neues Mehr-Monats-Hoch, gut 1 Prozent in der Woche). Treiber ist fast nur die Zinserwartung: Die Wette auf eine US-Zinserhöhung am 27. Januar hat sich weiter verstärkt, die Renditen langer US-Anleihen liegen über 5,2 Prozent.",
+      "🥇 Gegenprobe: Gold fiel weiter (rund 3.585 Dollar, −1,7 Prozent in der Woche) – schwach trotz und gerade wegen des starken Dollars. Zugleich kroch etwas Nervosität zurück: Das Angstbarometer sprang um rund 19 Prozent auf knapp 18, von der Feiertagsruhe kommend.",
+      "📅 Ausblick erste Januar-Woche: Di US-Industrie-Stimmung, Mi Euro-Inflation (erwartet 3,7 Prozent), Do US-Dienstleistungs-Stimmung + China-Außenhandel, Fr der US-Jobbericht (erwartet nur +67.000) – der erste große Test vor der Januar-Zinsentscheidung."
     ],
     "gestern": [
-      "🇺🇸 Das gestern Abend veröffentlichte Protokoll der US-Notenbank klang hart: Der Fortschritt beim Senken der Inflation stockt. Der Markt preist die Januar-Zinserhöhung nun noch fester ein (die eingepreiste Zins-Erwartung sprang über die Woche kräftig nach oben).",
-      "🇺🇸 Das Chicagoer Konjunkturbarometer fiel überraschend auf 53,9 und verfehlte die Erwartung (rund 56) – die US-Konjunktur kühlt ab. Trotzdem stieg der Dollar, weil das harte Fed-Protokoll die Oberhand behielt.",
-      "📊 Zum Jahreswechsel stieg die Nervosität leicht (Angst-Barometer von rund 15 auf 17), bleibt aber niedrig = Risikofreude weitgehend intakt. Öl war über die Woche schwach (Sorte Brent rund 86 Dollar, rund 5% tiefer) – das nimmt dem kanadischen Dollar Rückenwind."
-    ],
-    "ausblick": [
-      "🗓️ Mit dem Jahreswechsel endet die Dünn-Phase: Ab der ersten Januarwoche kommen wieder die großen Zahlen (unter anderem der US-Jobbericht).",
-      "🇺🇸 Die nächste US-Notenbank-Sitzung ist erst am 27. Januar 2027 – bis dahin tragen vor allem die Januar-Zinswette und das Öl den Dollar.",
-      "🎆 Fr 1.1. Neujahr: Börsen weltweit geschlossen."
+      "🇨🇳 Chinas offizielle Fabrik-Stimmung kam am 31.12. bei 49,5 (leicht hoch von 49,4) – dritter Monat ganz knapp unter der Wachstumsschwelle, aber genau wie erwartet; die Dienstleistungen stabilisierten sich bei 50,0. Die Binnennachfrage bleibt Chinas Schwachstelle.",
+      "🇺🇸 Die US-Erstanträge auf Arbeitslosenhilfe blieben an Silvester niedrig – der Arbeitsmarkt wirkt weiter fest, passend zur harten Zinslinie der Notenbank.",
+      "💷 Das Pfund blieb der Wochenverlierer der Vorwochen (Nachwirkung der überraschend ausgebliebenen Zinserhöhung der Bank von England); die große Yen-Wette vieler Spekulanten hat sich über den Jahreswechsel fast vollständig aufgelöst – das senkt das Risiko einer plötzlichen Yen-Gegenbewegung."
     ]
   }
 }

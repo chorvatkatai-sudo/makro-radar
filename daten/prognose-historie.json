@@ -3069,7 +3069,78 @@
         }
       },
       "mitMarktOverlay": true,
-      "auswertung": null
+      "auswertung": {
+        "treffer": 9,
+        "gesamt": 11,
+        "quote": 82,
+        "details": {
+          "EUR/USD": {
+            "score": -6,
+            "moveProzent": -0.86,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "GBP/USD": {
+            "score": -14,
+            "moveProzent": -0.58,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/JPY": {
+            "score": 4,
+            "moveProzent": 0.01,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "AUD/USD": {
+            "score": -8,
+            "moveProzent": -0.29,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/CAD": {
+            "score": 10,
+            "moveProzent": 0.59,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "USD/CHF": {
+            "score": 10,
+            "moveProzent": 0.56,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "NZD/USD": {
+            "score": -11,
+            "moveProzent": -0.72,
+            "treffer": true,
+            "basisTreffer": true
+          },
+          "EUR/GBP": {
+            "score": 8,
+            "moveProzent": -0.28,
+            "treffer": false,
+            "basisTreffer": false
+          },
+          "EUR/JPY": {
+            "score": -2,
+            "moveProzent": -0.85,
+            "treffer": true,
+            "basisTreffer": false
+          },
+          "AUD/NZD": {
+            "score": 2,
+            "moveProzent": 0.43,
+            "treffer": true
+          },
+          "EUR/CHF": {
+            "score": 4,
+            "moveProzent": -0.3,
+            "treffer": false,
+            "basisTreffer": false
+          }
+        }
+      }
     },
     {
       "woche": "2027-01-04",

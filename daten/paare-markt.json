@@ -1,5 +1,5 @@
 {
-  "stand": "2027-01-01T14:13:42.911Z",
+  "stand": "2027-01-02T11:54:03.600Z",
   "ausBriefing": "2027-01-01",
   "overlayAktiv": true,
   "paare": [
@@ -29,9 +29,9 @@
       "paar": "USD/JPY",
       "baseScore": 3,
       "tiltCot": 0,
-      "tiltZins": 4,
-      "tiltGesamt": 4,
-      "score": 7,
+      "tiltZins": 3,
+      "tiltGesamt": 3,
+      "score": 6,
       "cotExtrem": null,
       "treiber": "Dollar-Zins-Wette zieht oben; weniger gedeckelt als zuletzt, weil sich die überfüllte Yen-Kauf-Wette fast vollständig aufgelöst hat (Rückschlag-Risiko beim Yen gesunken). Gegenkraft bleibt die Zins-Erhöhung der Bank von Japan.",
       "istCross": false
@@ -51,9 +51,9 @@
       "paar": "USD/CAD",
       "baseScore": 4,
       "tiltCot": 5,
-      "tiltZins": 4,
-      "tiltGesamt": 9,
-      "score": 13,
+      "tiltZins": 3,
+      "tiltGesamt": 8,
+      "score": 12,
       "cotExtrem": null,
       "treiber": "Starker Dollar + kein Öl-Rückenwind (flach) + Senkungs-Spielraum der Bank von Kanada. Gedeckelt, weil der Markt mit Abstand am stärksten short Loonie ist = Rückschlag-Reserve (transparente Spannung).",
       "istCross": false
@@ -62,9 +62,9 @@
       "paar": "USD/CHF",
       "baseScore": 4,
       "tiltCot": 4,
-      "tiltZins": 3,
-      "tiltGesamt": 7,
-      "score": 11,
+      "tiltZins": 4,
+      "tiltGesamt": 8,
+      "score": 12,
       "cotExtrem": null,
       "treiber": "Dollar gewinnt das Hafen-Rennen; dem Franken fehlt bei Null-Zins der Antrieb. Die wieder leicht gestiegene Nervosität gibt dem Franken nur einen kleinen Hafen-Bid zurück.",
       "istCross": false

@@ -1,5 +1,5 @@
 {
-  "stand": "2027-01-01T13:21:12.954Z",
+  "stand": "2027-01-02T11:54:03.278Z",
   "kurse": {
     "DXY": {
       "name": "US-Dollar-Index",
@@ -249,12 +249,11 @@
       "name": "Bitcoin",
       "einheit": "$",
       "typ": "krypto",
-      "wert": 49457.08,
+      "wert": 47101.57,
       "tagProzent": 0,
-      "wocheProzent": 1,
+      "wocheProzent": -1.94,
       "renditeDelta": false,
       "verlauf": [
-        47602.06,
         47585.77,
         45696.64,
         44234.39,
@@ -274,8 +273,9 @@
         48033.08,
         49938.2,
         49323.19,
-        49457.08,
-        49457.08
+        47345.85,
+        47101.57,
+        47101.57
       ]
     },
     "FEDFUT": {
@@ -404,39 +404,39 @@
     }
   },
   "zinsen2j": {
-    "stand": "2027-01-01",
+    "stand": "2027-01-02",
     "werte": {
       "USD": {
         "wert": 4.983,
-        "wocheDelta": 0.14
+        "wocheDelta": 0.12
       },
       "EUR": {
         "wert": 3.063,
-        "wocheDelta": -0.006
+        "wocheDelta": -0.023
       },
       "GBP": {
         "wert": 4.72,
-        "wocheDelta": 0.069
+        "wocheDelta": 0.056
       },
       "JPY": {
         "wert": 1.92,
-        "wocheDelta": 0.047
+        "wocheDelta": 0.036
       },
       "AUD": {
         "wert": 4.626,
-        "wocheDelta": 0.037
+        "wocheDelta": 0.023
       },
       "CAD": {
         "wert": 3.332,
-        "wocheDelta": 0.05
+        "wocheDelta": 0.052
       },
       "CHF": {
         "wert": 0.282,
-        "wocheDelta": 0.054
+        "wocheDelta": 0.019
       },
       "NZD": {
         "wert": 3.908,
-        "wocheDelta": -0.022
+        "wocheDelta": -0.027
       }
     },
     "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"

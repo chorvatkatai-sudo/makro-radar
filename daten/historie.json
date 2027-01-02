@@ -29690,6 +29690,16 @@
       "vorher": "",
       "actual": null,
       "notiz": null
+    },
+    "2027-01-02T09:00:00-05:00|USD|President Trump Speaks": {
+      "datum": "2027-01-02T09:00:00-05:00",
+      "land": "USD",
+      "titel": "President Trump Speaks",
+      "impact": "Medium",
+      "prognose": "",
+      "vorher": "",
+      "actual": null,
+      "notiz": null
     }
   }
 }

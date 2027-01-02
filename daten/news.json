@@ -1,11 +1,23 @@
 {
-  "stand": "2027-01-01T13:21:13.410Z",
+  "stand": "2027-01-02T11:54:03.597Z",
   "quellen": [
     "ForexLive",
     "FXStreet",
     "Fed"
   ],
   "eintraege": [
+    {
+      "quelle": "ForexLive",
+      "titel": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+      "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+      "datum": "2027-01-02T00:17:06.000Z"
+    },
+    {
+      "quelle": "ForexLive",
+      "titel": "Trump expected to authorize more strikes on Iran - report",
+      "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+      "datum": "2027-01-01T22:36:56.000Z"
+    },
     {
       "quelle": "ForexLive",
       "titel": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -71,18 +83,6 @@
       "titel": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "datum": "2026-12-30T19:00:00.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "European stocks rise as US stocks slide",
-      "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
-      "datum": "2026-12-30T17:11:24.000Z"
-    },
-    {
-      "quelle": "ForexLive",
-      "titel": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
-      "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
-      "datum": "2026-12-30T15:37:40.000Z"
     },
     {
       "quelle": "Fed",

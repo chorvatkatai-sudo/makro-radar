@@ -1,5 +1,5 @@
 window.MAKRO_DATA = {
- "erstellt": "2027-01-01T14:13:42.922Z",
+ "erstellt": "2027-01-02T11:54:04.623Z",
  "wochenStart": "2026-12-27",
  "events": [
   {
@@ -340,6 +340,15 @@ window.MAKRO_DATA = {
    "country": "USD",
    "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
+   "forecast": "",
+   "previous": "",
+   "actual": null
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
    "forecast": "",
    "previous": "",
    "actual": null
@@ -3465,7 +3474,7 @@ window.MAKRO_DATA = {
   ]
  },
  "marktdaten": {
-  "stand": "2027-01-01T13:21:12.954Z",
+  "stand": "2027-01-02T11:54:03.278Z",
   "kurse": {
    "DXY": {
     "name": "US-Dollar-Index",
@@ -3715,12 +3724,11 @@ window.MAKRO_DATA = {
     "name": "Bitcoin",
     "einheit": "$",
     "typ": "krypto",
-    "wert": 49457.08,
+    "wert": 47101.57,
     "tagProzent": 0,
-    "wocheProzent": 1,
+    "wocheProzent": -1.94,
     "renditeDelta": false,
     "verlauf": [
-     47602.06,
      47585.77,
      45696.64,
      44234.39,
@@ -3740,8 +3748,9 @@ window.MAKRO_DATA = {
      48033.08,
      49938.2,
      49323.19,
-     49457.08,
-     49457.08
+     47345.85,
+     47101.57,
+     47101.57
     ]
    },
    "FEDFUT": {
@@ -3870,39 +3879,39 @@ window.MAKRO_DATA = {
    }
   },
   "zinsen2j": {
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "werte": {
     "USD": {
      "wert": 4.983,
-     "wocheDelta": 0.14
+     "wocheDelta": 0.12
     },
     "EUR": {
      "wert": 3.063,
-     "wocheDelta": -0.006
+     "wocheDelta": -0.023
     },
     "GBP": {
      "wert": 4.72,
-     "wocheDelta": 0.069
+     "wocheDelta": 0.056
     },
     "JPY": {
      "wert": 1.92,
-     "wocheDelta": 0.047
+     "wocheDelta": 0.036
     },
     "AUD": {
      "wert": 4.626,
-     "wocheDelta": 0.037
+     "wocheDelta": 0.023
     },
     "CAD": {
      "wert": 3.332,
-     "wocheDelta": 0.05
+     "wocheDelta": 0.052
     },
     "CHF": {
      "wert": 0.282,
-     "wocheDelta": 0.054
+     "wocheDelta": 0.019
     },
     "NZD": {
      "wert": 3.908,
-     "wocheDelta": -0.022
+     "wocheDelta": -0.027
     }
    },
    "quelle": "TradingView-Scanner (2J-Staatsanleihen, EUR=DE); Fallbacks: Yahoo/ECB/BoC"
@@ -3941,9 +3950,9 @@ window.MAKRO_DATA = {
    "paar": "USD/JPY",
    "baseScore": 3,
    "tiltCot": 0,
-   "tiltZins": 4,
-   "tiltGesamt": 4,
-   "score": 7,
+   "tiltZins": 3,
+   "tiltGesamt": 3,
+   "score": 6,
    "cotExtrem": null,
    "treiber": "Dollar-Zins-Wette zieht oben; weniger gedeckelt als zuletzt, weil sich die überfüllte Yen-Kauf-Wette fast vollständig aufgelöst hat (Rückschlag-Risiko beim Yen gesunken). Gegenkraft bleibt die Zins-Erhöhung der Bank von Japan.",
    "istCross": false
@@ -3963,9 +3972,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CAD",
    "baseScore": 4,
    "tiltCot": 5,
-   "tiltZins": 4,
-   "tiltGesamt": 9,
-   "score": 13,
+   "tiltZins": 3,
+   "tiltGesamt": 8,
+   "score": 12,
    "cotExtrem": null,
    "treiber": "Starker Dollar + kein Öl-Rückenwind (flach) + Senkungs-Spielraum der Bank von Kanada. Gedeckelt, weil der Markt mit Abstand am stärksten short Loonie ist = Rückschlag-Reserve (transparente Spannung).",
    "istCross": false
@@ -3974,9 +3983,9 @@ window.MAKRO_DATA = {
    "paar": "USD/CHF",
    "baseScore": 4,
    "tiltCot": 4,
-   "tiltZins": 3,
-   "tiltGesamt": 7,
-   "score": 11,
+   "tiltZins": 4,
+   "tiltGesamt": 8,
+   "score": 12,
    "cotExtrem": null,
    "treiber": "Dollar gewinnt das Hafen-Rennen; dem Franken fehlt bei Null-Zins der Antrieb. Die wieder leicht gestiegene Nervosität gibt dem Franken nur einen kleinen Hafen-Bid zurück.",
    "istCross": false
@@ -4038,7 +4047,7 @@ window.MAKRO_DATA = {
   }
  ],
  "zahlenBilanz": {
-  "stand": "2027-01-01T14:13:42.922Z",
+  "stand": "2027-01-02T11:54:04.053Z",
   "hinweis": "Track-Record der ZAHLEN-Prognosen (kam der Wert höher/niedriger als der Konsens?). 'exakt' = maschinenlesbares Feld im Briefing; 'textdeutung' = vorsichtige Klassifikation des ersten Satzes, nur bei eindeutigem Call.",
   "gefunden": 115,
   "gewertet": 50,
@@ -4154,7 +4163,7 @@ window.MAKRO_DATA = {
   ]
  },
  "eventReaktion": {
-  "stand": "2027-01-01T13:21:14.092Z",
+  "stand": "2027-01-02T11:54:04.622Z",
   "hinweis": "Reagiert die Währung nach einer Datenüberraschung so, wie das Lehrbuch sagt? Fenster = letztes ECB-Fixing vor dem Release bis zum ersten danach. BEWUSST nur aggregiert (je Event-Titel gibt es höchstens 3 Fälle — das wäre keine belastbare Aussage). MASSGEBLICH ist 'gesamt' (entdupliziert): mehrere Zahlen derselben Veröffentlichung teilen sich eine Kursbewegung und dürfen nicht mehrfach zählen.",
   "fenstererklaerung": "ECB-Fixing ~14:15 Wiener Zeit; Releases danach werden gegen das Fixing des Folgetags gemessen.",
   "gesamt": {
@@ -4402,13 +4411,25 @@ window.MAKRO_DATA = {
  },
  "sentiment": null,
  "news": {
-  "stand": "2027-01-01T13:21:13.410Z",
+  "stand": "2027-01-02T11:54:03.597Z",
   "quellen": [
    "ForexLive",
    "FXStreet",
    "Fed"
   ],
   "eintraege": [
+   {
+    "quelle": "ForexLive",
+    "titel": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+    "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+    "datum": "2027-01-02T00:17:06.000Z"
+   },
+   {
+    "quelle": "ForexLive",
+    "titel": "Trump expected to authorize more strikes on Iran - report",
+    "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+    "datum": "2027-01-01T22:36:56.000Z"
+   },
    {
     "quelle": "ForexLive",
     "titel": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
@@ -4474,18 +4495,6 @@ window.MAKRO_DATA = {
     "titel": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
     "datum": "2026-12-30T19:00:00.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "European stocks rise as US stocks slide",
-    "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
-    "datum": "2026-12-30T17:11:24.000Z"
-   },
-   {
-    "quelle": "ForexLive",
-    "titel": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
-    "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
-    "datum": "2026-12-30T15:37:40.000Z"
    },
    {
     "quelle": "Fed",
@@ -4578,22 +4587,16 @@ window.MAKRO_DATA = {
   }
  },
  "prognoseQuote": {
-  "wochenAusgewertet": 26,
-  "treffer": 110,
-  "gesamt": 231,
-  "quote": 48,
+  "wochenAusgewertet": 27,
+  "treffer": 119,
+  "gesamt": 242,
+  "quote": 49,
   "wochenErfasst": 28,
   "proPaar": {
    "USD/JPY": {
-    "treffer": 9,
-    "gesamt": 24,
+    "treffer": 10,
+    "gesamt": 25,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": -10,
-      "move": 1.3
-     },
      {
       "woche": "2026-11-16",
       "treffer": false,
@@ -4623,22 +4626,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -7,
       "move": -0.23
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": 4,
+      "move": 0.01
      }
     ],
-    "quote": 38,
+    "quote": 40,
     "konfidenz": "mittel",
-    "pWert": 0.307
+    "pWert": 0.424
    },
    "EUR/USD": {
-    "treffer": 11,
-    "gesamt": 26,
+    "treffer": 12,
+    "gesamt": 27,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": true,
-      "score": -11,
-      "move": -0.22
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4668,22 +4671,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -4,
       "move": -0.11
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": -6,
+      "move": -0.86
      }
     ],
-    "quote": 42,
+    "quote": 44,
     "konfidenz": "mittel",
-    "pWert": 0.557
+    "pWert": 0.701
    },
    "GBP/USD": {
-    "treffer": 17,
-    "gesamt": 25,
+    "treffer": 18,
+    "gesamt": 26,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": true,
-      "score": -11,
-      "move": -0.56
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4713,22 +4716,22 @@ window.MAKRO_DATA = {
       "treffer": true,
       "score": -14,
       "move": -0.08
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": -14,
+      "move": -0.58
      }
     ],
-    "quote": 68,
+    "quote": 69,
     "konfidenz": "mittel",
-    "pWert": 0.108
+    "pWert": 0.076
    },
    "AUD/USD": {
-    "treffer": 13,
-    "gesamt": 25,
+    "treffer": 14,
+    "gesamt": 26,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": true,
-      "score": -13,
-      "move": -1.34
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4758,22 +4761,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": -11,
       "move": 0.53
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": -8,
+      "move": -0.29
      }
     ],
-    "quote": 52,
+    "quote": 54,
     "konfidenz": "mittel",
-    "pWert": 1
+    "pWert": 0.845
    },
    "NZD/USD": {
-    "treffer": 15,
-    "gesamt": 24,
+    "treffer": 16,
+    "gesamt": 25,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": true,
-      "score": -13,
-      "move": -0.2
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4803,22 +4806,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": -6,
       "move": 0.38
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": -11,
+      "move": -0.72
      }
     ],
-    "quote": 63,
+    "quote": 64,
     "konfidenz": "mittel",
-    "pWert": 0.307
+    "pWert": 0.23
    },
    "USD/CAD": {
-    "treffer": 11,
-    "gesamt": 26,
+    "treffer": 12,
+    "gesamt": 27,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": true,
-      "score": 9,
-      "move": 0.15
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4848,22 +4851,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": 13,
       "move": -0.34
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": 10,
+      "move": 0.59
      }
     ],
-    "quote": 42,
+    "quote": 44,
     "konfidenz": "mittel",
-    "pWert": 0.557
+    "pWert": 0.701
    },
    "USD/CHF": {
-    "treffer": 11,
-    "gesamt": 25,
+    "treffer": 12,
+    "gesamt": 26,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": false,
-      "score": 13,
-      "move": -0.01
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4893,22 +4896,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": 11,
       "move": -0.19
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": 10,
+      "move": 0.56
      }
     ],
-    "quote": 44,
+    "quote": 46,
     "konfidenz": "mittel",
-    "pWert": 0.69
+    "pWert": 0.845
    },
    "EUR/GBP": {
     "treffer": 5,
-    "gesamt": 14,
+    "gesamt": 15,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": false,
-      "score": -1,
-      "move": 0.34
-     },
      {
       "woche": "2026-11-23",
       "treffer": true,
@@ -4938,22 +4941,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": 11,
       "move": -0.03
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": false,
+      "score": 8,
+      "move": -0.28
      }
     ],
-    "quote": 36,
+    "quote": 33,
     "konfidenz": "mittel",
-    "pWert": 0.424
+    "pWert": 0.302
    },
    "EUR/JPY": {
-    "treffer": 6,
-    "gesamt": 15,
+    "treffer": 7,
+    "gesamt": 16,
     "letzte": [
-     {
-      "woche": "2026-11-16",
-      "treffer": false,
-      "score": 1,
-      "move": -0.81
-     },
      {
       "woche": "2026-11-23",
       "treffer": false,
@@ -4983,22 +4986,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": -1,
       "move": 0.09
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": -2,
+      "move": -0.85
      }
     ],
-    "quote": 40,
+    "quote": 44,
     "konfidenz": "mittel",
-    "pWert": 0.607
+    "pWert": 0.804
    },
    "AUD/NZD": {
-    "treffer": 4,
-    "gesamt": 14,
+    "treffer": 5,
+    "gesamt": 15,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": 3,
-      "move": -0.13
-     },
      {
       "woche": "2026-11-16",
       "treffer": false,
@@ -5028,22 +5031,22 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": -4,
       "move": 0.15
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": true,
+      "score": 2,
+      "move": 0.43
      }
     ],
-    "quote": 29,
+    "quote": 33,
     "konfidenz": "mittel",
-    "pWert": 0.18
+    "pWert": 0.302
    },
    "EUR/CHF": {
     "treffer": 8,
-    "gesamt": 13,
+    "gesamt": 14,
     "letzte": [
-     {
-      "woche": "2026-11-09",
-      "treffer": false,
-      "score": -3,
-      "move": 1.11
-     },
      {
       "woche": "2026-11-23",
       "treffer": true,
@@ -5073,20 +5076,26 @@ window.MAKRO_DATA = {
       "treffer": false,
       "score": 9,
       "move": -0.3
+     },
+     {
+      "woche": "2026-12-28",
+      "treffer": false,
+      "score": 4,
+      "move": -0.3
      }
     ],
-    "quote": 62,
+    "quote": 57,
     "konfidenz": "mittel",
-    "pWert": 0.581
+    "pWert": 0.791
    }
   },
   "kalibrierung": {
    "schwach": {
     "min": 1,
     "max": 25,
-    "treffer": 107,
-    "gesamt": 224,
-    "quote": 48
+    "treffer": 116,
+    "gesamt": 235,
+    "quote": 49
    },
    "mittel": {
     "min": 26,
@@ -5104,37 +5113,31 @@ window.MAKRO_DATA = {
    }
   },
   "wochenWette": {
-   "treffer": 13,
-   "gesamt": 26,
-   "quote": 50,
-   "konzentration": 85,
-   "usdWertungen": 175,
+   "treffer": 14,
+   "gesamt": 27,
+   "quote": 52,
+   "konzentration": 86,
+   "usdWertungen": 182,
    "zufallsband": [
     8,
-    18
+    19
    ],
    "vomZufallUnterscheidbar": false
   },
   "overlayVergleich": {
    "seit": "2026-07-22",
    "mitOverlay": {
-    "treffer": 88,
-    "gesamt": 174,
-    "quote": 51
+    "treffer": 96,
+    "gesamt": 184,
+    "quote": 52
    },
    "nurBase": {
-    "treffer": 89,
-    "gesamt": 174,
-    "quote": 51
+    "treffer": 96,
+    "gesamt": 184,
+    "quote": 52
    }
   },
   "letzte": [
-   {
-    "woche": "2026-11-16",
-    "quote": 50,
-    "treffer": 5,
-    "gesamt": 10
-   },
    {
     "woche": "2026-11-23",
     "quote": 18,
@@ -5164,6 +5167,12 @@ window.MAKRO_DATA = {
     "quote": 20,
     "treffer": 2,
     "gesamt": 10
+   },
+   {
+    "woche": "2026-12-28",
+    "quote": 82,
+    "treffer": 9,
+    "gesamt": 11
    }
   ]
  },
@@ -5769,5 +5778,5 @@ window.MAKRO_DATA = {
    "notiz": null
   }
  ],
- "anzahlGespeichert": 2969
+ "anzahlGespeichert": 2970
 };
